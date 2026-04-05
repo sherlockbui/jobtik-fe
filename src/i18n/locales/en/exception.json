@@ -1,0 +1,22 @@
+{
+  "errorBoundary": {
+    "title": "Something went wrong",
+    "subTitle": "An error occurred. You can try again or go back to the home page.",
+    "retry": "Try again"
+  },
+  "notFound": {
+    "title": "404",
+    "subTitle": "Sorry, the page you visited does not exist.",
+    "back": "Go Back"
+  },
+  "serverError": {
+    "title": "500",
+    "subTitle": "Sorry, the system is experiencing issues. Please come back later.",
+    "back": "Go Back"
+  },
+  "unauthorized": {
+    "title": "403",
+    "subTitle": "Sorry, you do not have permission to access.",
+    "back": "Go Back"
+  }
+}

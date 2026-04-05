@@ -1,0 +1,45 @@
+{
+  "management": {
+    "title": "Quản lý quốc gia"
+  },
+  "field": {
+    "code": "Mã quốc gia",
+    "name": "Tên quốc gia"
+  },
+  "form": {
+    "field": {
+      "code": "Mã quốc gia",
+      "name": "Tên quốc gia"
+    },
+    "action": {
+      "create": "Thêm mới quốc gia",
+      "update": "Cập nhật quốc gia",
+      "view": "Xem quốc gia"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới quốc gia thành công",
+    "updateSuccess": "Cập nhật quốc gia thành công",
+    "deleteSuccess": "Xóa quốc gia thành công",
+    "saveError": "Lỗi khi lưu quốc gia",
+    "deleteError": "Lỗi khi xóa quốc gia"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa quốc gia",
+      "description": "Bạn có chắc chắn muốn xóa quốc gia này không?"
+    }
+  },
+  "search": {
+    "code": "Mã quốc gia",
+    "name": "Tên quốc gia"
+  },
+  "table": {
+    "country": "Quốc gia",
+    "code": "Mã quốc gia",
+    "name": "Tên quốc gia"
+  },
+  "export": {
+    "fileName": "Quốc gia.xlsx"
+  }
+}

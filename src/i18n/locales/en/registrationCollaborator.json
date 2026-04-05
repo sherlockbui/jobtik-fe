@@ -1,0 +1,100 @@
+{
+  "management": {
+    "title": "Collaborator registration request"
+  },
+  "table": {
+    "createdAt": "Request sent at",
+    "createdBy": "Request sent by",
+    "status": "Status",
+    "userId": "User ID",
+    "username": "Username",
+    "currentAddress": "Contact address",
+    "fullName": "Individual/Business name",
+    "customerType": "Customer type",
+    "accountType": "Account type",
+    "birthday": "Date of birth",
+    "gender": "Gender",
+    "phoneNumber": "Phone number",
+    "email": "Email",
+    "identityNumber": "ID card/Passport number",
+    "licenseNumber": "Business registration number",
+    "permanentAddress": "Permanent address"
+  },
+  "search": {
+    "username": "Username",
+    "fullName": "Individual/Business name",
+    "phoneNumber": "Phone number",
+    "identityOrLicense": "ID card/Passport/Business registration number",
+    "customerType": "Customer type",
+    "status": "Status",
+    "requestFromDate": "Request from date",
+    "requestToDate": "Request to date"
+  },
+  "action": {
+    "approve": "Approve",
+    "reject": "Reject",
+    "rollback": "Rollback",
+    "reopen": "Reopen request",
+    "addBusiness": "Add new business",
+    "addPersonal": "Add new individual"
+  },
+  "confirm": {
+    "approveTitle": "Are you sure you want to approve this request?",
+    "rejectTitle": "Are you sure you want to reject this request?",
+    "rollbackTitle": "Are you sure you want to set this request back to pending?"
+  },
+  "modal": {
+    "approveTitle": "Confirm approval request",
+    "rejectTitle": "Confirm reject request",
+    "rollbackTitle": "Confirm reopen request",
+    "reopenTitle": "Confirm reopen request",
+    "approveDescription": "Are you sure you want to approve the request to become a collaborator for the above account?",
+    "rejectDescription": "Are you sure you want to reject the request to become a collaborator for the above account?",
+    "rollbackDescription": "Are you sure you want to reopen the request to become a collaborator for the above account?",
+    "reopenDescription": "Are you sure you want to reopen the request to become a collaborator for the above account?",
+    "batchApproveDescription": "Are you sure you want to approve the request to become a collaborator for the accounts above?",
+    "batchRejectDescription": "Are you sure you want to reject the request to become a collaborator for the accounts above?",
+    "noteLabel": "Note",
+    "noteLabelRequired": "Note *",
+    "notePlaceholder": "Enter content",
+    "sendNotificationLabel": "Send approval notification via JobTik application",
+    "rejectSendNotificationLabel": "Send rejection notification via JobTik application",
+    "approveExplanation": "After the request is approved, the user can refer candidates and view collaborator features on the JobTik application."
+  },
+  "batchTable": {
+    "stt": "No.",
+    "verificationDoc": "Verification document",
+    "userId": "User ID",
+    "username": "Username",
+    "fullName": "Individual/Business name",
+    "customerType": "Customer type"
+  },
+  "messages": {
+    "approveSuccess": "Approved successfully",
+    "rejectSuccess": "Rejected successfully",
+    "rollbackSuccess": "Rollback successfully",
+    "reopenSuccess": "Request reopened successfully",
+    "batchApproveSuccess": "Approved {{count}} request(s)",
+    "batchRejectSuccess": "Rejected {{count}} request(s)",
+    "batchPartialFail": "Success {{success}}, failed {{failed}}",
+    "selectPendingToApprove": "Please select at least one pending request to approve",
+    "selectPendingToReject": "Please select at least one pending request to reject"
+  },
+  "export": {
+    "fileName": "Collaborator_registration_requests.xlsx"
+  },
+  "form": {
+    "regisStatus": "Registration status"
+  },
+  "verificationDoc": {
+    "modalTitle": "View verification documents",
+    "businessDocument": "Business verification document",
+    "frontIdentity": "Citizen identity card (front)",
+    "backIdentity": "Citizen identity card (back)",
+    "portrait": "Portrait photo",
+    "passport": "Passport photo",
+    "electronicContract": "Electronic contract",
+    "noDocuments": "No verification documents",
+    "close": "Close"
+  }
+}

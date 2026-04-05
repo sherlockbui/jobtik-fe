@@ -1,0 +1,68 @@
+{
+  "management": {
+    "title": "Quản lý quy trình tuyển dụng"
+  },
+  "table": {
+    "stt": "STT",
+    "processCode": "Mã quy trình",
+    "processName": "Tên quy trình",
+    "stage": "Giai đoạn",
+    "pass": "Pass",
+    "fail": "Fail",
+    "backup": "Backup",
+    "cancel": "Cancel",
+    "error": "Sai số",
+    "missedCall": "Thuê bao",
+    "offboard": "Nghỉ việc",
+    "waiting": "Chờ gửi thông tin",
+    "status": "Trạng thái",
+    "note": "Ghi chú"
+  },
+  "tab": {
+    "generalInfo": "Thông tin chung",
+    "attachStatus": "Gắn trạng thái"
+  },
+  "form": {
+    "field": {
+      "processCode": "Mã quy trình",
+      "processName": "Tên quy trình",
+      "stage": "Giai đoạn",
+      "note": "Ghi chú"
+    },
+    "action": {
+      "view": "Xem quy trình tuyển dụng",
+      "edit": "Cập nhật quy trình tuyển dụng"
+    },
+    "generalInfo": "Thông tin chung",
+    "attachStatus": "Gắn trạng thái",
+    "attachStatusNotePlaceholder": "Nội dung hiển thị trên ứng dụng JobTik",
+    "attachStatusNoteRequired": "Ghi chú bắt buộc khi đã chọn trạng thái",
+    "attachStatusNoteMax255": "Ghi chú tối đa 255 ký tự"
+  },
+  "stage": {
+    "PROCESSING": "Đang xử lý",
+    "TRANNING": "Đào tạo",
+    "ONBOARD": "Onboard",
+    "OFFBOARD": "Offboard",
+    "TODO": "Chờ xử lý",
+    "INTERVIEW": "Phỏng vấn",
+    "ONBOARD_WARRANTY": "Onboard bảo hành"
+  },
+  "message": {
+    "updateSuccess": "Cập nhật quy trình tuyển dụng thành công",
+    "saveError": "Lỗi khi lưu quy trình tuyển dụng"
+  },
+  "status": {
+    "PASS": "Pass",
+    "FAIL": "Fail",
+    "BACKUP": "Backup",
+    "CANCEL": "Cancel",
+    "ERROR": "Sai số",
+    "MISSED_CALL": "Thuê bao",
+    "WAITING": "Chờ gửi thông tin",
+    "OFFBOARD": "Nghỉ việc"
+  },
+  "export": {
+    "fileName": "Quy trình tuyển dụng.xlsx"
+  }
+}

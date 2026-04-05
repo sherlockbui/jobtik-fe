@@ -1,0 +1,40 @@
+{
+  "management": {
+    "title": "Quản lý lĩnh vực/ngành nghiệp"
+  },
+  "form": {
+    "field": {
+      "code": "Mã ngành nghề",
+      "name": "Tên ngành nghề",
+      "description": "Mô tả",
+      "status": "Trạng thái hoạt động"
+    },
+    "action": {
+      "view": "Xem ngành nghề",
+      "update": "Cập nhật ngành nghề",
+      "create": "Thêm mới ngành nghề"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới ngành nghề thành công",
+    "updateSuccess": "Cập nhật ngành nghề thành công",
+    "deleteSuccess": "Xóa ngành nghề thành công"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa ngành nghề",
+      "description": "Bạn có chắc chắn muốn xóa ngành nghề này không?"
+    }
+  },
+  "search": {
+    "code": "Mã ngành nghề",
+    "name": "Tên ngành nghề"
+  },
+  "export": {
+    "fileName": "Danh sách ngành nghề.xlsx"
+  },
+  "table": {
+    "code": "Mã ngành nghề",
+    "name": "Tên ngành nghề"
+  }
+}

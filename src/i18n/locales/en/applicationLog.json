@@ -1,0 +1,31 @@
+{
+  "management": {
+    "title": "API Access History"
+  },
+  "field": {
+    "applicationName": "Application Name",
+    "method": "Method",
+    "endpoint": "Endpoint",
+    "ipAddress": "IP Address",
+    "statusCode": "Status Code",
+    "responseTime": "Response Time"
+  },
+  "table": {
+    "applicationName": "Application Name",
+    "action": "Action",
+    "ip": "IP Address",
+    "status": "Status",
+    "requestData": "Request Data",
+    "responseData": "Response Data",
+    "responseMessage": "Response Message",
+    "durationMs": "Response Time (ms)"
+  },
+  "search": {
+    "keyword": "Keyword",
+    "status": "Status"
+  },
+  "status": {
+    "success": "Success",
+    "error": "Error"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "alreadyClosed": "Tin tuyển dụng đã được đóng.",
+  "management": {
+    "title": "Quản lý tin tuyển dụng"
+  },
+  "steps": {
+    "general": "Thông tin chung",
+    "description": "Mô tả",
+    "location": "Địa điểm tuyển dụng",
+    "policy": "Chính sách thưởng & Hoa hồng"
+  },
+  "table": {
+    "code": "Mã tin",
+    "jobCode": "Code job",
+    "title": "Tiêu đề",
+    "category": "Lĩnh vực tuyển dụng",
+    "position": "Vị trí tuyển dụng",
+    "status": "Trạng thái",
+    "workingType": "Loại hình công việc",
+    "isHot": "Tin hot",
+    "isUrgent": "Tin gấp",
+    "applicationCount": "Hồ sơ đã nộp",
+    "onboardCount": "Số lượng onboard",
+    "warrantyPeriod": "Onboard bảo hành",
+    "publishedDate": "Ngày đăng tin",
+    "publishedBy": "Người đăng tin",
+    "partner": "Đối tác tuyển dụng",
+    "workType": "Hình thức làm việc",
+    "numberOfAddresses": "Địa điểm tuyển dụng",
+    "numberOfRecruitments": "Số lượng tuyển dụng",
+    "expiryAt": "Hạn ứng tuyển",
+    "numberOfProcesses": "Quy trình tuyển dụng",
+    "numberOfBonus": "Mốc trả thưởng",
+    "warrantyPeriodDays": "Onboard bảo hành (ngày)",
+    "note": "Ghi chú",
+    "processName": "Quy trình",
+    "stage": "Giai đoạn",
+    "commission": "Hoa hồng cộng tác viên (vnđ)",
+    "createdBy": "Người tạo",
+    "createdAt": "Ngày tạo",
+    "updatedBy": "Người cập nhật",
+    "updatedAt": "Ngày cập nhật"
+  },
+  "search": {
+    "code": "Mã tin",
+    "jobCode": "Code job",
+    "title": "Tiêu đề",
+    "category": "Lĩnh vực tuyển dụng",
+    "position": "Vị trí tuyển dụng",
+    "partner": "Đối tác tuyển dụng",
+    "workingType": "Loại hình công việc",
+    "status": "Trạng thái tuyển dụng",
+    "isHot": "Tin hot",
+    "isUrgent": "Tin gấp",
+    "publishedDateFrom": "Ngày đăng từ ngày",
+    "publishedDateTo": "Ngày đăng đến ngày",
+    "createdDateFrom": "Gửi tạo từ ngày",
+    "createdDateTo": "Gửi tạo đến ngày"
+  },
+  "form": {
+    "action": {
+      "view": "Chi tiết tin tuyển dụng",
+      "update": "Cập nhật tin tuyển dụng",
+      "create": "Thêm mới tin tuyển dụng"
+    },
+    "codeJob": "Code Job",
+    "code": "Mã tin tuyển dụng",
+    "title": "Tiêu đề",
+    "partner": "Đối tác tuyển dụng",
+    "jobType": "Loại hình công việc",
+    "categoryId": "Danh mục",
+    "category": "Lĩnh vực tuyển dụng",
+    "levelId": "Trình độ",
+    "level": "Trình độ",
+    "positionId": "Vị trí",
+    "position": "Vị trí tuyển dụng",
+    "salaryMin": "Lương tối thiểu (vnđ)",
+    "salaryMax": "Lương tối đa (vnđ)",
+    "warrantyPeriod": "Thời hạn bảo hành (ngày)",
+    "workForm": "Hình thức làm việc",
+    "workingTime": "Thời gian làm việc",
+    "status": "Trạng thái",
+    "publishedDate": "Ngày đăng tin",
+    "expiryAt": "Hạn ứng tuyển",
+    "note": "Ghi chú",
+    "isHot": "Tin hot",
+    "isUrgent": "Tin gấp",
+    "reqHeightWeight": "Chiều cao, cân nặng",
+    "reqPhotos": "Ảnh cá nhân, toàn thân",
+    "content": "Nội dung",
+    "tabs": {
+      "description": "Mô tả",
+      "requirement": "Yêu cầu",
+      "benefits": "Quyền lợi",
+      "addresses": "Địa chỉ tuyển dụng"
+    },
+    "section": {
+      "history": "Bảng lịch sử cập nhật thay đổi",
+      "recruitmentResult": "Kết quả tuyển dụng"
+    },
+    "recruitmentResult": {
+      "totalApplications": "Số lượng hồ sơ",
+      "approvedApplications": "Hồ sơ đã duyệt",
+      "passedScanApplications": "Hồ sơ đã pass scan",
+      "onboardedApplications": "Hồ sơ onboard",
+      "warrantyOnboardedApplications": "Hồ sơ onboard bảo hành"
+    },
+    "description": "Mô tả",
+    "requirement": "Yêu cầu",
+    "benefits": "Quyền lợi",
+    "postingAddress": "Địa chỉ tuyển dụng",
+    "addAddress": "Thêm địa chỉ",
+    "addLocation": "Nhập thông tin địa điểm",
+    "addedLocations": "Danh sách địa điểm đã thêm",
+    "addressDetail": "Địa điểm tuyển dụng (tên, địa chỉ chi tiết...)",
+    "quantity": "Số lượng tuyển dụng",
+    "addressType": "Loại địa chỉ",
+    "district": "Quận/huyện",
+    "province": "Tỉnh/thành phố",
+    "country": "Quốc gia",
+    "commune": "Phường/Xã",
+    "quantityShort": "SL",
+    "dataBonus": "Thưởng data",
+    "commission": "Nhập nội dung"
+  },
+  "options": {
+    "OFFICE": "Văn phòng",
+    "PRODUCT": "Sản xuất",
+    "SITE": "Hiện trường",
+    "addrOld": "Địa chỉ trước sáp nhập",
+    "addrNew": "Địa chỉ sau sáp nhập"
+  },
+  "status": {
+    "DRAFT": "Nháp",
+    "PUBLISHED": "Đăng ngay",
+    "IN_PROGRESS": "Đang tuyển",
+    "SCHEDULED": "Đặt lịch",
+    "EXPIRED": "Hết hạn",
+    "CLOSED": "Đóng"
+  },
+  "placeholder": {
+    "code": "Nhập mã job",
+    "title": "Nhập tiêu đề",
+    "select": "Chọn giá trị",
+    "partner": "Chọn đối tác tuyển dụng",
+    "jobType": "Chọn loại hình công việc",
+    "category": "Chọn lĩnh vực tuyển dụng",
+    "position": "Chọn vị trí tuyển dụng",
+    "level": "Chọn trình độ",
+    "salaryMin": "Nhập lương tối thiểu",
+    "salaryMax": "Nhập lương tối đa",
+    "warrantyPeriod": "Nhập thời gian bảo hành",
+    "workForm": "Chọn hình thức làm việc",
+    "workingTime": "Nhập thời gian làm việc",
+    "status": "Chọn trạng thái",
+    "selectDate": "Chọn ngày",
+    "note": "Nhập ghi chú",
+    "province": "Chọn tỉnh/thành phố",
+    "district": "Chọn quận/huyện",
+    "commune": "Chọn xã/phường/thị trấn",
+    "addressDetail": "Nhập địa chỉ chi tiết",
+    "quantity": "Nhập số lượng"
+  },
+  "message": {
+    "createSuccess": "Thêm mới tin tuyển dụng thành công",
+    "updateSuccess": "Cập nhật tin tuyển dụng thành công",
+    "deleteSuccess": "Xóa tin tuyển dụng thành công",
+    "closeSuccess": "Đã dừng tuyển dụng thành công",
+    "cloneSuccess": "Đã sao chép tin tuyển dụng thành công",
+    "alreadyClosed": "Tin tuyển dụng đã được đóng.",
+    "cannotDeletePublished": "Không thể xóa tin tuyển dụng đã được đăng.",
+    "cannotDeleteExpired": "Không thể xóa tin tuyển dụng đã hết hạn.",
+    "cannotDeleteClosed": "Không thể xóa tin tuyển dụng đã được đóng.",
+    "hasApplications": "Đã tồn tại hồ sơ ứng tuyển cho tin tuyển dụng trên.",
+    "atLeastOneAddress": "Cần thêm ít nhất một địa điểm",
+    "atLeastOneDescription": "Vui lòng nhập ít nhất một trong các mục",
+    "addressTypeMustMatch": "Không thể thêm địa điểm. Tin tuyển dụng này đã sử dụng loại {{addressTypeLabel}}"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa tin tuyển dụng",
+      "description": "Bạn có chắc chắn muốn xóa tin tuyển dụng này không?"
+    }
+  },
+  "clone": {
+    "action": "Sao chép",
+    "modalTitle": "Sao chép tin tuyển dụng {{code}} - {{title}}",
+    "modalTitleDefault": "Sao chép tin tuyển dụng",
+    "titleLabel": "Tiêu đề",
+    "noteLabel": "Ghi chú",
+    "placeholder": "Nhập nội dung"
+  },
+  "close": {
+    "action": "Dừng tuyển",
+    "modalTitle": "Xác nhận dừng tuyển dụng {{code}} - {{title}}",
+    "modalTitleDefault": "Xác nhận dừng tuyển dụng",
+    "noteLabel": "Ghi chú",
+    "notePlaceholder": "Nhập nội dung",
+    "warning": "Lưu ý: Sau khi xác nhận, tin tuyển dụng sẽ không thể mở lại và không còn hiển thị trên ứng dụng JobTik.",
+    "note": {
+      "required": "Ghi chú là bắt buộc",
+      "max": "Ghi chú không được vượt quá 1000 ký tự"
+    }
+  },
+  "export": {
+    "fileName": "Danh_sach_tin_tuyen_dung.xlsx"
+  },
+  "error": {
+    "publishDatePast": "Ngày đăng tin phải >= Ngày hiện tại",
+    "expiryDateMustBeAfterCurrentDate": "Hạn ứng tuyển phải >= Ngày hiện tại",
+    "expiryDateMustBeAfterPublishDate": "Hạn ứng tuyển phải > Ngày đăng tin"
+  }
+}

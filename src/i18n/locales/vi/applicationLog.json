@@ -1,0 +1,31 @@
+{
+  "management": {
+    "title": "Lịch sử truy cập API"
+  },
+  "field": {
+    "applicationName": "Tên ứng dụng",
+    "method": "Phương thức",
+    "endpoint": "Endpoint",
+    "ipAddress": "Địa chỉ IP",
+    "statusCode": "Mã trạng thái",
+    "responseTime": "Thời gian phản hồi"
+  },
+  "table": {
+    "applicationName": "Tên ứng dụng",
+    "action": "Hành động",
+    "ip": "Địa chỉ IP",
+    "status": "Trạng thái",
+    "requestData": "Dữ liệu request",
+    "responseData": "Dữ liệu response",
+    "responseMessage": "Thông báo phản hồi",
+    "durationMs": "Thời gian phản hồi (ms)"
+  },
+  "search": {
+    "keyword": "Từ khóa",
+    "status": "Trạng thái"
+  },
+  "status": {
+    "success": "Thành công",
+    "error": "Lỗi"
+  }
+}

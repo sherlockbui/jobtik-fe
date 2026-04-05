@@ -1,0 +1,53 @@
+{
+  "management": {
+    "title": "District Management"
+  },
+  "field": {
+    "code": "District code",
+    "name": "District name",
+    "provinceId": "Province/City",
+    "status": "Status"
+  },
+  "form": {
+    "field": {
+      "country": "Country",
+      "code": "District code",
+      "name": "District name",
+      "province": "Province/City",
+      "status": "Status"
+    },
+    "action": {
+      "create": "Create new district",
+      "update": "Update district",
+      "view": "View district"
+    }
+  },
+  "message": {
+    "createSuccess": "District created successfully",
+    "updateSuccess": "District updated successfully",
+    "deleteSuccess": "District deleted successfully",
+    "saveError": "Error saving district",
+    "deleteError": "Error deleting district"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete district",
+      "description": "Are you sure you want to delete this district?"
+    }
+  },
+  "search": {
+    "code": "District code",
+    "name": "District name",
+    "country": "Country",
+    "province": "Province/City"
+  },
+  "table": {
+    "code": "District code",
+    "name": "District name",
+    "province": "Province/City",
+    "country": "Country"
+  },
+  "export": {
+    "fileName": "Districts.xlsx"
+  }
+}

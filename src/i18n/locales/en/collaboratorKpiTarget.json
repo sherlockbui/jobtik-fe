@@ -1,0 +1,35 @@
+{
+  "management": {
+    "title": "Collaborator KPI Target Management"
+  },
+  "table": {
+    "collaborator": "Collaborator",
+    "period": "Period",
+    "targetCandidatesImported": "Target candidates imported",
+    "targetCandidatesOnboarded": "Target candidates onboarded"
+  },
+  "search": {
+    "collaborator": "Collaborator",
+    "period": "Period"
+  },
+  "form": {
+    "action": {
+      "view": "View Collaborator KPI Target",
+      "update": "Update Collaborator KPI Target",
+      "create": "Create Collaborator KPI Target"
+    },
+    "collaboratorId": "Collaborator",
+    "kpiTargetId": "KPI Target"
+  },
+  "message": {
+    "createSuccess": "Collaborator KPI target created successfully",
+    "updateSuccess": "Collaborator KPI target updated successfully",
+    "deleteSuccess": "Collaborator KPI target deleted successfully"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete collaborator KPI target",
+      "description": "Are you sure you want to delete this collaborator KPI target?"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "management": {
+    "title": "Quản lý đối tác"
+  },
+  "table": {
+    "companyCode": "Mã công ty",
+    "companyName": "Tên công ty",
+    "taxCode": "Mã số thuế",
+    "address": "Địa chỉ",
+    "hotline": "Số điện thoại",
+    "email": "Email"
+  },
+  "form": {
+    "field": {
+      "companyCode": "Mã công ty",
+      "companyName": "Tên công ty",
+      "taxCode": "Mã số thuế",
+      "address": "Địa chỉ",
+      "hotline": "Số điện thoại",
+      "email": "Email",
+      "status": "Trạng thái",
+      "note": "Ghi chú"
+    },
+    "action": {
+      "view": "Xem đối tác",
+      "update": "Cập nhật đối tác",
+      "create": "Thêm mới đối tác"
+    }
+  },
+  "search": {
+    "companyCode": "Mã công ty",
+    "companyName": "Tên công ty",
+    "taxCode": "Mã số thuế",
+    "hotline": "Số điện thoại",
+    "email": "Email",
+    "createdFromAt": "Ngày tạo từ",
+    "createdToAt": "Ngày tạo đến",
+    "updatedFromAt": "Ngày cập nhật từ",
+    "updatedToAt": "Ngày cập nhật đến"
+  },
+  "message": {
+    "createSuccess": "Thêm mới đối tác thành công",
+    "updateSuccess": "Cập nhật đối tác thành công",
+    "deleteSuccess": "Xóa đối tác thành công",
+    "hasRecruitmentPostings": "Đối tác đã có tin tuyển dụng. Không thể xóa."
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa đối tác",
+      "description": "Bạn có chắc chắn muốn xóa đối tác này không?"
+    }
+  },
+  "export": {
+    "fileName": "Danh sách đối tác.xlsx"
+  }
+}

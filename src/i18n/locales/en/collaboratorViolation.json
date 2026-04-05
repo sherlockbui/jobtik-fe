@@ -1,0 +1,46 @@
+{
+  "management": {
+    "title": "Collaborator Violation Management"
+  },
+  "message": {
+    "createSuccess": "Collaborator violation created successfully",
+    "updateSuccess": "Collaborator violation updated successfully",
+    "deleteSuccess": "Collaborator violation deleted successfully"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete collaborator violation",
+      "description": "Are you sure you want to delete this collaborator violation?"
+    }
+  },
+  "table": {
+    "collaborator": "Collaborator",
+    "violationType": "Violation type",
+    "note": "Note",
+    "handledBy": "Handled by",
+    "handledAt": "Handled at"
+  },
+  "search": {
+    "collaborator": "Collaborator",
+    "violationType": "Violation type"
+  },
+  "form": {
+    "action": {
+      "view": "View collaborator violation",
+      "update": "Update collaborator violation",
+      "create": "Create collaborator violation"
+    },
+    "field": {
+      "collaboratorId": "Collaborator",
+      "violationType": "Violation type",
+      "description": "Description",
+      "handledBy": "Handled by",
+      "handledAt": "Handled at"
+    }
+  },
+  "violationType": {
+    "FRAUD": "Fraud",
+    "LATE_PAYMENT": "Late payment",
+    "MISCONDUCT": "Misconduct"
+  }
+}

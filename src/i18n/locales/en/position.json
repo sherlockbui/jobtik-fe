@@ -1,0 +1,50 @@
+{
+  "management": {
+    "title": "Position management"
+  },
+  "field": {
+    "code": "Position code",
+    "name": "Position name",
+    "description": "Description",
+    "status": "Active status"
+  },
+  "form": {
+    "field": {
+      "code": "Position code",
+      "name": "Position name",
+      "description": "Description",
+      "status": "Active status"
+    },
+    "action": {
+      "create": "Create new position",
+      "update": "Update position",
+      "view": "View position"
+    }
+  },
+  "message": {
+    "createSuccess": "Position created successfully",
+    "updateSuccess": "Position updated successfully",
+    "deleteSuccess": "Position deleted successfully",
+    "saveError": "Error saving position",
+    "deleteError": "Error deleting position"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete position",
+      "description": "Are you sure you want to delete this position?"
+    }
+  },
+  "search": {
+    "code": "Position code",
+    "name": "Position name"
+  },
+  "export": {
+    "fileName": "Positions.xlsx"
+  },
+  "table": {
+    "code": "Position code",
+    "name": "Position name",
+    "description": "Description",
+    "status": "Status"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "management": {
+    "title": "Quản lý ngân hàng"
+  },
+  "field": {
+    "code": "Mã ngân hàng",
+    "shortName": "Tên viết tắt",
+    "fullName": "Tên đầy đủ"
+  },
+  "form": {
+    "field": {
+      "code": "Mã ngân hàng",
+      "shortName": "Tên ngân hàng (viết tắt)",
+      "fullName": "Tên ngân hàng (đầy đủ)",
+      "status": "Trạng thái",
+      "logo": "Logo"
+    },
+    "action": {
+      "create": "Thêm mới ngân hàng",
+      "update": "Cập nhật ngân hàng",
+      "view": "Xem ngân hàng"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới ngân hàng thành công",
+    "updateSuccess": "Cập nhật ngân hàng thành công",
+    "deleteSuccess": "Xóa ngân hàng thành công",
+    "saveError": "Lỗi khi lưu ngân hàng",
+    "deleteError": "Lỗi khi xóa ngân hàng"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa ngân hàng",
+      "description": "Bạn có chắc chắn muốn xóa ngân hàng này không?"
+    }
+  },
+  "search": {
+    "code": "Mã ngân hàng",
+    "shortName": "Tên viết tắt",
+    "fullName": "Tên đầy đủ",
+    "status": "Trạng thái"
+  },
+  "table": {
+    "code": "Mã ngân hàng",
+    "shortName": "Tên viết tắt",
+    "fullName": "Tên đầy đủ",
+    "status": "Trạng thái",
+    "logo": "Logo"
+  },
+  "export": {
+    "fileName": "Ngân hàng.xlsx"
+  }
+}

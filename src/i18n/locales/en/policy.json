@@ -1,0 +1,83 @@
+{
+  "management": {
+    "title": "Policy Management"
+  },
+  "field": {
+    "code": "Policy code",
+    "name": "Policy name",
+    "type": "Type",
+    "description": "Description",
+    "content": "Content",
+    "contentType": "Content type",
+    "document": "Document",
+    "status": "Status"
+  },
+  "form": {
+    "generalInfo": "General information",
+    "contentInfo": "Content information",
+    "field": {
+      "note": "Note",
+      "code": "Policy code",
+      "name": "Policy name",
+      "type": "Type",
+      "description": "Description",
+      "content": "Content",
+      "contentType": "Content type",
+      "document": "Document",
+      "status": "Status"
+    },
+    "action": {
+      "view": "View policy",
+      "update": "Update policy",
+      "create": "Create new policy",
+      "preview": "Preview"
+    },
+    "upload": {
+      "hint": "Click or drag file to this area to upload",
+      "onlyOneFile": "Only one file is supported",
+      "required": "Document is required",
+      "saveFirstToDownload": "Please save the form before downloading the file"
+    },
+    "message": {
+      "noDocument": "No document available"
+    }
+  },
+  "message": {
+    "createSuccess": "Policy created successfully",
+    "updateSuccess": "Policy updated successfully",
+    "deleteSuccess": "Policy deleted successfully",
+    "saveError": "Error saving policy",
+    "deleteError": "Error deleting policy",
+    "notFound": "Policy not found",
+    "alreadyActive": "There is already an active policy for this type. Please deactivate the current policy before activating a new one."
+  },
+  "export": {
+    "fileName": "policy.xlsx"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete policy",
+      "description": "Are you sure you want to delete this policy?"
+    }
+  },
+  "search": {
+    "code": "Policy code",
+    "name": "Policy name",
+    "type": "Type"
+  },
+  "table": {
+    "code": "Policy code",
+    "name": "Policy name",
+    "type": "Type",
+    "contentType": "Content type"
+  },
+  "type": {
+    "ACCOUNT_REGISTRATION": "Account Registration",
+    "COLLABORATOR_REGISTRATION": "Collaborator Registration",
+    "AWARD_POLICY": "Award Policy"
+  },
+  "contentType": {
+    "richtext": "Enter content",
+    "file": "Upload file"
+  }
+}

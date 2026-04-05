@@ -1,0 +1,74 @@
+{
+  "management": {
+    "title": "Quản lý level"
+  },
+  "title": {
+    "management": "Quản lý trình độ cộng tác viên",
+    "create": "Tạo mới trình độ cộng tác viên",
+    "edit": "Cập nhật trình độ cộng tác viên",
+    "view": "Xem chi tiết trình độ cộng tác viên"
+  },
+  "table": {
+    "code": "Mã level",
+    "name": "Tên level",
+    "levelName": "Tên trình độ",
+    "sortOrder": "Thứ tự",
+    "minOnboardCount": "Số lượng onboard tối thiểu",
+    "accumulationCycleMonths": "Chu kỳ tích lũy (tháng)",
+    "upgradeReward": "Thưởng nâng hạng (vnđ)",
+    "effectiveFrom": "Áp dụng từ ngày",
+    "effectiveTo": "Áp dụng đến ngày",
+    "status": "Trạng thái",
+    "note": "Ghi chú",
+    "numberOfBenefits": "Số lượng quyền lợi",
+    "description": "Mô tả"
+  },
+  "search": {
+    "code": "Mã level",
+    "name": "Tên level",
+    "status": "Trạng thái",
+    "sortOrder": "Thứ tự"
+  },
+  "form": {
+    "action": {
+      "view": "Xem chi tiết trình độ cộng tác viên",
+      "create": "Thêm mới trình độ cộng tác viên",
+      "update": "Cập nhật trình độ cộng tác viên"
+    },
+    "generalInfo": "Thông tin chung",
+    "benefitsList": "Danh sách quyền lợi",
+    "benefitsListDescription": "Kéo và thả để thay đổi thứ tự hiển thị trên ứng dụng Jobtik.",
+    "noBenefits": "Chưa có quyền lợi nào",
+    "field": {
+      "code": "Mã level",
+      "name": "Tên level",
+      "levelName": "Tên trình độ",
+      "sortOrder": "Thứ tự",
+      "minOnboardCount": "Số lượng onboard tối thiểu",
+      "accumulationCycleMonths": "Chu kỳ tích lũy (tháng)",
+      "upgradeReward": "Thưởng nâng hạng (vnđ)",
+      "effectiveFrom": "Áp dụng từ ngày",
+      "effectiveTo": "Áp dụng đến ngày",
+      "status": "Trạng thái",
+      "note": "Ghi chú",
+      "description": "Mô tả"
+    },
+    "benefit": {
+      "name": "Tên quyền lợi",
+      "description": "Mô tả quyền lợi",
+      "sortOrder": "Thứ tự"
+    }
+  },
+  "message": {
+    "createSuccess": "Tạo mới trình độ cộng tác viên thành công",
+    "updateSuccess": "Cập nhật trình độ cộng tác viên thành công",
+    "deleteSuccess": "Xóa trình độ cộng tác viên thành công",
+    "alreadyActive": "Đã có trình độ cộng tác viên đang hoạt động với thứ tự này. Vui lòng vô hiệu hóa trình độ hiện tại trước khi kích hoạt trình độ mới."
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa trình độ cộng tác viên",
+      "description": "Bạn có chắc chắn muốn xóa trình độ cộng tác viên này không?"
+    }
+  }
+}

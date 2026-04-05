@@ -1,0 +1,50 @@
+{
+  "title": "Personal information",
+  "personalInfo": "Personal information",
+  "field": {
+    "username": "Username",
+    "fullName": "Full name",
+    "phoneNumber": "Phone number",
+    "email": "Email",
+    "address": "Address",
+    "birthday": "Date of birth",
+    "gender": "Gender",
+    "department": "Department",
+    "note": "Note",
+    "description": "Description",
+    "identityNumber": "ID card number",
+    "businessCode": "Business registration code",
+    "language": "Language",
+    "timezone": "Timezone"
+  },
+  "form": {
+    "languagePlaceholder": "Select language (default: browser language)",
+    "timezonePlaceholder": "Select timezone (default: Asia/Ho_Chi_Minh)",
+    "phoneNumberInvalid": "Phone number must be 10 or 11 digits",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmNewPassword": "Confirm new password"
+  },
+  "action": {
+    "changePassword": "Change password",
+    "logout": "Logout",
+    "save": "Save",
+    "close": "Close"
+  },
+  "message": {
+    "updateSuccess": "User information updated successfully",
+    "changePasswordSuccess": "Password changed successfully",
+    "logoutSuccess": "Logout successfully"
+  },
+  "confirm": {
+    "logout": {
+      "title": "Confirm logout",
+      "description": "Are you sure you want to logout?"
+    }
+  },
+  "languageOptions": {
+    "vn": "Vietnamese",
+    "en": "English"
+  },
+  "anonymous": "User"
+}

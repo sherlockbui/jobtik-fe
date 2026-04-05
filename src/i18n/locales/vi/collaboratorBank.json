@@ -1,0 +1,43 @@
+{
+  "management": {
+    "title": "Quản lý ngân hàng cộng tác viên"
+  },
+  "message": {
+    "createSuccess": "Thêm mới ngân hàng cộng tác viên thành công",
+    "updateSuccess": "Cập nhật ngân hàng cộng tác viên thành công",
+    "deleteSuccess": "Xóa ngân hàng cộng tác viên thành công"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa ngân hàng cộng tác viên",
+      "description": "Bạn có chắc chắn muốn xóa ngân hàng cộng tác viên này không?"
+    }
+  },
+  "table": {
+    "collaborator": "Cộng tác viên",
+    "bankName": "Ngân hàng",
+    "accountName": "Chủ tài khoản",
+    "accountNumber": "Số tài khoản"
+  },
+  "search": {
+    "collaborator": "Cộng tác viên",
+    "accountNumber": "Số tài khoản"
+  },
+  "validation": {
+    "accountNameMustMatchBusinessName": "Tên chủ tài khoản (ngân hàng) không trùng khớp với Tên doanh nghiệp.",
+    "accountNameMustMatchFullName": "Tên chủ tài khoản (ngân hàng) không trùng khớp với Họ và tên."
+  },
+  "form": {
+    "action": {
+      "view": "Xem ngân hàng cộng tác viên",
+      "update": "Cập nhật ngân hàng cộng tác viên",
+      "create": "Thêm mới ngân hàng cộng tác viên"
+    },
+    "field": {
+      "collaboratorId": "Cộng tác viên",
+      "bankId": "Ngân hàng",
+      "accountName": "Chủ tài khoản",
+      "accountNumber": "Số tài khoản"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "management": {
+    "title": "Partner Management"
+  },
+  "table": {
+    "companyCode": "Company Code",
+    "companyName": "Company Name",
+    "taxCode": "Tax Code",
+    "address": "Address",
+    "hotline": "Hotline",
+    "email": "Email"
+  },
+  "form": {
+    "field": {
+      "companyCode": "Company Code",
+      "companyName": "Company Name",
+      "taxCode": "Tax Code",
+      "address": "Address",
+      "hotline": "Hotline",
+      "email": "Email",
+      "status": "Status",
+      "note": "Note"
+    },
+    "action": {
+      "view": "View partner",
+      "update": "Update partner",
+      "create": "Create new partner"
+    }
+  },
+  "search": {
+    "companyCode": "Company Code",
+    "companyName": "Company Name",
+    "taxCode": "Tax Code",
+    "hotline": "Hotline",
+    "email": "Email",
+    "createdFromAt": "Created From At",
+    "createdToAt": "Created To At",
+    "updatedFromAt": "Updated From At",
+    "updatedToAt": "Updated To At"
+  },
+  "message": {
+    "createSuccess": "Partner created successfully",
+    "updateSuccess": "Partner updated successfully",
+    "deleteSuccess": "Partner deleted successfully",
+    "hasRecruitmentPostings": "Partner has recruitment postings. Cannot delete."
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete partner",
+      "description": "Are you sure you want to delete this partner?"
+    }
+  },
+  "export": {
+    "fileName": "Partners.xlsx"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "management": {
+    "title": "Collaborator KPI History Management"
+  },
+  "table": {
+    "collaborator": "Collaborator",
+    "period": "Period",
+    "totalCandidatesImported": "Total candidates imported",
+    "totalCandidatesPassedRound1": "Total candidates passed round 1",
+    "totalCandidatesPassedRound2": "Total candidates passed round 2",
+    "totalCandidatesOnboarded": "Total candidates onboarded",
+    "successRate": "Success rate",
+    "calculatedStartAt": "Calculated start time",
+    "calculatedEndAt": "Calculated end time"
+  },
+  "search": {
+    "collaborator": "Collaborator",
+    "period": "Period"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "management": {
+    "title": "Recruitment Process Management"
+  },
+  "table": {
+    "stt": "No.",
+    "processCode": "Process Code",
+    "processName": "Process Name",
+    "stage": "Stage",
+    "pass": "Pass",
+    "fail": "Fail",
+    "backup": "Backup",
+    "cancel": "Cancel",
+    "error": "Error",
+    "missedCall": "Missed call",
+    "waiting": "Waiting for info",
+    "finish": "Finish",
+    "status": "Status",
+    "note": "Note"
+  },
+  "tab": {
+    "generalInfo": "General Information",
+    "attachStatus": "Attach Status"
+  },
+  "form": {
+    "field": {
+      "processCode": "Process Code",
+      "processName": "Process Name",
+      "stage": "Stage",
+      "note": "Note"
+    },
+    "action": {
+      "view": "View Recruitment Process",
+      "edit": "Update Recruitment Process"
+    },
+    "generalInfo": "General Information",
+    "attachStatus": "Attach Status",
+    "attachStatusNotePlaceholder": "Note (required when checked, max 255 characters)",
+    "attachStatusNoteRequired": "Note is required when status is checked",
+    "attachStatusNoteMax255": "Note must not exceed 255 characters"
+  },
+  "stage": {
+    "PROCESSING": "Processing",
+    "TRANNING": "Training",
+    "ONBOARD": "Onboard",
+    "OFFBOARD": "Offboard",
+    "TODO": "Todo",
+    "INTERVIEW": "Interview",
+    "ONBOARD_WARRANTY": "Onboard Warranty"
+  },
+  "message": {
+    "updateSuccess": "Recruitment process updated successfully",
+    "saveError": "Error saving recruitment process"
+  },
+  "status": {
+    "PASS": "Pass",
+    "FAIL": "Fail",
+    "BACKUP": "Backup",
+    "CANCEL": "Cancel",
+    "ERROR": "Error",
+    "MISSED_CALL": "Missed call",
+    "WAITING": "Waiting for info",
+    "OFFBOARD": "Offboard"
+  },
+  "export": {
+    "fileName": "Recruitment process.xlsx"
+  }
+}

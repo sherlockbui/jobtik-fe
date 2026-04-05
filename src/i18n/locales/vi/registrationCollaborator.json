@@ -1,0 +1,100 @@
+{
+  "management": {
+    "title": "Yêu cầu đăng ký cộng tác viên"
+  },
+  "table": {
+    "createdBy": "Người gửi yêu cầu",
+    "createdAt": "Ngày gửi yêu cầu",
+    "status": "Trạng thái",
+    "userId": "User ID",
+    "username": "Tên đăng nhập",
+    "currentAddress": "Địa chỉ tạm trú/ liên hệ",
+    "fullName": "Tên khách cá nhân /doanh nghiệp",
+    "customerType": "Loại khách hàng",
+    "accountType": "Loại tài khoản",
+    "birthday": "Ngày sinh",
+    "gender": "Giới tính",
+    "phoneNumber": "Số điện thoại",
+    "email": "Email",
+    "identityNumber": "Số CCCD/Hộ chiếu",
+    "licenseNumber": "Số đăng ký kinh doanh",
+    "permanentAddress": "Địa chỉ thường trú / trụ sở"
+  },
+  "search": {
+    "username": "Tên đăng nhập",
+    "fullName": "Tên khách cá nhân /doanh nghiệp",
+    "phoneNumber": "Số điện thoại",
+    "identityOrLicense": "Số CCCD/HC/ĐKKD",
+    "customerType": "Loại khách hàng",
+    "status": "Trạng thái",
+    "requestFromDate": "Gửi yêu cầu từ ngày",
+    "requestToDate": "Gửi yêu cầu đến ngày"
+  },
+  "action": {
+    "approve": "Phê duyệt",
+    "reject": "Từ chối",
+    "rollback": "Rollback",
+    "reopen": "Mở lại yêu cầu",
+    "addBusiness": "Thêm mới doanh nghiệp",
+    "addPersonal": "Thêm mới cá nhân"
+  },
+  "confirm": {
+    "approveTitle": "Bạn có chắc chắn muốn phê duyệt yêu cầu này?",
+    "rejectTitle": "Bạn có chắc chắn muốn từ chối yêu cầu này?",
+    "rollbackTitle": "Bạn có chắc chắn muốn đưa yêu cầu này về chờ duyệt?"
+  },
+  "modal": {
+    "approveTitle": "Xác nhận phê duyệt yêu cầu",
+    "rejectTitle": "Xác nhận từ chối yêu cầu",
+    "rollbackTitle": "Xác nhận mở lại yêu cầu",
+    "reopenTitle": "Xác nhận mở lại yêu cầu",
+    "approveDescription": "Bạn có chắc chắn muốn phê duyệt yêu cầu trở thành cộng tác viên của tài khoản trên không?",
+    "rejectDescription": "Bạn có chắc chắn muốn từ chối yêu cầu trở thành cộng tác viên của tài khoản trên không?",
+    "rollbackDescription": "Bạn có chắc chắn muốn mở lại yêu cầu trở thành cộng tác viên của tài khoản trên không?",
+    "reopenDescription": "Bạn có chắc chắn muốn mở lại yêu cầu trở thành cộng tác viên của tài khoản trên không?",
+    "batchApproveDescription": "Bạn có chắc chắn muốn phê duyệt yêu cầu trở thành cộng tác viên của các tài khoản trên không?",
+    "batchRejectDescription": "Bạn có chắc chắn muốn từ chối yêu cầu trở thành cộng tác viên của các tài khoản trên không?",
+    "noteLabel": "Ghi chú",
+    "noteLabelRequired": "Ghi chú *",
+    "notePlaceholder": "Nhập nội dung",
+    "sendNotificationLabel": "Gửi thông báo phê duyệt qua ứng dụng JobTik",
+    "rejectSendNotificationLabel": "Gửi thông báo từ chối qua ứng dụng JobTik",
+    "approveExplanation": "Sau khi yêu cầu được phê duyệt, user có thể giới thiệu ứng viên và xem được các tính năng dành cho cộng tác viên trên ứng dụng JobTik."
+  },
+  "batchTable": {
+    "stt": "STT",
+    "verificationDoc": "Tài liệu xác thực",
+    "userId": "User ID",
+    "username": "Tên đăng nhập",
+    "fullName": "Tên khách cá nhân/Doanh nghiệp",
+    "customerType": "Loại khách hàng"
+  },
+  "messages": {
+    "approveSuccess": "Phê duyệt thành công",
+    "rejectSuccess": "Từ chối thành công",
+    "rollbackSuccess": "Rollback thành công",
+    "reopenSuccess": "Mở lại yêu cầu thành công",
+    "batchApproveSuccess": "Đã phê duyệt {{count}} yêu cầu",
+    "batchRejectSuccess": "Đã từ chối {{count}} yêu cầu",
+    "batchPartialFail": "Thành công {{success}}, thất bại {{failed}}",
+    "selectPendingToApprove": "Vui lòng chọn ít nhất một yêu cầu đang chờ duyệt để phê duyệt",
+    "selectPendingToReject": "Vui lòng chọn ít nhất một yêu cầu đang chờ duyệt để từ chối"
+  },
+  "export": {
+    "fileName": "Yeu_cau_dang_ky_cong_tac_vien.xlsx"
+  },
+  "form": {
+    "regisStatus": "Trạng thái đăng ký"
+  },
+  "verificationDoc": {
+    "modalTitle": "Xem tài liệu xác thực",
+    "businessDocument": "Tài liệu xác thực doanh nghiệp",
+    "frontIdentity": "Ảnh căn cước công dân mặt trước",
+    "backIdentity": "Ảnh căn cước công dân mặt sau",
+    "portrait": "Ảnh khuôn mặt",
+    "passport": "Ảnh hộ chiếu",
+    "electronicContract": "Hợp đồng điện tử",
+    "noDocuments": "Chưa có tài liệu xác thực",
+    "close": "Đóng"
+  }
+}

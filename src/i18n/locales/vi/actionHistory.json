@@ -1,0 +1,22 @@
+{
+  "action": {
+    "CREATE": "Thêm mới",
+    "PUBLISH": "Đăng ngay",
+    "UPDATE": "Cập nhật",
+    "DELETE": "Xóa",
+    "LOCK": "Khóa tài khoản",
+    "UNLOCK": "Mở khóa tài khoản",
+    "CHANGE_PHONE_NUMBER": "Thay đổi số điện thoại",
+    "ADD_BLACKLIST": "Thêm vào blacklist",
+    "REMOVE_BLACKLIST": "Xóa khỏi blacklist",
+    "APPROVE": "Phê duyệt",
+    "REJECT": "Từ chối",
+    "ROLLBACK": "Rollback",
+    "SCHEDULE": "Đặt lịch",
+    "EXPIRE": "Hết hạn",
+    "CANCEL": "Hủy",
+    "CLOSE": "Đóng tin",
+    "SUBMIT": "Gửi yêu cầu",
+    "UNAUTHENTICATED": "Hủy duyệt"
+  }
+}

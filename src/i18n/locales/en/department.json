@@ -1,0 +1,50 @@
+{
+  "management": {
+    "title": "Department Management"
+  },
+  "field": {
+    "code": "Department code",
+    "name": "Department name",
+    "description": "Description",
+    "note": "Note"
+  },
+  "form": {
+    "field": {
+      "code": "Department code",
+      "name": "Department name",
+      "description": "Description"
+    },
+    "action": {
+      "view": "View department information",
+      "update": "Update department information",
+      "create": "Create new department"
+    }
+  },
+  "message": {
+    "createSuccess": "Department created successfully",
+    "updateSuccess": "Department updated successfully",
+    "deleteSuccess": "Department deleted successfully",
+    "saveError": "Error saving department",
+    "deleteError": "Error deleting department",
+    "notFound": "Department not found",
+    "codeExists": "Department code already exists"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete department",
+      "description": "Are you sure you want to delete this department?"
+    }
+  },
+  "search": {
+    "code": "Department code",
+    "name": "Department name"
+  },
+  "table": {
+    "code": "Department code",
+    "name": "Department name",
+    "description": "Description"
+  },
+  "export": {
+    "fileName": "department.xlsx"
+  }
+}

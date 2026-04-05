@@ -1,0 +1,96 @@
+{
+  "management": {
+    "title": "Menu management"
+  },
+  "field": {
+    "code": "Menu code",
+    "name": "Menu name",
+    "position": "Position",
+    "url": "URL",
+    "icon": "Icon",
+    "parent": "Parent menu",
+    "location": "Location"
+  },
+  "form": {
+    "field": {
+      "code": "Menu code",
+      "name": "Menu name",
+      "position": "Position",
+      "url": "URL",
+      "icon": "Icon",
+      "parent": "Parent menu"
+    },
+    "action": {
+      "view": "View menu information",
+      "update": "Update menu information",
+      "create": "Create new menu"
+    }
+  },
+  "table": {
+    "code": "Menu code",
+    "name": "Menu name",
+    "position": "Position",
+    "url": "URL",
+    "icon": "Icon",
+    "parent": "Parent menu"
+  },
+  "message": {
+    "updateSuccess": "Menu updated successfully"
+  },
+  "search": {
+    "name": "Menu name",
+    "parent": "Parent menu"
+  },
+  "dashboard": "Dashboard",
+  "menu.management": "Menu Management",
+  "user.management": "User Management",
+  "role.management": "Role Management",
+  "permission.management": "Permission Management",
+  "basicData": "Category",
+  "location": "Administrative Boundaries",
+  "system": "System",
+  "collaborator": "Collaborator",
+  "recruitment": "Recruitment",
+  "category.management": "Career/Industry",
+  "position.management": "Position",
+  "bank.management": "Bank",
+  "level.management": "Level",
+  "country.management": "Country",
+  "province.management": "Province/City",
+  "district.management": "District",
+  "commune.management": "Commune/Ward",
+  "appVersion.management": "App Version",
+  "collaborator.management": "Collaborator",
+  "registrationCollaborator.management": "Collaborator Registration Request",
+  "collaboratorReward.management": "Collaborator Reward",
+  "collaboratorViolation.management": "Collaborator Violation",
+  "violationType.management": "Violation Type",
+  "kpiTarget.management": "KPI Target",
+  "collaboratorLevel.management": "Level",
+  "collaboratorBank.management": "Collaborator Bank",
+  "collaboratorKpiHistory.management": "Collaborator KPI History",
+  "collaboratorKpiTarget.management": "Collaborator KPI Target",
+  "candidate.management": "Candidate",
+  "candidateApplication.management": "Candidate Application",
+  "recruitmentPosting.management": "Recruitment Posting",
+  "electronicContractTemplate.management": "Electronic Contract Template",
+  "policy.management": "Terms and Policies",
+  "department.management": "Department Management",
+  "jobtikAccount": "Jobtik Account Management",
+  "collaboratorManagement": "Collaborator Management",
+  "recruitmentManagement": "Recruitment Management",
+  "candidateManagement": "Candidate Management",
+  "employeeManagement": "Employee Management",
+  "notificationManagement": "Notification Management",
+  "partner.management": "Partner Management",
+  "workingType.management": "Working Type",
+  "mentProcess.management": "Recruitment Process",
+  "jobtikAccount.management": "JobTik Account Management",
+  "restrictAccount.management": "Restrict Account Management",
+  "application.management": "Application Management",
+  "applicationLog.management": "API Access History",
+  "message.management": "OTP Report",
+  "auditLog.management": "System History",
+  "auditLog": "System History",
+  "zns.management": "Zalo Notification Service"
+}

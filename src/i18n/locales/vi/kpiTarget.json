@@ -1,0 +1,41 @@
+{
+  "management": {
+    "title": "Quản lý KPI mục tiêu"
+  },
+  "table": {
+    "period": "Kỳ",
+    "collaboratorLevel": "Trình độ cộng tác viên",
+    "targetCandidatesImported": "Mục tiêu ứng viên đã nhập",
+    "targetCandidatesPassedRound1": "Mục tiêu ứng viên đã qua vòng 1",
+    "targetCandidatesPassedRound2": "Mục tiêu ứng viên đã qua vòng 2",
+    "targetCandidatesOnboarded": "Mục tiêu ứng viên đã onboard"
+  },
+  "search": {
+    "period": "Kỳ",
+    "collaboratorLevel": "Trình độ cộng tác viên"
+  },
+  "form": {
+    "action": {
+      "view": "Chi tiết KPI mục tiêu",
+      "update": "Cập nhật KPI mục tiêu",
+      "create": "Thêm mới KPI mục tiêu"
+    },
+    "period": "Kỳ",
+    "targetCandidatesImported": "Mục tiêu ứng viên đã nhập",
+    "targetCandidatesPassedRound1": "Mục tiêu ứng viên đã qua vòng 1",
+    "targetCandidatesPassedRound2": "Mục tiêu ứng viên đã qua vòng 2",
+    "targetCandidatesOnboarded": "Mục tiêu ứng viên đã onboard",
+    "collaboratorLevelId": "Trình độ cộng tác viên"
+  },
+  "message": {
+    "createSuccess": "Thêm mới KPI mục tiêu thành công",
+    "updateSuccess": "Cập nhật KPI mục tiêu thành công",
+    "deleteSuccess": "Xóa KPI mục tiêu thành công"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa KPI mục tiêu",
+      "description": "Bạn có chắc chắn muốn xóa KPI mục tiêu này không?"
+    }
+  }
+}

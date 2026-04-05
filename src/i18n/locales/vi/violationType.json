@@ -1,0 +1,37 @@
+{
+  "management": {
+    "title": "Quản lý loại vi phạm"
+  },
+  "form": {
+    "field": {
+      "code": "Mã loại vi phạm",
+      "name": "Tên loại vi phạm",
+      "description": "Mô tả",
+      "status": "Trạng thái hoạt động"
+    },
+    "action": {
+      "view": "Xem loại vi phạm",
+      "update": "Cập nhật loại vi phạm",
+      "create": "Thêm mới loại vi phạm"
+    }
+  },
+  "table": {
+    "code": "Mã loại vi phạm",
+    "name": "Tên loại vi phạm"
+  },
+  "search": {
+    "code": "Mã loại vi phạm",
+    "name": "Tên loại vi phạm"
+  },
+  "message": {
+    "createSuccess": "Thêm mới loại vi phạm thành công",
+    "updateSuccess": "Cập nhật loại vi phạm thành công",
+    "deleteSuccess": "Xóa loại vi phạm thành công"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa loại vi phạm",
+      "description": "Bạn có chắc chắn muốn xóa loại vi phạm này không?"
+    }
+  }
+}

@@ -1,0 +1,1214 @@
+{
+  "category": {
+    "name": {
+      "required": "Tên danh mục là bắt buộc",
+      "string": "Tên danh mục phải là chuỗi ký tự",
+      "max": "Tên danh mục không được vượt quá 255 ký tự",
+      "unique": "Tên danh mục đã tồn tại"
+    },
+    "code": {
+      "required": "Mã danh mục là bắt buộc",
+      "string": "Mã danh mục phải là chuỗi ký tự",
+      "unique": "Mã danh mục đã tồn tại",
+      "max": "Mã danh mục không được vượt quá 255 ký tự"
+    },
+    "description": {
+      "string": "Mô tả phải là chuỗi ký tự"
+    },
+    "status": {
+      "integer": "Trạng thái hoạt động phải là số nguyên"
+    },
+    "hasRecruitmentPostings": "Danh mục đã được sử dụng",
+    "notFound": "Không tìm thấy danh mục",
+    "createSuccess": "Thêm danh mục thành công",
+    "updateSuccess": "Cập nhật danh mục thành công",
+    "deleteSuccess": "Xóa danh mục thành công",
+    "codeExists": "Mã danh mục đã tồn tại"
+  },
+  "position": {
+    "name": {
+      "required": "Tên vị trí là bắt buộc",
+      "string": "Tên vị trí phải là chuỗi ký tự",
+      "max": "Tên vị trí không được vượt quá 255 ký tự",
+      "unique": "Tên vị trí đã tồn tại"
+    },
+    "code": {
+      "required": "Mã vị trí là bắt buộc",
+      "string": "Mã vị trí phải là chuỗi ký tự",
+      "unique": "Mã vị trí đã tồn tại",
+      "max": "Mã vị trí không được vượt quá 255 ký tự"
+    },
+    "description": {
+      "string": "Mô tả phải là chuỗi ký tự"
+    },
+    "status": {
+      "integer": "Trạng thái hoạt động phải là số nguyên"
+    },
+    "hasRecruitmentPostings": "Vị trí đã được sử dụng",
+    "notFound": "Không tìm thấy vị trí",
+    "createSuccess": "Thêm vị trí thành công",
+    "updateSuccess": "Cập nhật vị trí thành công",
+    "deleteSuccess": "Xóa vị trí thành công",
+    "codeExists": "Mã vị trí đã tồn tại"
+  },
+  "recruitmentAddress": {
+    "inUseCannotDelete": "Địa chỉ đã được sử dụng, không thể xóa"
+  },
+  "level": {
+    "name": {
+      "required": "Tên trình độ là bắt buộc",
+      "unique": "Tên trình độ đã tồn tại",
+      "string": "Tên trình độ phải là chuỗi ký tự",
+      "max": "Tên trình độ không được vượt quá 255 ký tự"
+    },
+    "code": {
+      "required": "Mã trình độ là bắt buộc",
+      "string": "Mã trình độ phải là chuỗi ký tự",
+      "unique": "Mã trình độ đã tồn tại",
+      "max": "Mã trình độ không được vượt quá 255 ký tự"
+    },
+    "hasRecruitmentPostings": "Trình độ đã được sử dụng",
+    "notFound": "Không tìm thấy trình độ",
+    "createSuccess": "Thêm trình độ thành công",
+    "updateSuccess": "Cập nhật trình độ thành công",
+    "deleteSuccess": "Xóa trình độ thành công",
+    "codeExists": "Mã trình độ đã tồn tại"
+  },
+  "bank": {
+    "code": {
+      "required": "Mã ngân hàng là bắt buộc",
+      "string": "Mã ngân hàng phải là chuỗi ký tự",
+      "max": "Mã ngân hàng không được vượt quá 255 ký tự",
+      "unique": "Mã ngân hàng đã tồn tại"
+    },
+    "fullName": {
+      "required": "Tên ngân hàng là bắt buộc",
+      "string": "Tên ngân hàng phải là chuỗi ký tự",
+      "max": "Tên ngân hàng không được vượt quá 255 ký tự",
+      "unique": "Tên ngân hàng đã tồn tại"
+    },
+    "shortName": {
+      "required": "Tên ngân hàng là bắt buộc",
+      "string": "Tên ngân hàng phải là chuỗi ký tự",
+      "max": "Tên ngân hàng không được vượt quá 255 ký tự",
+      "unique": "Tên ngân hàng đã tồn tại"
+    },
+    "logo": {
+      "required": "Logo ngân hàng là bắt buộc",
+      "image": "Logo ngân hàng phải là ảnh",
+      "mimes": "Logo ngân hàng phải là file ảnh (jpeg, png, jpg)",
+      "max": "Logo ngân hàng không được vượt quá 10MB"
+    },
+    "status": {
+      "required": "Trạng thái là bắt buộc",
+      "integer": "Trạng thái phải là số nguyên",
+      "in": "Trạng thái phải là 0 hoặc 1"
+    },
+    "hasCollaboratorBanks": "Ngân hàng đã được sử dụng",
+    "notFound": "Không tìm thấy ngân hàng",
+    "createSuccess": "Thêm ngân hàng thành công",
+    "updateSuccess": "Cập nhật ngân hàng thành công",
+    "deleteSuccess": "Xóa ngân hàng thành công"
+  },
+  "menuItem": {
+    "code": {
+      "required": "Mã menu là bắt buộc",
+      "string": "Mã menu phải là chuỗi ký tự",
+      "unique": "Mã menu đã tồn tại",
+      "max": "Mã menu không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên menu là bắt buộc",
+      "string": "Tên menu phải là chuỗi ký tự",
+      "max": "Tên menu không được vượt quá 255 ký tự"
+    },
+    "position": {
+      "integer": "Vị trí phải là số nguyên",
+      "min": "Vị trí phải lớn hơn hoặc bằng 0"
+    },
+    "icon": {
+      "string": "Icon phải là chuỗi ký tự",
+      "max": "Icon không được vượt quá 255 ký tự"
+    },
+    "url": {
+      "string": "URL phải là chuỗi ký tự",
+      "max": "URL không được vượt quá 255 ký tự"
+    },
+    "parentId": {
+      "integer": "Menu cha phải là số nguyên",
+      "exists": "Menu cha không tồn tại"
+    },
+    "notFound": "Không tìm thấy mục menu",
+    "createSuccess": "Thêm menu thành công",
+    "updateSuccess": "Cập nhật menu thành công",
+    "deleteSuccess": "Xóa menu thành công"
+  },
+  "department": {
+    "code": {
+      "required": "Mã phòng ban là bắt buộc",
+      "string": "Mã phòng ban phải là chuỗi ký tự",
+      "unique": "Mã phòng ban đã tồn tại",
+      "max": "Mã phòng ban không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên phòng ban là bắt buộc",
+      "string": "Tên phòng ban phải là chuỗi ký tự",
+      "max": "Tên phòng ban không được vượt quá 255 ký tự",
+      "unique": "Tên phòng ban đã tồn tại"
+    },
+    "description": {
+      "string": "Mô tả phải là chuỗi ký tự"
+    },
+    "hasUsers": "Phòng ban đã được sử dụng",
+    "notFound": "Không tìm thấy phòng ban",
+    "createSuccess": "Thêm phòng ban thành công",
+    "updateSuccess": "Cập nhật phòng ban thành công",
+    "deleteSuccess": "Xóa phòng ban thành công",
+    "codeExists": "Mã phòng ban đã tồn tại"
+  },
+  "role": {
+    "notFound": "Không tìm thấy vai trò",
+    "createSuccess": "Thêm vai trò thành công",
+    "updateSuccess": "Cập nhật vai trò thành công",
+    "deleteSuccess": "Xóa vai trò thành công",
+    "hasUsers": "Role đã được sử dụng",
+    "name": {
+      "required": "Tên role là bắt buộc",
+      "string": "Tên role phải là chuỗi ký tự",
+      "max": "Tên role không được vượt quá 255 ký tự",
+      "unique": "Tên role đã tồn tại"
+    },
+    "code": {
+      "required": "Mã role là bắt buộc",
+      "string": "Mã role phải là chuỗi ký tự",
+      "unique": "Mã role đã tồn tại",
+      "max": "Mã role không được vượt quá 255 ký tự"
+    },
+    "description": {
+      "string": "Mô tả phải là chuỗi ký tự"
+    },
+    "permissionIds": {
+      "required": "Danh sách quyền là bắt buộc",
+      "array": "Danh sách quyền phải là mảng",
+      "integer": "ID quyền phải là số nguyên",
+      "exists": "Quyền không tồn tại"
+    }
+  },
+  "document": {
+    "fileName": {
+      "required": "Tên file là bắt buộc",
+      "string": "Tên file phải là chuỗi ký tự",
+      "max": "Tên file không được vượt quá 250 ký tự"
+    },
+    "description": {
+      "string": "Mô tả phải là chuỗi ký tự",
+      "max": "Mô tả không được vượt quá 250 ký tự"
+    },
+    "fileExtension": {
+      "string": "Phần mở rộng file phải là chuỗi ký tự",
+      "max": "Phần mở rộng file không được vượt quá 10 ký tự"
+    },
+    "filePath": {
+      "string": "Đường dẫn file phải là chuỗi ký tự",
+      "max": "Đường dẫn file không được vượt quá 500 ký tự"
+    },
+    "fileUrl": {
+      "string": "URL file phải là chuỗi ký tự",
+      "max": "URL file không được vượt quá 500 ký tự"
+    },
+    "versionDate": {
+      "date": "Ngày phiên bản không đúng định dạng"
+    },
+    "versionNumber": {
+      "string": "Số phiên bản phải là chuỗi ký tự",
+      "max": "Số phiên bản không được vượt quá 10 ký tự"
+    },
+    "versionNote": {
+      "string": "Ghi chú phiên bản phải là chuỗi ký tự",
+      "max": "Ghi chú phiên bản không được vượt quá 250 ký tự"
+    },
+    "status": {
+      "integer": "Trạng thái phải là số nguyên"
+    },
+    "isLocked": {
+      "integer": "Trạng thái khóa phải là số nguyên"
+    },
+    "fileSize": {
+      "numeric": "Kích thước file phải là số"
+    },
+    "notFound": "Không tìm thấy tài liệu",
+    "createSuccess": "Thêm tài liệu thành công",
+    "updateSuccess": "Cập nhật tài liệu thành công",
+    "deleteSuccess": "Xóa tài liệu thành công"
+  },
+  "recruitmentPosting": {
+    "address": {
+      "mixedCommuneMerge": "Không thể sử dụng nhiều loại địa chỉ trong cùng một tin tuyển dụng."
+    },
+    "code": {
+      "required": "Mã tin tuyển dụng là bắt buộc",
+      "string": "Mã tin tuyển dụng phải là chuỗi ký tự",
+      "unique": "Mã tin tuyển dụng đã tồn tại",
+      "max": "Mã tin tuyển dụng không được vượt quá 100 ký tự"
+    },
+    "categoryId": {
+      "required": "Danh mục là bắt buộc",
+      "integer": "Danh mục phải là số nguyên",
+      "exists": "Danh mục không tồn tại"
+    },
+    "levelId": {
+      "required": "Trình độ là bắt buộc",
+      "integer": "Trình độ phải là số nguyên",
+      "exists": "Trình độ không tồn tại"
+    },
+    "positionId": {
+      "required": "Vị trí là bắt buộc",
+      "integer": "Vị trí phải là số nguyên",
+      "exists": "Vị trí không tồn tại"
+    },
+    "title": {
+      "required": "Tiêu đề là bắt buộc",
+      "string": "Tiêu đề phải là chuỗi ký tự",
+      "max": "Tiêu đề không được vượt quá 255 ký tự"
+    },
+    "requirement": {
+      "string": "Yêu cầu phải là chuỗi ký tự"
+    },
+    "benefits": {
+      "string": "Quyền lợi phải là chuỗi ký tự"
+    },
+    "description": {
+      "string": "Mô tả phải là chuỗi ký tự"
+    },
+    "salaryMin": {
+      "numeric": "Lương tối thiểu phải là số",
+      "min": "Lương tối thiểu phải lớn hơn hoặc bằng 0"
+    },
+    "salaryMax": {
+      "numeric": "Lương tối đa phải là số",
+      "min": "Lương tối đa phải lớn hơn hoặc bằng 0"
+    },
+    "dataBonus": {
+      "numeric": "Thưởng dữ liệu phải là số",
+      "min": "Thưởng dữ liệu phải lớn hơn hoặc bằng 0"
+    },
+    "onboardingBonus": {
+      "numeric": "Thưởng onboarding phải là số",
+      "min": "Thưởng onboarding phải lớn hơn hoặc bằng 0"
+    },
+    "probationPeriod": {
+      "integer": "Thời gian thử việc phải là số nguyên",
+      "min": "Thời gian thử việc phải lớn hơn hoặc bằng 0"
+    },
+    "warrantyPeriod": {
+      "integer": "Thời gian bảo hành phải là số nguyên",
+      "min": "Thời gian bảo hành phải lớn hơn hoặc bằng 0"
+    },
+    "isHot": {
+      "boolean": "Tin hot phải là giá trị boolean"
+    },
+    "isUrgent": {
+      "boolean": "Tin gấp phải là giá trị boolean"
+    },
+    "workingTime": {
+      "string": "Thời gian làm việc phải là chuỗi ký tự",
+      "max": "Thời gian làm việc không được vượt quá 255 ký tự"
+    },
+    "publishedDate": {
+      "date": "Ngày xuất bản không đúng định dạng"
+    },
+    "expiryAt": {
+      "date": "Ngày hết hạn không đúng định dạng"
+    },
+    "status": {
+      "string": "Trạng thái phải là chuỗi ký tự",
+      "in": "Trạng thái không hợp lệ"
+    },
+    "postingAddresses": {
+      "array": "Danh sách địa chỉ phải là mảng",
+      "address": {
+        "required": "Địa chỉ là bắt buộc",
+        "string": "Địa chỉ phải là chuỗi ký tự"
+      }
+    },
+    "notFound": "Không tìm thấy tin tuyển dụng",
+    "createSuccess": "Thêm tin tuyển dụng thành công",
+    "updateSuccess": "Cập nhật tin tuyển dụng thành công",
+    "deleteSuccess": "Xóa tin tuyển dụng thành công",
+    "alreadyClosed": "Tin tuyển dụng đã được đóng.",
+    "cannotDeletePublished": "Không thể xóa tin tuyển dụng đã được đăng.",
+    "cannotDeleteExpired": "Không thể xóa tin tuyển dụng đã hết hạn.",
+    "cannotDeleteClosed": "Không thể xóa tin tuyển dụng đã được đóng.",
+    "hasApplications": "Không thể xóa tin tuyển dụng đã có hồ sơ ứng tuyển.",
+    "closeSuccess": "Đã dừng tuyển dụng thành công",
+    "expiryMustBeGreaterOrEqualNow": "Hạn ứng tuyển phải lớn hơn hoặc bằng ngày hiện tại",
+    "expiryMustBeGreaterThanPublishedDate": "Hạn ứng tuyển phải lớn hơn ngày đăng tin",
+    "publishedDateMustBeFuture": "Ngày đăng tin phải trong tương lai"
+  },
+  "candidate": {
+    "userId": {
+      "integer": "Người dùng phải là số nguyên",
+      "exists": "Người dùng không tồn tại"
+    },
+    "fullName": {
+      "required": "Họ và tên là bắt buộc",
+      "string": "Họ và tên phải là chuỗi ký tự",
+      "max": "Họ và tên không được vượt quá 255 ký tự"
+    },
+    "phoneNumber": {
+      "required": "Số điện thoại là bắt buộc",
+      "string": "Số điện thoại phải là chuỗi ký tự",
+      "max": "Số điện thoại không được vượt quá 20 ký tự"
+    },
+    "levelId": {
+      "integer": "Trình độ phải là số nguyên",
+      "exists": "Trình độ không tồn tại"
+    },
+    "email": {
+      "email": "Email phải là địa chỉ email hợp lệ",
+      "max": "Email không được vượt quá 255 ký tự"
+    },
+    "dob": {
+      "date": "Ngày sinh không đúng định dạng"
+    },
+    "experienceYears": {
+      "integer": "Số năm kinh nghiệm phải là số nguyên",
+      "min": "Số năm kinh nghiệm phải lớn hơn hoặc bằng 0"
+    },
+    "experienceDescription": {
+      "string": "Mô tả kinh nghiệm phải là chuỗi ký tự"
+    },
+    "addressType": {
+      "string": "Loại địa chỉ phải là chuỗi ký tự",
+      "in": "Loại địa chỉ không hợp lệ"
+    },
+    "addressLine": {
+      "string": "Địa chỉ chi tiết phải là chuỗi ký tự",
+      "max": "Địa chỉ chi tiết không được vượt quá 255 ký tự"
+    },
+    "source": {
+      "string": "Nguồn phải là chuỗi ký tự",
+      "max": "Nguồn không được vượt quá 255 ký tự"
+    },
+    "communeId": {
+      "required": "Phường/xã là bắt buộc",
+      "integer": "Phường/xã phải là số nguyên",
+      "exists": "Phường/xã không tồn tại"
+    },
+    "heightCm": {
+      "numeric": "Chiều cao phải là số",
+      "min": "Chiều cao phải lớn hơn hoặc bằng 0"
+    },
+    "weightKg": {
+      "numeric": "Cân nặng phải là số",
+      "min": "Cân nặng phải lớn hơn hoặc bằng 0"
+    },
+    "notFound": "Không tìm thấy ứng viên",
+    "createSuccess": "Thêm ứng viên thành công",
+    "updateSuccess": "Cập nhật ứng viên thành công",
+    "deleteSuccess": "Xóa ứng viên thành công"
+  },
+  "collaborator": {
+    "userId": {
+      "required": "Người dùng là bắt buộc",
+      "integer": "Người dùng phải là số nguyên",
+      "exists": "Người dùng không tồn tại",
+      "unique": "Người dùng đã tồn tại"
+    },
+    "levelId": {
+      "integer": "Trình độ phải là số nguyên",
+      "exists": "Trình độ không tồn tại"
+    },
+    "lastLevelUpdatedAt": {
+      "date": "Ngày cập nhật trình độ không đúng định dạng"
+    },
+    "approvedBy": {
+      "string": "Người phê duyệt phải là chuỗi ký tự",
+      "max": "Người phê duyệt không được vượt quá 36 ký tự"
+    },
+    "approvedDate": {
+      "date": "Ngày phê duyệt không đúng định dạng"
+    },
+    "notPending": "Chỉ được phê duyệt/từ chối khi yêu cầu đang ở trạng thái chờ duyệt",
+    "userInactive": "Chỉ thao tác khi tài khoản user đang hoạt động",
+    "notRejected": "Chỉ rollback khi yêu cầu đang ở trạng thái từ chối",
+    "note": {
+      "string": "Ghi chú phải là chuỗi ký tự",
+      "max": "Ghi chú không được vượt quá 128 ký tự"
+    },
+    "totalCommissionAmount": {
+      "numeric": "Tổng tiền hoa hồng phải là số",
+      "min": "Tổng tiền hoa hồng phải lớn hơn hoặc bằng 0"
+    },
+    "totalCommissionPaid": {
+      "numeric": "Tổng tiền hoa hồng đã trả phải là số",
+      "min": "Tổng tiền hoa hồng đã trả phải lớn hơn hoặc bằng 0"
+    },
+    "identityNumber": {
+      "string": "Số CMND/CCCD phải là chuỗi ký tự",
+      "max": "Số CMND/CCCD không được vượt quá 20 ký tự"
+    },
+    "identityIssuedDate": {
+      "date": "Ngày cấp CMND/CCCD không đúng định dạng",
+      "beforeExpiredDate": "Ngày cấp phải nhỏ hơn ngày hết hạn"
+    },
+    "identityIssuedPlace": {
+      "string": "Nơi cấp CMND/CCCD phải là chuỗi ký tự",
+      "max": "Nơi cấp CMND/CCCD không được vượt quá 255 ký tự"
+    },
+    "businessLicenseNumber": {
+      "string": "Số giấy phép kinh doanh phải là chuỗi ký tự",
+      "max": "Số giấy phép kinh doanh không được vượt quá 100 ký tự"
+    },
+    "businessRegisteredDate": {
+      "date": "Ngày đăng ký kinh doanh không đúng định dạng"
+    },
+    "taxCode": {
+      "string": "Mã số thuế phải là chuỗi ký tự",
+      "max": "Mã số thuế không được vượt quá 50 ký tự"
+    },
+    "notFound": "Không tìm thấy cộng tác viên",
+    "createSuccess": "Thêm cộng tác viên thành công",
+    "updateSuccess": "Cập nhật cộng tác viên thành công",
+    "deleteSuccess": "Xóa cộng tác viên thành công",
+    "notApproved": "Chỉ thao tác khi yêu cầu đã được phê duyệt",
+    "userTypeNotAllowed": "Loại tài khoản không được phép",
+    "userNotActive": "Tài khoản không đang hoạt động",
+    "userAlreadyVerified": "Tài khoản đã được xác thực",
+    "identityNumberExists": "Số CMND/CCCD đã tồn tại",
+    "passportExists": "Số hộ chiếu đã tồn tại",
+    "userAlreadyExists": "Người dùng đã tồn tại cộng tác viên",
+    "notRejectedOrUnauthenticated": "Chỉ rollback khi yêu cầu đang ở trạng thái từ chối hoặc chưa xác thực"
+  },
+  "country": {
+    "code": {
+      "required": "Mã quốc gia là bắt buộc",
+      "string": "Mã quốc gia phải là chuỗi ký tự",
+      "unique": "Mã quốc gia đã tồn tại",
+      "max": "Mã quốc gia không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên quốc gia là bắt buộc",
+      "string": "Tên quốc gia phải là chuỗi ký tự",
+      "unique": "Tên quốc gia đã tồn tại",
+      "max": "Tên quốc gia không được vượt quá 255 ký tự"
+    },
+    "hasProvinces": "Quốc gia đã được sử dụng",
+    "notFound": "Không tìm thấy quốc gia",
+    "createSuccess": "Thêm quốc gia thành công",
+    "updateSuccess": "Cập nhật quốc gia thành công",
+    "deleteSuccess": "Xóa quốc gia thành công"
+  },
+  "province": {
+    "code": {
+      "required": "Mã tỉnh/thành phố là bắt buộc",
+      "string": "Mã tỉnh/thành phố phải là chuỗi ký tự",
+      "unique": "Mã tỉnh/thành phố đã tồn tại",
+      "max": "Mã tỉnh/thành phố không được vượt quá 255 ký tự"
+    },
+    "countryId": {
+      "required": "Quốc gia là bắt buộc",
+      "integer": "Quốc gia phải là số nguyên",
+      "exists": "Quốc gia không tồn tại"
+    },
+    "name": {
+      "required": "Tên tỉnh/thành phố là bắt buộc",
+      "string": "Tên tỉnh/thành phố phải là chuỗi ký tự",
+      "unique": "Tên tỉnh/thành phố đã tồn tại",
+      "max": "Tên tỉnh/thành phố không được vượt quá 255 ký tự"
+    },
+    "hasDistricts": "Tỉnh/thành phố đã được sử dụng",
+    "notFound": "Không tìm thấy tỉnh/thành phố",
+    "createSuccess": "Thêm tỉnh/thành phố thành công",
+    "updateSuccess": "Cập nhật tỉnh/thành phố thành công",
+    "deleteSuccess": "Xóa tỉnh/thành phố thành công"
+  },
+  "district": {
+    "provinceId": {
+      "required": "Tỉnh/thành phố là bắt buộc",
+      "integer": "Tỉnh/thành phố phải là số nguyên",
+      "exists": "Tỉnh/thành phố không tồn tại"
+    },
+    "code": {
+      "required": "Mã quận/huyện là bắt buộc",
+      "string": "Mã quận/huyện phải là chuỗi ký tự",
+      "unique": "Mã quận/huyện đã tồn tại",
+      "max": "Mã quận/huyện không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên quận/huyện là bắt buộc",
+      "string": "Tên quận/huyện phải là chuỗi ký tự",
+      "unique": "Tên quận/huyện đã tồn tại",
+      "max": "Tên quận/huyện không được vượt quá 255 ký tự"
+    },
+    "hasCommunes": "Quận/huyện đã được sử dụng",
+    "notFound": "Không tìm thấy quận/huyện",
+    "createSuccess": "Thêm quận/huyện thành công",
+    "updateSuccess": "Cập nhật quận/huyện thành công",
+    "deleteSuccess": "Xóa quận/huyện thành công"
+  },
+  "commune": {
+    "districtId": {
+      "required": "Quận/huyện là bắt buộc",
+      "integer": "Quận/huyện phải là số nguyên",
+      "exists": "Quận/huyện không tồn tại"
+    },
+    "code": {
+      "required": "Mã phường/xã là bắt buộc",
+      "string": "Mã phường/xã phải là chuỗi ký tự",
+      "unique": "Mã phường/xã đã tồn tại",
+      "max": "Mã phường/xã không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên phường/xã là bắt buộc",
+      "string": "Tên phường/xã phải là chuỗi ký tự",
+      "unique": "Tên phường/xã đã tồn tại",
+      "max": "Tên phường/xã không được vượt quá 255 ký tự"
+    },
+    "notFound": "Không tìm thấy phường/xã",
+    "createSuccess": "Thêm phường/xã thành công",
+    "updateSuccess": "Cập nhật phường/xã thành công",
+    "deleteSuccess": "Xóa phường/xã thành công"
+  },
+  "appVersion": {
+    "version": {
+      "required": "Phiên bản là bắt buộc",
+      "string": "Phiên bản phải là chuỗi ký tự",
+      "max": "Phiên bản không được vượt quá 50 ký tự"
+    },
+    "platform": {
+      "string": "Nền tảng phải là chuỗi ký tự",
+      "in": "Nền tảng không hợp lệ"
+    },
+    "notFound": "Không tìm thấy phiên bản ứng dụng",
+    "createSuccess": "Thêm phiên bản thành công",
+    "updateSuccess": "Cập nhật phiên bản thành công",
+    "deleteSuccess": "Xóa phiên bản thành công"
+  },
+  "candidateApplication": {
+    "isSyncPrm": "Hồ sơ phải ở trạng thái chưa đồng bộ PRM",
+    "candidateId": {
+      "required": "Ứng viên là bắt buộc",
+      "integer": "Ứng viên phải là số nguyên",
+      "exists": "Ứng viên không tồn tại"
+    },
+    "recruitmentPostingId": {
+      "required": "Tin tuyển dụng là bắt buộc",
+      "integer": "Tin tuyển dụng phải là số nguyên",
+      "exists": "Tin tuyển dụng không tồn tại"
+    },
+    "appliedAt": {
+      "date": "Ngày ứng tuyển không đúng định dạng"
+    },
+    "status": {
+      "string": "Trạng thái phải là chuỗi ký tự",
+      "in": "Trạng thái không hợp lệ"
+    },
+    "interviewRound1Date": {
+      "date": "Ngày phỏng vấn vòng 1 không đúng định dạng"
+    },
+    "interviewRound1Result": {
+      "string": "Kết quả phỏng vấn vòng 1 phải là chuỗi ký tự",
+      "in": "Kết quả phỏng vấn vòng 1 không hợp lệ"
+    },
+    "interviewRound2Date": {
+      "date": "Ngày phỏng vấn vòng 2 không đúng định dạng"
+    },
+    "interviewRound2Result": {
+      "string": "Kết quả phỏng vấn vòng 2 phải là chuỗi ký tự",
+      "in": "Kết quả phỏng vấn vòng 2 không hợp lệ"
+    },
+    "onboardDate": {
+      "date": "Ngày onboard không đúng định dạng"
+    },
+    "warrantyEndDate": {
+      "date": "Ngày kết thúc bảo hành không đúng định dạng"
+    },
+    "scan": {
+      "recruitmentProcessStatusId": {
+        "required": "Trạng thái quy trình là bắt buộc",
+        "exists": "Trạng thái quy trình không hợp lệ"
+      },
+      "note": {
+        "max": "Ghi chú không được vượt quá {{max}} ký tự"
+      },
+      "isNotification": {
+        "boolean": "Trường gửi thông báo phải là có hoặc không"
+      },
+      "failed": "Scan hồ sơ thất bại",
+      "onlyWhenSubmit": "Chỉ được scan khi quy trình hồ sơ hiện tại là Nộp hồ sơ",
+      "statusMustBelongToScan": "Trạng thái quy trình phải thuộc quy trình Scan hồ sơ",
+      "duplicatePhoneInProcess": "Số điện thoại trùng với hồ sơ khác trong quy trình",
+      "duplicateIdentityInProcess": "Số CMND/CCCD trùng với hồ sơ khác trong quy trình"
+    },
+    "rollback": {
+      "onlyWhenScan": "Chỉ được rollback khi quy trình hồ sơ hiện tại là Scan hồ sơ",
+      "note": {
+        "max": "Ghi chú không được vượt quá {{max}} ký tự"
+      }
+    },
+    "bulkScan": {
+      "ids": {
+        "required": "Danh sách hồ sơ là bắt buộc",
+        "array": "Danh sách hồ sơ không hợp lệ",
+        "min": "Cần chọn ít nhất một hồ sơ",
+        "exists": "Một hoặc nhiều hồ sơ không tồn tại"
+      }
+    },
+    "notFound": "Không tìm thấy hồ sơ ứng tuyển",
+    "createSuccess": "Thêm hồ sơ ứng tuyển thành công",
+    "updateSuccess": "Cập nhật hồ sơ ứng tuyển thành công",
+    "deleteSuccess": "Xóa hồ sơ ứng tuyển thành công"
+  },
+  "kpiTarget": {
+    "period": {
+      "string": "Kỳ phải là chuỗi ký tự",
+      "max": "Kỳ không được vượt quá 150 ký tự"
+    },
+    "targetCandidatesImported": {
+      "integer": "Mục tiêu ứng viên đã nhập phải là số nguyên",
+      "min": "Mục tiêu ứng viên đã nhập phải lớn hơn hoặc bằng 0"
+    },
+    "targetCandidatesPassedRound1": {
+      "integer": "Mục tiêu ứng viên đã qua vòng 1 phải là số nguyên",
+      "min": "Mục tiêu ứng viên đã qua vòng 1 phải lớn hơn hoặc bằng 0"
+    },
+    "targetCandidatesPassedRound2": {
+      "integer": "Mục tiêu ứng viên đã qua vòng 2 phải là số nguyên",
+      "min": "Mục tiêu ứng viên đã qua vòng 2 phải lớn hơn hoặc bằng 0"
+    },
+    "targetCandidatesOnboarded": {
+      "integer": "Mục tiêu ứng viên đã onboard phải là số nguyên",
+      "min": "Mục tiêu ứng viên đã onboard phải lớn hơn hoặc bằng 0"
+    },
+    "collaboratorLevelId": {
+      "integer": "Trình độ cộng tác viên phải là số nguyên",
+      "exists": "Trình độ cộng tác viên không tồn tại"
+    },
+    "notFound": "Không tìm thấy mục tiêu KPI",
+    "createSuccess": "Thêm mục tiêu KPI thành công",
+    "updateSuccess": "Cập nhật mục tiêu KPI thành công",
+    "deleteSuccess": "Xóa mục tiêu KPI thành công"
+  },
+  "collaboratorViolation": {
+    "collaboratorId": {
+      "required": "Cộng tác viên là bắt buộc",
+      "integer": "Cộng tác viên phải là số nguyên",
+      "exists": "Cộng tác viên không tồn tại"
+    },
+    "violationType": {
+      "required": "Loại vi phạm là bắt buộc",
+      "string": "Loại vi phạm phải là chuỗi ký tự",
+      "max": "Loại vi phạm không được vượt quá 50 ký tự"
+    },
+    "description": {
+      "string": "Mô tả phải là chuỗi ký tự"
+    },
+    "handledBy": {
+      "string": "Người xử lý phải là chuỗi ký tự",
+      "max": "Người xử lý không được vượt quá 36 ký tự"
+    },
+    "handledAt": {
+      "date": "Ngày xử lý không đúng định dạng"
+    },
+    "notFound": "Không tìm thấy vi phạm cộng tác viên",
+    "createSuccess": "Thêm vi phạm thành công",
+    "updateSuccess": "Cập nhật vi phạm thành công",
+    "deleteSuccess": "Xóa vi phạm thành công"
+  },
+  "collaboratorReward": {
+    "collaboratorId": {
+      "required": "Cộng tác viên là bắt buộc",
+      "integer": "Cộng tác viên phải là số nguyên",
+      "exists": "Cộng tác viên không tồn tại"
+    },
+    "collaboratorLevelId": {
+      "integer": "Trình độ cộng tác viên phải là số nguyên",
+      "exists": "Trình độ cộng tác viên không tồn tại"
+    },
+    "candidateApplicationId": {
+      "integer": "Hồ sơ ứng tuyển phải là số nguyên",
+      "exists": "Hồ sơ ứng tuyển không tồn tại"
+    },
+    "rewardType": {
+      "string": "Loại thưởng phải là chuỗi ký tự",
+      "in": "Loại thưởng không hợp lệ"
+    },
+    "amount": {
+      "numeric": "Số tiền phải là số",
+      "min": "Số tiền phải lớn hơn hoặc bằng 0"
+    },
+    "rewardDate": {
+      "date": "Ngày thưởng không đúng định dạng"
+    },
+    "scheduledPaymentDate": {
+      "date": "Ngày thanh toán dự kiến không đúng định dạng"
+    },
+    "status": {
+      "string": "Trạng thái phải là chuỗi ký tự",
+      "max": "Trạng thái không được vượt quá 50 ký tự"
+    },
+    "notFound": "Không tìm thấy thưởng cộng tác viên",
+    "createSuccess": "Thêm thưởng thành công",
+    "updateSuccess": "Cập nhật thưởng thành công",
+    "deleteSuccess": "Xóa thưởng thành công"
+  },
+  "collaboratorLevel": {
+    "hasRewards": "Trình độ cộng tác viên đã được sử dụng",
+    "code": {
+      "required": "Mã level là bắt buộc",
+      "string": "Mã level phải là chuỗi ký tự",
+      "unique": "Mã level đã tồn tại",
+      "max": "Mã level không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên level là bắt buộc",
+      "string": "Tên level phải là chuỗi ký tự",
+      "max": "Tên level không được vượt quá 255 ký tự"
+    },
+    "sortOrder": {
+      "required": "Thứ tự là bắt buộc",
+      "integer": "Thứ tự sắp xếp phải là số nguyên",
+      "min": "Thứ tự sắp xếp phải lớn hơn hoặc bằng 0"
+    },
+    "minOnboardCount": {
+      "required": "Số lượng onboard tối thiểu là bắt buộc",
+      "integer": "Số lượng onboard tối thiểu phải là số nguyên",
+      "min": "Số lượng onboard tối thiểu phải lớn hơn hoặc bằng 0"
+    },
+    "accumulationCycleMonths": {
+      "required": "Chu kỳ tích lũy là bắt buộc",
+      "integer": "Chu kỳ tích lũy phải là số nguyên",
+      "min": "Chu kỳ tích lũy phải lớn hơn hoặc bằng 0"
+    },
+    "upgradeReward": {
+      "required": "Thưởng nâng hạng là bắt buộc",
+      "numeric": "Thưởng nâng hạng phải là số",
+      "min": "Thưởng nâng hạng phải lớn hơn hoặc bằng 0"
+    },
+    "effectiveFrom": {
+      "required": "Áp dụng từ ngày là bắt buộc",
+      "date": "Áp dụng từ ngày không đúng định dạng",
+      "mustBeFirstDayOfMonth": "Áp dụng từ ngày phải là ngày đầu tháng"
+    },
+    "effectiveTo": {
+      "required": "Áp dụng đến ngày là bắt buộc",
+      "date": "Áp dụng đến ngày không đúng định dạng",
+      "after_or_equal": "Áp dụng đến ngày phải lớn hơn hoặc bằng áp dụng từ ngày",
+      "mustBeLastDayOfMonth": "Áp dụng đến ngày phải là ngày cuối tháng"
+    },
+    "status": {
+      "required": "Trạng thái là bắt buộc",
+      "boolean": "Trạng thái phải là giá trị boolean"
+    },
+    "note": {
+      "string": "Ghi chú phải là chuỗi ký tự"
+    },
+    "description": {
+      "string": "Mô tả phải là chuỗi ký tự",
+      "max": "Mô tả không được vượt quá 255 ký tự"
+    },
+    "benefits": {
+      "array": "Danh sách quyền lợi phải là mảng",
+      "required": "Danh sách quyền lợi là bắt buộc"
+    },
+    "benefit": {
+      "required": "Danh sách quyền lợi là bắt buộc",
+      "name": {
+        "required": "Nội dung quyền lợi là bắt buộc",
+        "string": "Nội dung quyền lợi phải là chuỗi ký tự",
+        "max": "Nội dung quyền lợi không được vượt quá 255 ký tự"
+      },
+      "description": {
+        "string": "Mô tả quyền lợi phải là chuỗi ký tự"
+      },
+      "sortOrder": {
+        "required": "Thứ tự quyền lợi là bắt buộc",
+        "integer": "Thứ tự quyền lợi phải là số nguyên",
+        "min": "Thứ tự quyền lợi phải lớn hơn hoặc bằng 1"
+      }
+    },
+    "alreadyActive": "Thứ tự thứ {{sortOrder}} đã tồn tại bản ghi ở trạng thái Đang hoạt động.",
+    "notFound": "Không tìm thấy trình độ cộng tác viên",
+    "createSuccess": "Thêm trình độ cộng tác viên thành công",
+    "updateSuccess": "Cập nhật trình độ cộng tác viên thành công",
+    "deleteSuccess": "Xóa trình độ cộng tác viên thành công"
+  },
+  "collaboratorKpiTarget": {
+    "collaboratorId": {
+      "required": "Cộng tác viên là bắt buộc",
+      "integer": "Cộng tác viên phải là số nguyên",
+      "exists": "Cộng tác viên không tồn tại"
+    },
+    "kpiTargetId": {
+      "required": "Mục tiêu KPI là bắt buộc",
+      "integer": "Mục tiêu KPI phải là số nguyên",
+      "exists": "Mục tiêu KPI không tồn tại"
+    },
+    "notFound": "Không tìm thấy mục tiêu KPI cộng tác viên"
+  },
+  "collaboratorBank": {
+    "collaboratorId": {
+      "required": "Cộng tác viên là bắt buộc",
+      "integer": "Cộng tác viên phải là số nguyên",
+      "exists": "Cộng tác viên không tồn tại"
+    },
+    "bankId": {
+      "required": "Ngân hàng là bắt buộc",
+      "integer": "Ngân hàng phải là số nguyên",
+      "exists": "Ngân hàng không tồn tại"
+    },
+    "bankName": {
+      "string": "Tên ngân hàng phải là chuỗi ký tự",
+      "max": "Tên ngân hàng không được vượt quá 255 ký tự"
+    },
+    "bankAccountNumber": {
+      "string": "Số tài khoản ngân hàng phải là chuỗi ký tự",
+      "max": "Số tài khoản ngân hàng không được vượt quá 255 ký tự"
+    },
+    "notFound": "Không tìm thấy tài khoản ngân hàng cộng tác viên",
+    "accountExists": "Thông tin ngân hàng, số tài khoản đã tồn tại",
+    "createSuccess": "Thêm tài khoản ngân hàng thành công",
+    "updateSuccess": "Cập nhật tài khoản ngân hàng thành công",
+    "deleteSuccess": "Xóa tài khoản ngân hàng thành công"
+  },
+  "violationType": {
+    "code": {
+      "required": "Mã loại vi phạm là bắt buộc",
+      "string": "Mã loại vi phạm phải là chuỗi ký tự",
+      "unique": "Mã loại vi phạm đã tồn tại",
+      "max": "Mã loại vi phạm không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên loại vi phạm là bắt buộc",
+      "string": "Tên loại vi phạm phải là chuỗi ký tự",
+      "max": "Tên loại vi phạm không được vượt quá 255 ký tự",
+      "unique": "Tên loại vi phạm đã tồn tại"
+    },
+    "status": {
+      "required": "Trạng thái là bắt buộc",
+      "boolean": "Trạng thái phải là giá trị boolean"
+    },
+    "hasCollaboratorViolations": "Loại vi phạm đã được sử dụng",
+    "notFound": "Không tìm thấy loại vi phạm",
+    "createSuccess": "Thêm loại vi phạm thành công",
+    "updateSuccess": "Cập nhật loại vi phạm thành công",
+    "deleteSuccess": "Xóa loại vi phạm thành công"
+  },
+  "electronicContractTemplate": {
+    "code": {
+      "required": "Mã mẫu là bắt buộc",
+      "string": "Mã mẫu phải là chuỗi ký tự",
+      "unique": "Mã mẫu đã tồn tại",
+      "max": "Mã mẫu không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên mẫu là bắt buộc",
+      "string": "Tên mẫu phải là chuỗi ký tự",
+      "max": "Tên mẫu không được vượt quá 255 ký tự"
+    },
+    "customerType": {
+      "required": "Loại khách hàng là bắt buộc",
+      "string": "Loại khách hàng phải là chuỗi ký tự",
+      "in": "Loại khách hàng không hợp lệ"
+    },
+    "content": {
+      "string": "Nội dung phải là chuỗi ký tự"
+    },
+    "note": {
+      "string": "Ghi chú phải là chuỗi ký tự",
+      "max": "Ghi chú không được vượt quá 500 ký tự"
+    },
+    "status": {
+      "required": "Trạng thái là bắt buộc",
+      "integer": "Trạng thái phải là số nguyên"
+    },
+    "hasContracts": "Đã tồn tại hợp đồng điện tử được ký kết",
+    "alreadyActive": "Mẫu hợp đồng điện tử cho loại khách hàng {{customerType}} đã tồn tại.",
+    "notFound": "Không tìm thấy mẫu hợp đồng điện tử",
+    "createSuccess": "Thêm mẫu hợp đồng thành công",
+    "updateSuccess": "Cập nhật mẫu hợp đồng thành công",
+    "deleteSuccess": "Xóa mẫu hợp đồng thành công"
+  },
+  "user": {
+    "username": {
+      "required": "Tên đăng nhập là bắt buộc",
+      "string": "Tên đăng nhập phải là chuỗi ký tự",
+      "unique": "Tên đăng nhập đã tồn tại",
+      "max": "Tên đăng nhập không được vượt quá 50 ký tự"
+    },
+    "fullName": {
+      "required": "Họ và tên là bắt buộc",
+      "string": "Họ và tên phải là chuỗi ký tự",
+      "max": "Họ và tên không được vượt quá 255 ký tự"
+    },
+    "email": {
+      "required": "Email là bắt buộc",
+      "email": "Email phải là địa chỉ email hợp lệ",
+      "unique": "Email đã tồn tại",
+      "max": "Email không được vượt quá 255 ký tự"
+    },
+    "phoneNumber": {
+      "string": "Số điện thoại phải là chuỗi ký tự",
+      "unique": "Số điện thoại đã tồn tại",
+      "max": "Số điện thoại không được vượt quá 20 ký tự"
+    },
+    "address": {
+      "string": "Địa chỉ phải là chuỗi ký tự",
+      "max": "Địa chỉ không được vượt quá 500 ký tự"
+    },
+    "password": {
+      "required": "Mật khẩu là bắt buộc",
+      "string": "Mật khẩu phải là chuỗi ký tự",
+      "min": "Mật khẩu phải có ít nhất 6 ký tự",
+      "max": "Mật khẩu không được vượt quá 50 ký tự"
+    },
+    "birthday": {
+      "dateFormat": "Ngày sinh không đúng định dạng"
+    },
+    "gender": {
+      "string": "Giới tính phải là chuỗi ký tự",
+      "max": "Giới tính không được vượt quá 1 ký tự"
+    },
+    "type": {
+      "required": "Loại người dùng là bắt buộc",
+      "string": "Loại người dùng phải là chuỗi ký tự",
+      "in": "Loại người dùng không hợp lệ"
+    },
+    "status": {
+      "integer": "Trạng thái phải là số nguyên",
+      "in": "Trạng thái không hợp lệ"
+    },
+    "roleId": {
+      "integer": "Role phải là số nguyên",
+      "exists": "Role không tồn tại"
+    },
+    "departmentId": {
+      "integer": "Phòng ban phải là số nguyên",
+      "exists": "Phòng ban không tồn tại"
+    },
+    "note": {
+      "string": "Ghi chú phải là chuỗi ký tự",
+      "max": "Ghi chú không được vượt quá 255 ký tự"
+    },
+    "isSuper": {
+      "boolean": "Super admin phải là giá trị boolean"
+    },
+    "resetPasswordToken": {
+      "string": "Token đặt lại mật khẩu phải là chuỗi ký tự",
+      "max": "Token đặt lại mật khẩu không được vượt quá 255 ký tự"
+    },
+    "resetPasswordSentAt": {
+      "dateFormat": "Ngày gửi token đặt lại mật khẩu không đúng định dạng"
+    },
+    "otpSecretKey": {
+      "string": "Mã bí mật OTP phải là chuỗi ký tự",
+      "max": "Mã bí mật OTP không được vượt quá 255 ký tự"
+    },
+    "otpCodeSentAt": {
+      "dateFormat": "Ngày gửi mã OTP không đúng định dạng"
+    },
+    "notFound": "Không tìm thấy người dùng",
+    "createSuccess": "Thêm người dùng thành công",
+    "updateSuccess": "Cập nhật người dùng thành công",
+    "deleteSuccess": "Xóa người dùng thành công"
+  },
+  "jobtikAccount": {
+    "notFound": "Không tìm thấy tài khoản Jobtik",
+    "onlyExternal": "Chỉ áp dụng cho tài khoản đối tác",
+    "onlyInternal": "Chỉ áp dụng cho tài khoản nội bộ",
+    "mustBeActive": "Tài khoản phải đang hoạt động",
+    "alreadyRestricted": "Tài khoản đã bị hạn chế",
+    "emailExists": "Email đã tồn tại",
+    "alreadyDeleted": "Tài khoản đã bị xóa"
+  },
+  "errors": {
+    "system": "Lỗi hệ thống"
+  },
+  "application": {
+    "notFound": "Không tìm thấy ứng dụng",
+    "createSuccess": "Thêm ứng dụng thành công",
+    "updateSuccess": "Cập nhật ứng dụng thành công",
+    "deleteSuccess": "Xóa ứng dụng thành công",
+    "clientIdExists": "Client ID đã tồn tại"
+  },
+  "policy": {
+    "notFound": "Không tìm thấy quy định/chính sách",
+    "createSuccess": "Thêm quy định/chính sách thành công",
+    "updateSuccess": "Cập nhật quy định/chính sách thành công",
+    "deleteSuccess": "Xóa quy định/chính sách thành công",
+    "codeExists": "Mã quy định/chính sách đã tồn tại",
+    "name": {
+      "required": "Tên điều khoản là bắt buộc",
+      "string": "Tên điều khoản phải là chuỗi ký tự",
+      "max": "Tên điều khoản không được vượt quá 255 ký tự"
+    },
+    "code": {
+      "required": "Mã điều khoản là bắt buộc",
+      "string": "Mã điều khoản phải là chuỗi ký tự",
+      "unique": "Mã điều khoản đã tồn tại",
+      "max": "Mã điều khoản không được vượt quá 255 ký tự"
+    },
+    "description": {
+      "string": "Mô tả phải là chuỗi ký tự"
+    },
+    "content": {
+      "string": "Nội dung phải là chuỗi ký tự"
+    },
+    "contentType": {
+      "required": "Loại nội dung là bắt buộc",
+      "string": "Loại nội dung phải là chuỗi ký tự",
+      "in": "Loại nội dung không hợp lệ"
+    },
+    "document": {
+      "required": "Tài liệu là bắt buộc",
+      "file": "Tài liệu phải là file"
+    },
+    "status": {
+      "required": "Trạng thái là bắt buộc",
+      "boolean": "Trạng thái phải là giá trị boolean"
+    },
+    "alreadyActive": "Đã tồn tại quy định/ chính sách cho loại {{type}} ở trạng thái Đang hoạt động."
+  },
+  "password": {
+    "incorrect": "Mật khẩu hiện tại không đúng!",
+    "notMatch": "Mật khẩu xác nhận không khớp",
+    "sameAsCurrent": "Mật khẩu mới không được trùng với mật khẩu hiện tại"
+  },
+  "changePassword": {
+    "currentPassword": {
+      "required": "Mật khẩu hiện tại là bắt buộc",
+      "string": "Mật khẩu hiện tại phải là chuỗi ký tự",
+      "min": "Mật khẩu hiện tại phải có ít nhất 6 ký tự",
+      "max": "Mật khẩu hiện tại không được vượt quá 50 ký tự"
+    }
+  },
+  "newPassword": {
+    "required": "Mật khẩu mới là bắt buộc",
+    "string": "Mật khẩu mới phải là chuỗi ký tự",
+    "min": "Mật khẩu mới phải có ít nhất 6 ký tự",
+    "max": "Mật khẩu mới không được vượt quá 50 ký tự",
+    "mustDifferentCurrentPassword": "Mật khẩu mới không được trùng với mật khẩu hiện tại"
+  },
+  "confirmPassword": {
+    "required": "Xác nhận mật khẩu mới là bắt buộc",
+    "same": "Mật khẩu mới và xác nhận mật khẩu mới không khớp",
+    "different": "Mật khẩu mới và xác nhận mật khẩu mới không khớp"
+  },
+  "partner": {
+    "notFound": "Không tìm thấy đối tác",
+    "hasRecruitmentPostings": "Đối tác đã có tin tuyển dụng. Không thể xóa.",
+    "createSuccess": "Thêm đối tác thành công",
+    "updateSuccess": "Cập nhật đối tác thành công",
+    "deleteSuccess": "Xóa đối tác thành công",
+    "codeExists": "Mã đối tác đã tồn tại",
+    "nameExists": "Tên đối tác đã tồn tại",
+    "code": {
+      "required": "Mã công ty là bắt buộc",
+      "string": "Mã công ty phải là chuỗi ký tự",
+      "unique": "Mã công ty đã tồn tại",
+      "max": "Mã công ty không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên công ty là bắt buộc",
+      "string": "Tên công ty phải là chuỗi ký tự",
+      "unique": "Tên công ty đã tồn tại",
+      "max": "Tên công ty không được vượt quá 255 ký tự"
+    },
+    "taxCode": {
+      "string": "Mã số thuế phải là chuỗi ký tự",
+      "max": "Mã số thuế không được vượt quá 255 ký tự"
+    },
+    "address": {
+      "string": "Địa chỉ phải là chuỗi ký tự",
+      "max": "Địa chỉ không được vượt quá 255 ký tự"
+    },
+    "hotline": {
+      "string": "Số điện thoại liên hệ phải là chuỗi ký tự",
+      "max": "Số điện thoại liên hệ không được vượt quá 255 ký tự"
+    },
+    "email": {
+      "email": "Email phải là địa chỉ email hợp lệ",
+      "max": "Email không được vượt quá 255 ký tự"
+    },
+    "status": {
+      "required": "Trạng thái là bắt buộc",
+      "integer": "Trạng thái phải là số nguyên",
+      "in": "Trạng thái không hợp lệ"
+    },
+    "note": {
+      "string": "Ghi chú phải là chuỗi ký tự",
+      "max": "Ghi chú không được vượt quá 255 ký tự"
+    },
+    "hasContracts": "Đối tác đã được sử dụng"
+  },
+  "workingType": {
+    "notFound": "Không tìm thấy hình thức làm việc",
+    "code": {
+      "required": "Mã hình thức làm việc là bắt buộc",
+      "string": "Mã hình thức làm việc phải là chuỗi ký tự",
+      "unique": "Mã hình thức làm việc đã tồn tại",
+      "max": "Mã hình thức làm việc không được vượt quá 255 ký tự"
+    },
+    "name": {
+      "required": "Tên hình thức làm việc là bắt buộc",
+      "string": "Tên hình thức làm việc phải là chuỗi ký tự",
+      "unique": "Tên hình thức làm việc đã tồn tại",
+      "max": "Tên hình thức làm việc không được vượt quá 255 ký tự"
+    },
+    "status": {
+      "required": "Trạng thái là bắt buộc",
+      "integer": "Trạng thái phải là số nguyên",
+      "in": "Trạng thái không hợp lệ"
+    },
+    "note": {
+      "string": "Ghi chú phải là chuỗi ký tự",
+      "max": "Ghi chú không được vượt quá 255 ký tự"
+    },
+    "hasRecruitmentPostings": "Hình thức làm việc đã được sử dụng"
+  },
+  "recruitmentProcess": {
+    "notFound": "Không tìm thấy quy trình tuyển dụng",
+    "offboard": {
+      "atLeastOneReason": "Cần ít nhất một lý do offboard",
+      "noteMax255": "Ghi chú không được vượt quá 255 ký tự"
+    },
+    "attachStatuses": {
+      "required": "Danh sách trạng thái là bắt buộc",
+      "array": "Danh sách trạng thái phải là mảng",
+      "statusId.nullable": "ID trạng thái là bắt buộc",
+      "checked.nullable": "Trạng thái là bắt buộc",
+      "note.required": "Ghi chú là bắt buộc",
+      "note.string": "Ghi chú phải là chuỗi ký tự",
+      "note.max": "Ghi chú không được vượt quá 255 ký tự"
+    },
+    "stage": {
+      "required": "Giai đoạn là bắt buộc",
+      "string": "Giai đoạn phải là chuỗi ký tự",
+      "in": "Giai đoạn không hợp lệ"
+    },
+    "status": {
+      "required": "Trạng thái là bắt buộc",
+      "integer": "Trạng thái phải là số nguyên",
+      "in": "Trạng thái không hợp lệ"
+    }
+  },
+  "permission": {
+    "notFound": "Không tìm thấy quyền",
+    "invalidIds": "Danh sách ID quyền không hợp lệ",
+    "updateSuccess": "Cập nhật quyền thành công"
+  },
+  "groupPermission": {
+    "notFound": "Không tìm thấy nhóm quyền"
+  },
+  "menu": {
+    "notFound": "Không tìm thấy menu",
+    "updateSuccess": "Cập nhật menu thành công"
+  },
+  "representative": {
+    "notFound": "Không tìm thấy người đại diện"
+  },
+  "collaboratorKpiHistory": {
+    "notFound": "Không tìm thấy lịch sử KPI cộng tác viên"
+  }
+}

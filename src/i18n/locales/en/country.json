@@ -1,0 +1,45 @@
+{
+  "management": {
+    "title": "Country management"
+  },
+  "field": {
+    "code": "Country code",
+    "name": "Country name"
+  },
+  "form": {
+    "field": {
+      "code": "Country code",
+      "name": "Country name"
+    },
+    "action": {
+      "create": "Create new country",
+      "update": "Update country",
+      "view": "View country"
+    }
+  },
+  "message": {
+    "createSuccess": "Country created successfully",
+    "updateSuccess": "Country updated successfully",
+    "deleteSuccess": "Country deleted successfully",
+    "saveError": "Error saving country",
+    "deleteError": "Error deleting country"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete country",
+      "description": "Are you sure you want to delete this country?"
+    }
+  },
+  "search": {
+    "code": "Country code",
+    "name": "Country name"
+  },
+  "table": {
+    "country": "Country",
+    "code": "Country code",
+    "name": "Country name"
+  },
+  "export": {
+    "fileName": "Country.xlsx"
+  }
+}

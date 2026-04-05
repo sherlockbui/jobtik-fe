@@ -1,0 +1,22 @@
+{
+  "management": {
+    "title": "Permission Management"
+  },
+  "groupPermission": {
+    "title": "Group Permission List",
+    "field": {
+      "name": "Group Permission Name"
+    },
+    "table": {
+      "position": "Position"
+    }
+  },
+  "permission": {
+    "title": "Permission List",
+    "field": {
+      "code": "Permission Code",
+      "name": "Permission Name",
+      "groupPermission": "Group Permission Name"
+    }
+  }
+}

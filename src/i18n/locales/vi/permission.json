@@ -1,0 +1,22 @@
+{
+  "management": {
+    "title": "Quản lý quyền truy cập"
+  },
+  "groupPermission": {
+    "title": "Danh sách nhóm quyền truy cập",
+    "field": {
+      "name": "Tên nhóm quyền"
+    },
+    "table": {
+      "position": "Vị trí"
+    }
+  },
+  "permission": {
+    "title": "Danh sách quyền truy cập",
+    "field": {
+      "code": "Mã quyền",
+      "name": "Tên quyền",
+      "groupPermission": "Tên nhóm quyền"
+    }
+  }
+}

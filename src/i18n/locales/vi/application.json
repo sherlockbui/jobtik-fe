@@ -1,0 +1,68 @@
+{
+  "management": {
+    "title": "Quản lý ứng dụng"
+  },
+  "field": {
+    "name": "Tên ứng dụng",
+    "url": "URL",
+    "clientId": "Client ID",
+    "clientSecret": "Client Secret",
+    "signatureKey": "Signature Key",
+    "platform": "Platform",
+    "locked": "Trạng thái khóa",
+    "ips": "Danh sách IP",
+    "note": "Ghi chú"
+  },
+  "form": {
+    "field": {
+      "name": "Tên ứng dụng",
+      "url": "URL",
+      "clientId": "Client ID",
+      "clientSecret": "Client Secret",
+      "signatureKey": "Signature Key",
+      "platform": "Platform",
+      "locked": "Trạng thái khóa",
+      "ips": "Danh sách IP (mỗi IP một dòng)",
+      "note": "Ghi chú"
+    },
+    "action": {
+      "create": "Thêm mới ứng dụng",
+      "update": "Cập nhật ứng dụng",
+      "view": "Xem chi tiết ứng dụng"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới ứng dụng thành công",
+    "updateSuccess": "Cập nhật ứng dụng thành công",
+    "lockSuccess": "Khóa ứng dụng thành công",
+    "unlockSuccess": "Mở khóa ứng dụng thành công",
+    "saveError": "Lỗi khi lưu ứng dụng",
+    "deleteError": "Lỗi khi xóa ứng dụng"
+  },
+  "confirm": {
+    "lock": {
+      "title": "Xác nhận khóa ứng dụng",
+      "description": "Bạn có chắc chắn muốn khóa ứng dụng này không?"
+    },
+    "unlock": {
+      "title": "Xác nhận mở khóa ứng dụng",
+      "description": "Bạn có chắc chắn muốn mở khóa ứng dụng này không?"
+    }
+  },
+  "search": {
+    "name": "Tên ứng dụng",
+    "platform": "Platform"
+  },
+  "table": {
+    "name": "Tên ứng dụng",
+    "url": "URL",
+    "clientId": "Client ID",
+    "platform": "Platform",
+    "locked": "Trạng thái",
+    "note": "Ghi chú"
+  },
+  "status": {
+    "active": "Đang hoạt động",
+    "locked": "Đã khóa"
+  }
+}

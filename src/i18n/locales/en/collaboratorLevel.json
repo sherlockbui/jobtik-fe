@@ -1,0 +1,73 @@
+{
+  "management": {
+    "title": "Collaborator Level Management"
+  },
+  "title": {
+    "management": "Collaborator Level Management",
+    "create": "Create Collaborator Level",
+    "edit": "Update Collaborator Level",
+    "view": "View Collaborator Level Detail"
+  },
+  "table": {
+    "code": "Level Code",
+    "name": "Level Name",
+    "levelName": "Level Name",
+    "sortOrder": "Sort Order",
+    "minOnboardCount": "Min Onboard Count",
+    "accumulationCycleMonths": "Accumulation Cycle (Months)",
+    "upgradeReward": "Upgrade Reward (VND)",
+    "effectiveFrom": "Effective From",
+    "effectiveTo": "Effective To",
+    "status": "Status",
+    "note": "Note",
+    "numberOfBenefits": "Number of Benefits",
+    "description": "Description"
+  },
+  "search": {
+    "code": "Level Code",
+    "name": "Level Name",
+    "status": "Status",
+    "sortOrder": "Sort Order"
+  },
+  "form": {
+    "action": {
+      "view": "View Collaborator Level Detail",
+      "create": "Create New Collaborator Level",
+      "update": "Update Collaborator Level"
+    },
+    "generalInfo": "General Information",
+    "benefitsList": "Benefits List",
+    "benefitsListDescription": "Drag and drop to change display order on Jobtik app.",
+    "noBenefits": "No benefits yet",
+    "field": {
+      "code": "Level Code",
+      "name": "Level Name",
+      "sortOrder": "Sort Order",
+      "minOnboardCount": "Min Onboard Count",
+      "accumulationCycleMonths": "Accumulation Cycle (Months)",
+      "upgradeReward": "Upgrade Reward (VND)",
+      "effectiveFrom": "Effective From",
+      "effectiveTo": "Effective To",
+      "status": "Status",
+      "note": "Note",
+      "description": "Description"
+    },
+    "benefit": {
+      "name": "Benefit Name",
+      "description": "Benefit Description",
+      "sortOrder": "Sort Order"
+    }
+  },
+  "message": {
+    "createSuccess": "Collaborator level created successfully",
+    "updateSuccess": "Collaborator level updated successfully",
+    "deleteSuccess": "Collaborator level deleted successfully",
+    "alreadyActive": "There is already an active collaborator level with this sort order. Please deactivate the current level before activating a new one."
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm Delete Collaborator Level",
+      "description": "Are you sure you want to delete this collaborator level?"
+    }
+  }
+}

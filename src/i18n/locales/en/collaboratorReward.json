@@ -1,0 +1,90 @@
+{
+  "management": { "title": "Collaborator Reward Management" },
+  "message": {
+    "createSuccess": "Collaborator reward created successfully",
+    "updateSuccess": "Collaborator reward updated successfully",
+    "deleteSuccess": "Collaborator reward deleted successfully",
+    "noRecordSelected": "No records selected",
+    "bulkPaySuccess": "Bulk payment successful"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete collaborator reward",
+      "description": "Are you sure you want to delete this collaborator reward?"
+    },
+    "bulkPay": { "title": "Confirm bulk payment", "description": "Are you sure you want to pay the selected records?" }
+  },
+  "table": {
+    "collaborator": "Collaborator",
+    "rewardType": "Reward type",
+    "amount": "Amount",
+    "amountVnd": "Amount (VND)",
+    "rewardDate": "Reward date",
+    "status": "Status",
+    "paymentStatus": "Payment status",
+    "rewardCode": "Reward code",
+    "userId": "User ID",
+    "accountStatus": "Account status",
+    "jobType": "Job type",
+    "recruitmentPosting": "Recruitment posting",
+    "applicationCode": "Application code",
+    "rewardMilestone": "Reward milestone",
+    "rewardProgram": "Reward program",
+    "rank": "Rank",
+    "achievedLevel": "Achieved level",
+    "newUserCount": "New user count",
+    "phone": "Phone",
+    "bank": "Bank",
+    "accountHolder": "Account holder",
+    "accountNumber": "Account number",
+    "scheduledPaymentPeriod": "Scheduled payment period",
+    "createdBy": "Created by",
+    "updatedBy": "Updated by",
+    "updatedAt": "Updated at",
+    "paymentBy": "Paid by",
+    "paymentAt": "Paid at",
+    "totalRewardAmount": "Total reward amount"
+  },
+  "search": {
+    "collaborator": "Collaborator",
+    "rewardType": "Reward type",
+    "keyword": "Reward code/Collaborator name/User ID/Phone",
+    "recruitmentPosting": "Recruitment posting",
+    "rewardProgramName": "Reward program name",
+    "paymentStatus": "Payment status",
+    "createdAtFromTo": "Created date from - to",
+    "scheduledPaymentFromTo": "Scheduled payment period from - to",
+    "paidAtFromTo": "Paid date from - to"
+  },
+  "action": {
+    "search": "Search",
+    "pay": "Pay",
+    "rollback": "Rollback",
+    "cancelReward": "Cancel reward",
+    "import": "Import",
+    "export": "Export"
+  },
+  "form": {
+    "action": {
+      "view": "View collaborator reward",
+      "update": "Update collaborator reward",
+      "create": "Create collaborator reward"
+    },
+    "field": {
+      "collaboratorId": "Collaborator",
+      "rewardType": "Reward type",
+      "amount": "Amount",
+      "rewardDate": "Reward date",
+      "scheduledPaymentDate": "Scheduled payment date",
+      "status": "Status"
+    }
+  },
+  "status": { "PENDING": "Pending", "PAID": "Paid", "CANCELLED": "Cancelled" },
+  "rewardType": {
+    "REFERRAL": "Refer candidate",
+    "ONBOARD": "Refer open app",
+    "KPI_ACHIEVED": "Performance reward",
+    "LEVEL_UP": "Level up reward"
+  },
+  "export": { "fileName": "Collaborator_rewards.xlsx" }
+}

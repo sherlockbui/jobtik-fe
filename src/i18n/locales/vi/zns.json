@@ -1,0 +1,27 @@
+{
+  "management": {
+    "title": "Zalo Notification Service"
+  },
+  "card": {
+    "initAccessToken": "Khởi tạo Access Token Zalo (ZNS)",
+    "testSendOtp": "Gửi thử OTP (ZNS)"
+  },
+  "field": {
+    "accessToken": "Access token",
+    "refreshToken": "Refresh token",
+    "phoneNumber": "Số điện thoại gửi thử OTP"
+  },
+  "action": {
+    "setup": "Thiết lập",
+    "send": "Gửi"
+  },
+  "message": {
+    "initTokenSuccess": "Khởi tạo access token Zalo thành công",
+    "testOtpSuccess": "Gửi thử OTP thành công",
+    "error": "Đã xảy ra lỗi. Vui lòng thử lại.",
+    "copied": "Đã sao chép"
+  },
+  "placeholder": {
+    "default": "Nhập nội dung"
+  }
+}

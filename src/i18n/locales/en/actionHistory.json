@@ -1,0 +1,21 @@
+{
+  "action": {
+    "CREATE": "Add new",
+    "PUBLISH": "Publish",
+    "UPDATE": "Update",
+    "LOCK": "Lock account",
+    "UNLOCK": "Unlock account",
+    "CHANGE_PHONE_NUMBER": "Change phone number",
+    "ADD_BLACKLIST": "Add to blacklist",
+    "REMOVE_BLACKLIST": "Remove from blacklist",
+    "APPROVE": "Approve",
+    "REJECT": "Reject",
+    "ROLLBACK": "Rollback",
+    "EXPIRE": "Expire",
+    "SCHEDULE": "Schedule",
+    "CANCEL": "Cancel",
+    "CLOSE": "Close",
+    "SUBMIT": "Submit request",
+    "UNAUTHENTICATED": "Unauthenticated"
+  }
+}

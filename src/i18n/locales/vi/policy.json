@@ -1,0 +1,83 @@
+{
+  "management": {
+    "title": "Quản lý điều khoản chính sách"
+  },
+  "field": {
+    "code": "Mã điều khoản",
+    "name": "Tên điều khoản",
+    "type": "Loại",
+    "description": "Mô tả",
+    "content": "Nội dung",
+    "contentType": "Loại nội dung",
+    "document": "Tài liệu",
+    "status": "Trạng thái"
+  },
+  "form": {
+    "generalInfo": "Thông tin chung",
+    "contentInfo": "Nội dung điều khoản",
+    "field": {
+      "note": "Ghi chú",
+      "code": "Mã điều khoản",
+      "name": "Tên điều khoản",
+      "type": "Loại điều khoản",
+      "description": "Mô tả",
+      "content": "Nội dung",
+      "contentType": "Loại nội dung",
+      "document": "Tài liệu",
+      "status": "Trạng thái"
+    },
+    "action": {
+      "view": "Xem điều khoản",
+      "update": "Cập nhật điều khoản",
+      "create": "Thêm mới điều khoản",
+      "preview": "Xem trước"
+    },
+    "upload": {
+      "hint": "Nhấp hoặc kéo thả file vào đây để tải tệp lên",
+      "onlyOneFile": "Chỉ hỗ trợ tải lên tối đa 01 tệp",
+      "required": "Tài liệu là bắt buộc",
+      "saveFirstToDownload": "Vui lòng lưu hồ sơ trước khi tải file"
+    },
+    "message": {
+      "noDocument": "Không có tài liệu"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới điều khoản thành công",
+    "updateSuccess": "Cập nhật điều khoản thành công",
+    "deleteSuccess": "Xóa điều khoản thành công",
+    "saveError": "Lỗi khi lưu điều khoản",
+    "deleteError": "Lỗi khi xóa điều khoản",
+    "notFound": "Không tìm thấy điều khoản",
+    "alreadyActive": "Đã có điều khoản đang hoạt động cho loại này. Vui lòng vô hiệu hóa điều khoản hiện tại trước khi kích hoạt điều khoản mới."
+  },
+  "export": {
+    "fileName": "Điều khoản chính sách.xlsx"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa điều khoản",
+      "description": "Bạn có chắc chắn muốn xóa điều khoản này không?"
+    }
+  },
+  "search": {
+    "code": "Mã điều khoản",
+    "name": "Tên điều khoản",
+    "type": "Loại điều khoản"
+  },
+  "table": {
+    "code": "Mã điều khoản",
+    "name": "Tên điều khoản",
+    "type": "Loại điều khoản",
+    "contentType": "Loại nội dung"
+  },
+  "type": {
+    "ACCOUNT_REGISTRATION": "Đăng ký tài khoản",
+    "COLLABORATOR_REGISTRATION": "Đăng ký cộng tác viên",
+    "AWARD_POLICY": "Chính sách hoa hồng"
+  },
+  "contentType": {
+    "richtext": "Nhập nội dung",
+    "file": "Tải file"
+  }
+}

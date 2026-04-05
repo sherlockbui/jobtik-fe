@@ -1,0 +1,141 @@
+{
+  "management": {
+    "title": "Quản lý hồ sơ ứng tuyển"
+  },
+  "table": {
+    "code": "Mã hồ sơ",
+    "jobCode": "Code job",
+    "workType": "Loại hình công việc",
+    "recruitmentPostingTitle": "Tin tuyển dụng",
+    "recruitmentStatus": "Trạng thái tuyển dụng",
+    "recruitmentProcessName": "Quy trình hồ sơ",
+    "recruitmentProcessStatusName": "Trạng thái quy trình",
+    "stage": "Giai đoạn",
+    "isSyncPrm": "Đồng bộ PRM",
+    "candidateName": "Tên ứng viên",
+    "age": "Tuổi",
+    "gender": "Giới tính",
+    "experienceYears": "Kinh nghiệm (năm)",
+    "phoneNumber": "Số điện thoại",
+    "identityOrPassport": "Số CCCD/Hộ chiếu",
+    "hasCv": "Đính kèm CV",
+    "hasFullBodyPhoto": "Ảnh cá nhân",
+    "hasPortraitPhoto": "Ảnh chân dung",
+    "candidateCode": "Mã ứng viên",
+    "candidateUser": "User ứng viên",
+    "referencedUser": "User CTV giới thiệu",
+    "recruitmentPostingCreatedBy": "Người tạo tin tuyển dụng",
+    "candidate": "Ứng viên",
+    "recruitmentPosting": "Tin tuyển dụng",
+    "status": "Trạng thái",
+    "appliedAt": "Ngày ứng tuyển"
+  },
+  "search": {
+    "code": "Mã hồ sơ",
+    "workType": "Loại hình công việc",
+    "keyword": "Mã/tin tuyển dụng",
+    "recruitmentPostingTitle": "Tin tuyển dụng",
+    "recruitmentStatus": "Trạng thái tuyển dụng",
+    "recruitmentProcessId": "Quy trình hồ sơ",
+    "recruitmentProcessStatusId": "Trạng thái quy trình",
+    "candidateName": "Tên ứng viên",
+    "experienceYearsFrom": "Số năm kinh nghiệm từ",
+    "experienceYearsTo": "Số năm kinh nghiệm đến",
+    "ageFrom": "Tuổi từ",
+    "ageTo": "Tuổi đến",
+    "gender": "Giới tính",
+    "candidatePhoneNumber": "Số điện thoại ứng viên",
+    "collaboratorPhoneNumber": "Số điện thoại cộng tác viên",
+    "createdAtFrom": "Ngày tạo từ ngày",
+    "createdAtTo": "Ngày tạo đến ngày",
+    "updatedAtFrom": "Cập nhật từ ngày",
+    "updatedAtTo": "Cập nhật đến ngày"
+  },
+  "form": {
+    "action": {
+      "view": "Chi tiết hồ sơ ứng tuyển",
+      "update": "Cập nhật hồ sơ ứng tuyển",
+      "create": "Thêm mới hồ sơ ứng tuyển"
+    },
+    "section": {
+      "actionHistory": "Bảng lịch sử cập nhật thay đổi",
+      "generalInfo": "Thông tin chung",
+      "applicationInfo": "Thông tin ứng tuyển"
+    },
+    "applicationId": "Mã hồ sơ",
+    "candidateId": "Ứng viên",
+    "candidateUser": "User ứng viên",
+    "recruitmentPosting": "Tin tuyển dụng",
+    "workType": "Loại hình công việc",
+    "fullName": "Họ và tên",
+    "birthday": "Ngày sinh",
+    "gender": "Giới tính",
+    "phoneNumber": "Số điện thoại",
+    "email": "Email",
+    "identityOrPassport": "Số Căn cước công dân",
+    "legalAddressFull": "Địa chỉ thường trú",
+    "addressLine": "Địa chỉ thường trú",
+    "heightCm": "Chiều cao (cm)",
+    "weightKg": "Cân nặng (kg)",
+    "portraitPhoto": "Ảnh chân dung",
+    "fullBodyPhoto": "Ảnh toàn thân",
+    "workLocation": "Địa điểm làm việc",
+    "recruitmentProcessName": "Quy trình hồ sơ",
+    "recruitmentProcessStatusName": "Trạng thái quy trình",
+    "stage": "Giai đoạn",
+    "experienceYears": "Kinh nghiệm (năm)",
+    "cv": "CV ứng viên",
+    "cvPreviewTitle": "Xem hồ sơ: {{name}}",
+    "cvHint": "PDF, DOC, ảnh",
+    "experienceDescription": "Mô tả kinh nghiệm làm việc",
+    "status": "Trạng thái",
+    "appliedAt": "Ngày ứng tuyển",
+    "onboardDate": "Ngày onboard",
+    "warrantyEndDate": "Ngày kết thúc bảo hành",
+    "note": "Ghi chú",
+    "statusHistoryTable": {
+      "process": "Quy trình",
+      "status": "Trạng thái",
+      "content": "Nội dung",
+      "updatedBy": "Người cập nhật",
+      "updatedAt": "Ngày cập nhật"
+    },
+    "placeholder": {
+      "recruitmentPosting": "Chọn tin tuyển dụng",
+      "fullName": "Nhập họ và tên",
+      "birthday": "dd/mm/yyyy",
+      "gender": "Chọn giới tính",
+      "email": "Nhập địa chỉ email",
+      "identityOrPassport": "Nhập số CCCD/Hộ chiếu",
+      "heightCm": "VD: 170",
+      "weightKg": "VD: 65",
+      "workLocation": "Nhập địa điểm làm việc",
+      "experienceYears": "VD: 3",
+      "experienceDescription": "Nhập mô tả kinh nghiệm làm việc"
+    }
+  },
+  "statusLabels": {
+    "APPLIED": "Đã ứng tuyển",
+    "PROCESSING": "Đang xử lý",
+    "INTERVIEW_ROUND_1": "Phỏng vấn vòng 1",
+    "INTERVIEW_ROUND_2": "Phỏng vấn vòng 2",
+    "OFFERED": "Đã đề xuất",
+    "ONBOARD": "Đã onboard",
+    "PASSED": "Đã đạt",
+    "REJECTED": "Đã từ chối"
+  },
+  "message": {
+    "createSuccess": "Thêm mới hồ sơ ứng tuyển thành công",
+    "updateSuccess": "Cập nhật hồ sơ ứng tuyển thành công",
+    "deleteSuccess": "Xóa hồ sơ ứng tuyển thành công"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa hồ sơ ứng tuyển",
+      "description": "Bạn có chắc chắn muốn xóa hồ sơ ứng tuyển này không?"
+    }
+  },
+  "export": {
+    "fileName": "danh_sach_don_ung_tuyen.xlsx"
+  }
+}

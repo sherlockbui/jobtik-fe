@@ -1,0 +1,35 @@
+{
+  "management": {
+    "title": "Quản lý KPI mục tiêu cộng tác viên"
+  },
+  "table": {
+    "collaborator": "Cộng tác viên",
+    "period": "Kỳ",
+    "targetCandidatesImported": "Mục tiêu ứng viên đã nhập",
+    "targetCandidatesOnboarded": "Mục tiêu ứng viên đã onboard"
+  },
+  "search": {
+    "collaborator": "Cộng tác viên",
+    "period": "Kỳ"
+  },
+  "form": {
+    "action": {
+      "view": "Chi tiết KPI mục tiêu cộng tác viên",
+      "update": "Cập nhật KPI mục tiêu cộng tác viên",
+      "create": "Thêm mới KPI mục tiêu cộng tác viên"
+    },
+    "collaboratorId": "Cộng tác viên",
+    "kpiTargetId": "KPI mục tiêu"
+  },
+  "message": {
+    "createSuccess": "Thêm mới KPI mục tiêu cộng tác viên thành công",
+    "updateSuccess": "Cập nhật KPI mục tiêu cộng tác viên thành công",
+    "deleteSuccess": "Xóa KPI mục tiêu cộng tác viên thành công"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa KPI mục tiêu cộng tác viên",
+      "description": "Bạn có chắc chắn muốn xóa KPI mục tiêu cộng tác viên này không?"
+    }
+  }
+}

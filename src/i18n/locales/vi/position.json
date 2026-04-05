@@ -1,0 +1,50 @@
+{
+  "management": {
+    "title": "Quản lý vị trí"
+  },
+  "field": {
+    "code": "Mã vị trí",
+    "name": "Tên vị trí",
+    "description": "Mô tả",
+    "status": "Trạng thái hoạt động"
+  },
+  "form": {
+    "field": {
+      "code": "Mã vị trí",
+      "name": "Tên vị trí",
+      "description": "Mô tả",
+      "status": "Trạng thái hoạt động"
+    },
+    "action": {
+      "create": "Thêm mới vị trí",
+      "update": "Cập nhật vị trí",
+      "view": "Xem vị trí"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới vị trí thành công",
+    "updateSuccess": "Cập nhật vị trí thành công",
+    "deleteSuccess": "Xóa vị trí thành công",
+    "saveError": "Lỗi khi lưu vị trí",
+    "deleteError": "Lỗi khi xóa vị trí"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa vị trí",
+      "description": "Bạn có chắc chắn muốn xóa vị trí này không?"
+    }
+  },
+  "search": {
+    "code": "Mã vị trí",
+    "name": "Tên vị trí"
+  },
+  "export": {
+    "fileName": "Danh sách vị trí.xlsx"
+  },
+  "table": {
+    "code": "Mã vị trí",
+    "name": "Tên vị trí",
+    "description": "Mô tả",
+    "status": "Trạng thái"
+  }
+}

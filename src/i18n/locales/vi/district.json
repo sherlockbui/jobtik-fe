@@ -1,0 +1,53 @@
+{
+  "management": {
+    "title": "Quản lý quận/Huyện"
+  },
+  "field": {
+    "code": "Mã quận/huyện",
+    "name": "Tên quận/huyện",
+    "provinceId": "Tỉnh/thành phố",
+    "status": "Trạng thái"
+  },
+  "form": {
+    "field": {
+      "country": "Quốc gia",
+      "code": "Mã quận/huyện",
+      "name": "Tên quận/huyện",
+      "province": "Tỉnh/thành phố",
+      "status": "Trạng thái"
+    },
+    "action": {
+      "create": "Thêm mới quận/huyện",
+      "update": "Cập nhật quận/huyện",
+      "view": "Xem quận/huyện"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới quận/huyện thành công",
+    "updateSuccess": "Cập nhật quận/huyện thành công",
+    "deleteSuccess": "Xóa quận/huyện thành công",
+    "saveError": "Lỗi khi lưu quận/huyện",
+    "deleteError": "Lỗi khi xóa quận/huyện"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa quận/huyện",
+      "description": "Bạn có chắc chắn muốn xóa quận/huyện này không?"
+    }
+  },
+  "search": {
+    "code": "Mã quận/huyện",
+    "name": "Tên quận/huyện",
+    "country": "Quốc gia",
+    "province": "Tỉnh/thành phố"
+  },
+  "table": {
+    "code": "Mã quận/huyện",
+    "name": "Tên quận/huyện",
+    "province": "Tỉnh/thành phố",
+    "country": "Quốc gia"
+  },
+  "export": {
+    "fileName": "Quận/huyện.xlsx"
+  }
+}

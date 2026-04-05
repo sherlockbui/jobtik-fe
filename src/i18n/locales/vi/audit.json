@@ -1,0 +1,31 @@
+{
+  "management": {
+    "title": "Lịch sử hệ thống"
+  },
+  "table": {
+    "url": "URL",
+    "createdAt": "Ngày tạo",
+    "auditableType": "Loại đối tượng",
+    "event": "Sự kiện",
+    "oldValues": "Giá trị cũ",
+    "newValues": "Giá trị mới",
+    "value": "Giá trị",
+    "ipAddress": "IP",
+    "userAgent": "User Agent",
+    "ipUserAgent": "IP / User Agent"
+  },
+  "event": {
+    "created": "Tạo mới",
+    "updated": "Cập nhật",
+    "deleted": "Xóa"
+  },
+  "action": {
+    "viewDetail": "Xem chi tiết",
+    "viewDiff": "Xem thay đổi",
+    "viewInfo": "Xem thông tin"
+  },
+  "detailModal": {
+    "title": "Chi tiết lịch sử",
+    "diffTitle": "Thông tin thay đổi"
+  }
+}

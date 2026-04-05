@@ -1,0 +1,142 @@
+{
+  "management": {
+    "title": "Candidate Application Management"
+  },
+  "table": {
+    "code": "Code",
+    "jobCode": "Job Code",
+    "workType": "Job Type",
+    "recruitmentPostingTitle": "Recruitment Posting",
+    "recruitmentStatus": "Recruitment Status",
+    "recruitmentProcessName": "Process Name",
+    "recruitmentProcessStatusName": "Process Status",
+    "stage": "Stage",
+    "isSyncPrm": "Sync PRM",
+    "candidateName": "Candidate Name",
+    "age": "Age",
+    "gender": "Gender",
+    "experienceYears": "Experience (years)",
+    "phoneNumber": "Phone Number",
+    "identityOrPassport": "ID/Passport",
+    "hasCv": "Has CV",
+    "hasFullBodyPhoto": "Has Full Body Photo",
+    "hasPortraitPhoto": "Has Portrait Photo",
+    "candidateCode": "Candidate Code",
+    "candidateUser": "Candidate User",
+    "referencedUser": "Referenced User",
+    "recruitmentPostingCreatedBy": "Recruitment Posting Creator",
+    "candidate": "Candidate",
+    "recruitmentPosting": "Recruitment Posting",
+    "status": "Status",
+    "appliedAt": "Applied at"
+  },
+  "search": {
+    "code": "Code",
+    "workType": "Job Type",
+    "jobCode": "Job Code",
+    "keyword": "Job Code / Posting Title",
+    "recruitmentPostingTitle": "Recruitment Posting",
+    "recruitmentStatus": "Recruitment Status",
+    "recruitmentProcessId": "Process",
+    "recruitmentProcessStatusId": "Process Status",
+    "candidateName": "Candidate Name",
+    "experienceYearsFrom": "Experience From (years)",
+    "experienceYearsTo": "Experience To (years)",
+    "ageFrom": "Age From",
+    "ageTo": "Age To",
+    "gender": "Gender",
+    "candidatePhoneNumber": "Candidate Phone",
+    "collaboratorPhoneNumber": "Collaborator Phone",
+    "createdAtFrom": "Created From",
+    "createdAtTo": "Created To",
+    "updatedAtFrom": "Updated From",
+    "updatedAtTo": "Updated To"
+  },
+  "form": {
+    "action": {
+      "view": "View Candidate Application",
+      "update": "Update Candidate Application",
+      "create": "Create Candidate Application"
+    },
+    "section": {
+      "actionHistory": "Action History",
+      "generalInfo": "General Information",
+      "applicationInfo": "Application Information"
+    },
+    "applicationId": "Application ID",
+    "candidateId": "Candidate",
+    "candidateUser": "Candidate User",
+    "recruitmentPosting": "Recruitment Posting",
+    "workType": "Work Type",
+    "fullName": "Full Name",
+    "birthday": "Date of Birth",
+    "gender": "Gender",
+    "phoneNumber": "Phone Number",
+    "email": "Email",
+    "identityOrPassport": "Citizen ID Number",
+    "legalAddressFull": "Permanent Address",
+    "addressLine": "Permanent Address",
+    "heightCm": "Height (cm)",
+    "weightKg": "Weight (kg)",
+    "portraitPhoto": "Portrait Photo",
+    "fullBodyPhoto": "Full Body Photo",
+    "workLocation": "Work Location",
+    "recruitmentProcessName": "Application Process",
+    "recruitmentProcessStatusName": "Process Status",
+    "stage": "Stage",
+    "experienceYears": "Years of Experience",
+    "cv": "Applicant CV",
+    "cvPreviewTitle": "View profile: {{name}}",
+    "cvHint": "PDF, DOC, images",
+    "experienceDescription": "Work Experience Description",
+    "status": "Status",
+    "appliedAt": "Applied at",
+    "onboardDate": "Onboard Date",
+    "warrantyEndDate": "Warranty End Date",
+    "note": "Note",
+    "statusHistoryTable": {
+      "process": "Process",
+      "status": "Status",
+      "content": "Content",
+      "updatedBy": "Updated by",
+      "updatedAt": "Update date"
+    },
+    "placeholder": {
+      "recruitmentPosting": "Select recruitment posting",
+      "fullName": "Enter full name",
+      "birthday": "mm/dd/yyyy",
+      "gender": "Select gender",
+      "email": "Enter email address",
+      "identityOrPassport": "Enter ID/Passport number",
+      "heightCm": "E.g: 170",
+      "weightKg": "E.g: 65",
+      "workLocation": "Enter work location",
+      "experienceYears": "E.g: 3",
+      "experienceDescription": "Enter work experience description"
+    }
+  },
+  "statusLabels": {
+    "APPLIED": "Applied",
+    "PROCESSING": "Processing",
+    "INTERVIEW_ROUND_1": "Interview Round 1",
+    "INTERVIEW_ROUND_2": "Interview Round 2",
+    "OFFERED": "Offered",
+    "ONBOARD": "Onboard",
+    "PASSED": "Passed",
+    "REJECTED": "Rejected"
+  },
+  "message": {
+    "createSuccess": "Candidate application created successfully",
+    "updateSuccess": "Candidate application updated successfully",
+    "deleteSuccess": "Candidate application deleted successfully"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete candidate application",
+      "description": "Are you sure you want to delete this candidate application?"
+    }
+  },
+  "export": {
+    "fileName": "candidate_applications.xlsx"
+  }
+}

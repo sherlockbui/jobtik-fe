@@ -1,0 +1,22 @@
+{
+  "errorBoundary": {
+    "title": "Đã xảy ra lỗi",
+    "subTitle": "Đã có lỗi xảy ra. Bạn có thể thử lại hoặc quay về trang chủ.",
+    "retry": "Thử lại"
+  },
+  "notFound": {
+    "title": "404",
+    "subTitle": "Rất tiếc, trang bạn đã truy cập không tồn tại.",
+    "back": "Quay lại"
+  },
+  "serverError": {
+    "title": "500",
+    "subTitle": "Rất tiếc, hệ thống đang gặp sự cố. Vui lòng quay lại sau ít phút.",
+    "back": "Quay lại"
+  },
+  "unauthorized": {
+    "title": "403",
+    "subTitle": "Rất tiếc, bạn không có quyền truy cập.",
+    "back": "Quay lại"
+  }
+}

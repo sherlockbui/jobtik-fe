@@ -1,0 +1,20 @@
+{
+  "management": {
+    "title": "Quản lý lịch sử KPI cộng tác viên"
+  },
+  "table": {
+    "collaborator": "Cộng tác viên",
+    "period": "Kỳ",
+    "totalCandidatesImported": "Tổng ứng viên đã nhập",
+    "totalCandidatesPassedRound1": "Tổng ứng viên đã qua vòng 1",
+    "totalCandidatesPassedRound2": "Tổng ứng viên đã qua vòng 2",
+    "totalCandidatesOnboarded": "Tổng ứng viên đã onboard",
+    "successRate": "Tỷ lệ thành công",
+    "calculatedStartAt": "Thời gian bắt đầu tính",
+    "calculatedEndAt": "Thời gian kết thúc tính"
+  },
+  "search": {
+    "collaborator": "Cộng tác viên",
+    "period": "Kỳ"
+  }
+}

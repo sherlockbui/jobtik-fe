@@ -1,0 +1,78 @@
+{
+  "statistics": {
+    "collaborators": "Cộng tác viên",
+    "candidates": "Ứng viên",
+    "recruitmentPostings": "Tin tuyển dụng",
+    "applications": "Hồ sơ ứng tuyển",
+    "kpiTargets": "Mục tiêu KPI",
+    "rewards": "Thưởng",
+    "violations": "Vi phạm"
+  },
+  "chart": {
+    "collaborator": {
+      "title": "Số lượng cộng tác viên theo trình độ",
+      "xField": "Trình độ",
+      "yField": "Số lượng",
+      "xTitle": "Trình độ cộng tác viên",
+      "yTitle": "Số lượng"
+    },
+    "candidateStatus": {
+      "title": "Phân bố ứng viên theo trạng thái",
+      "angleField": "Số lượng",
+      "colorField": "Trạng thái",
+      "APPLIED": "Áp dụng",
+      "INTERVIEW_ROUND_1": "Vòng 1 phỏng vấn",
+      "INTERVIEW_ROUND_2": "Vòng 2 phỏng vấn",
+      "ONBOARD": "Onboard",
+      "PASS": "Đạt",
+      "FAIL": "Không đạt",
+      "BACKUP": "Backup",
+      "UNKNOWN": "Chưa xác định"
+    },
+    "recruitmentPosting": {
+      "title": "Số lượng tin tuyển dụng theo tháng",
+      "xField": "Tháng",
+      "yField": "Số lượng",
+      "xTitle": "Tháng",
+      "yTitle": "Số lượng tin"
+    },
+    "kpiPerformance": {
+      "title": "Hiệu suất KPI - Mục tiêu vs Thực tế",
+      "xField": "Kỳ",
+      "targetField": "Mục tiêu",
+      "actualField": "Thực tế",
+      "xTitle": "Kỳ"
+    },
+    "applicationStatus": {
+      "title": "Số lượng hồ sơ ứng tuyển theo trạng thái",
+      "xField": "Trạng thái",
+      "yField": "Số lượng",
+      "colorField": "Trạng thái",
+      "xTitle": "Số lượng",
+      "yTitle": "Trạng thái",
+      "APPLIED": "Áp dụng",
+      "INTERVIEW_ROUND_1": "Vòng 1 phỏng vấn",
+      "INTERVIEW_ROUND_2": "Vòng 2 phỏng vấn",
+      "BACKUP": "Backup",
+      "ONBOARD": "Onboard",
+      "PASS": "Đạt",
+      "FAIL": "Không đạt",
+      "UNKNOWN": "Chưa xác định"
+    },
+    "rewardType": {
+      "title": "Phân bố thưởng theo loại",
+      "xField": "Loại thưởng",
+      "yField": "Số lượng",
+      "APPLIED": "Áp dụng",
+      "INTERVIEW_ROUND_1": "Vòng 1 phỏng vấn",
+      "INTERVIEW_ROUND_2": "Vòng 2 phỏng vấn",
+      "ONBOARD": "Onboard",
+      "KPI_ACHIEVED": "KPI đạt",
+      "LEVEL_UP": "Thăng cấp",
+      "REJECTED": "Từ chối",
+      "PROCESSING": "Đang xử lý",
+      "PASSED": "Qua vòng",
+      "OFFERED": "Đề xuất"
+    }
+  }
+}

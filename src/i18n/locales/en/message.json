@@ -1,0 +1,49 @@
+{
+  "management": {
+    "title": "OTP Report"
+  },
+  "field": {
+    "sender": "Sender",
+    "receiver": "Receiver",
+    "type": "Message Type",
+    "title": "Title",
+    "brief": "Brief",
+    "content": "Content",
+    "status": "Status",
+    "triedTime": "Tried Time",
+    "requestTime": "Request Time",
+    "responseMessage": "Response Message",
+    "createdBy": "Created By"
+  },
+  "table": {
+    "sender": "Sender",
+    "receiver": "Receiver",
+    "type": "Message Type",
+    "title": "Title",
+    "brief": "Brief",
+    "content": "Content",
+    "status": "Status",
+    "triedTime": "Tried Time",
+    "requestTime": "Request Time",
+    "responseMessage": "Response Message",
+    "createdBy": "Created By"
+  },
+  "search": {
+    "type": "Message Type",
+    "status": "Status",
+    "createdFromAt": "From Date",
+    "createdToAt": "To Date"
+  },
+  "type": {
+    "EMAIL": "Email",
+    "SMS": "SMS",
+    "NOTIFICATION": "Notification",
+    "ZALO": "Zalo"
+  },
+  "status": {
+    "PENDING": "Pending",
+    "IN_PROGRESS": "In Progress",
+    "SUCCESS": "Success",
+    "FAIL": "Failed"
+  }
+}

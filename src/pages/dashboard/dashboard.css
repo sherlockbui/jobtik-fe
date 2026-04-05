@@ -1,0 +1,25 @@
+.dashboard-stat-card .ant-card-body {
+  padding: 16px 20px;
+}
+
+.dashboard-stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-stat-value {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: rgba(0, 0, 0, 0.88);
+}
+
+.dashboard-stat-label {
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.45);
+  margin-top: 2px;
+}

@@ -1,0 +1,69 @@
+{
+  "management": {
+    "title": "Electronic Contract Template Management"
+  },
+  "title": {
+    "management": "Electronic Contract Template Management",
+    "create": "Create Electronic Contract Template",
+    "edit": "Update Electronic Contract Template",
+    "view": "View Electronic Contract Template"
+  },
+  "table": {
+    "code": "Template Code",
+    "name": "Template Name",
+    "customerType": "Customer Type",
+    "status": "Status",
+    "numberOfContracts": "Number of signed contracts"
+  },
+  "search": {
+    "code": "Code",
+    "name": "Name",
+    "status": "Status",
+    "customerType": "Customer Type"
+  },
+  "form": {
+    "generalInfo": "General information",
+    "contentInfo": "Contract content",
+    "action": {
+      "view": "View Electronic Contract Template",
+      "create": "Create Electronic Contract Template",
+      "update": "Update Electronic Contract Template",
+      "insertField": "Insert Dynamic Field",
+      "preview": "Preview Contract"
+    },
+    "field": {
+      "code": "Code",
+      "name": "Name",
+      "customerType": "Customer Type",
+      "content": "Content",
+      "note": "Note",
+      "status": "Status",
+      "fieldCode": "Field Code",
+      "fieldLabel": "Field Label",
+      "fieldName": "Field Name",
+      "fieldType": "Field Type",
+      "sourceTable": "Source Table",
+      "sourceColumn": "Source Column"
+    },
+    "fieldType": {
+      "PERSONAL": "Personal",
+      "BUSINESS": "Business"
+    },
+    "customerType": {
+      "PERSONAL": "Personal",
+      "BUSINESS": "Business"
+    }
+  },
+  "message": {
+    "createSuccess": "Electronic contract template created successfully",
+    "updateSuccess": "Electronic contract template updated successfully",
+    "deleteSuccess": "Electronic contract template deleted successfully",
+    "alreadyActive": "There is already an active template for this customer type. Please deactivate the current template before activating a new one."
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm Delete",
+      "description": "Are you sure you want to delete this electronic contract template?"
+    }
+  }
+}

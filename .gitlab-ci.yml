@@ -1,0 +1,5 @@
+sandbox:
+  script:
+    - /home/build_fe.sh
+  only:
+    - sandbox

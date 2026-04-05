@@ -1,0 +1,1216 @@
+{
+  "category": {
+    "name": {
+      "required": "Category name is required",
+      "string": "Category name must be a string",
+      "max": "Category name must not exceed 255 characters",
+      "unique": "Category name already exists"
+    },
+    "code": {
+      "required": "Category code is required",
+      "string": "Category code must be a string",
+      "unique": "Category code already exists",
+      "max": "Category code must not exceed 255 characters"
+    },
+    "description": {
+      "string": "Description must be a string"
+    },
+    "status": {
+      "integer": "Active status must be an integer value"
+    },
+    "hasRecruitmentPostings": "Category is used",
+    "notFound": "Category not found",
+    "createSuccess": "Category created successfully",
+    "updateSuccess": "Category updated successfully",
+    "deleteSuccess": "Category deleted successfully",
+    "codeExists": "Category code already exists"
+  },
+  "position": {
+    "name": {
+      "required": "Position name is required",
+      "string": "Position name must be a string",
+      "max": "Position name must not exceed 255 characters",
+      "unique": "Position name already exists"
+    },
+    "code": {
+      "required": "Position code is required",
+      "string": "Position code must be a string",
+      "unique": "Position code already exists",
+      "max": "Position code must not exceed 255 characters"
+    },
+    "description": {
+      "string": "Description must be a string"
+    },
+    "status": {
+      "integer": "Active status must be an integer value"
+    },
+    "hasRecruitmentPostings": "Position is used",
+    "notFound": "Position not found",
+    "createSuccess": "Position created successfully",
+    "updateSuccess": "Position updated successfully",
+    "deleteSuccess": "Position deleted successfully",
+    "codeExists": "Position code already exists"
+  },
+  "level": {
+    "name": {
+      "required": "Level name is required",
+      "string": "Level name must be a string",
+      "unique": "Level name already exists",
+      "max": "Level name must not exceed 255 characters"
+    },
+    "code": {
+      "required": "Level code is required",
+      "string": "Level code must be a string",
+      "unique": "Level code already exists",
+      "max": "Level code must not exceed 255 characters"
+    },
+    "description": {
+      "string": "Description must be a string"
+    },
+    "status": {
+      "integer": "Active status must be an integer value"
+    },
+    "hasRecruitmentPostings": "Level is used",
+    "notFound": "Level not found",
+    "createSuccess": "Level created successfully",
+    "updateSuccess": "Level updated successfully",
+    "deleteSuccess": "Level deleted successfully",
+    "codeExists": "Level code already exists"
+  },
+  "bank": {
+    "code": {
+      "required": "Bank code is required",
+      "string": "Bank code must be a string",
+      "max": "Bank code must not exceed 255 characters",
+      "unique": "Bank code already exists"
+    },
+    "fullName": {
+      "required": "Bank full name is required",
+      "string": "Bank full name must be a string",
+      "max": "Bank full name must not exceed 255 characters",
+      "unique": "Bank full name already exists"
+    },
+    "shortName": {
+      "required": "Bank short name is required",
+      "string": "Bank short name must be a string",
+      "max": "Bank short name must not exceed 255 characters",
+      "unique": "Bank short name already exists"
+    },
+    "logo": {
+      "required": "Bank logo is required",
+      "image": "Bank logo must be an image",
+      "mimes": "Bank logo must be a valid image file (jpeg, png, jpg)",
+      "max": "Bank logo must not exceed 10MB"
+    },
+    "status": {
+      "required": "Status is required",
+      "integer": "Status must be an integer",
+      "in": "Status must be 0 or 1"
+    },
+    "hasCollaboratorBanks": "Bank is used",
+    "notFound": "Bank not found",
+    "createSuccess": "Bank created successfully",
+    "updateSuccess": "Bank updated successfully",
+    "deleteSuccess": "Bank deleted successfully"
+  },
+  "menuItem": {
+    "code": {
+      "required": "Menu code is required",
+      "string": "Menu code must be a string",
+      "unique": "Menu code already exists",
+      "max": "Menu code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "Menu name is required",
+      "string": "Menu name must be a string",
+      "max": "Menu name must not exceed 255 characters"
+    },
+    "position": {
+      "integer": "Position must be an integer",
+      "min": "Position must be greater than or equal to 0"
+    },
+    "icon": {
+      "string": "Icon must be a string",
+      "max": "Icon must not exceed 255 characters"
+    },
+    "url": {
+      "string": "URL must be a string",
+      "max": "URL must not exceed 255 characters"
+    },
+    "parentId": {
+      "integer": "Parent menu must be an integer",
+      "exists": "Parent menu does not exist"
+    },
+    "notFound": "Menu item not found",
+    "createSuccess": "Menu item created successfully",
+    "updateSuccess": "Menu item updated successfully",
+    "deleteSuccess": "Menu item deleted successfully"
+  },
+  "department": {
+    "code": {
+      "required": "Department code is required",
+      "string": "Department code must be a string",
+      "unique": "Department code already exists",
+      "max": "Department code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "Department name is required",
+      "string": "Department name must be a string",
+      "max": "Department name must not exceed 255 characters",
+      "unique": "Department name already exists"
+    },
+    "description": {
+      "string": "Description must be a string"
+    },
+    "hasUsers": "Department is used",
+    "notFound": "Department not found",
+    "createSuccess": "Department created successfully",
+    "updateSuccess": "Department updated successfully",
+    "deleteSuccess": "Department deleted successfully",
+    "codeExists": "Department code already exists"
+  },
+  "role": {
+    "notFound": "Role not found",
+    "createSuccess": "Role created successfully",
+    "updateSuccess": "Role updated successfully",
+    "deleteSuccess": "Role deleted successfully",
+    "hasUsers": "Role is used",
+    "name": {
+      "required": "Role name is required",
+      "string": "Role name must be a string",
+      "max": "Role name must not exceed 255 characters"
+    },
+    "code": {
+      "required": "Role code is required",
+      "string": "Role code must be a string",
+      "unique": "Role code already exists",
+      "max": "Role code must not exceed 255 characters"
+    },
+    "description": {
+      "string": "Description must be a string"
+    },
+    "permissionIds": {
+      "required": "Permission list is required",
+      "array": "Permission list must be an array",
+      "integer": "Permission ID must be an integer",
+      "exists": "Permission does not exist"
+    }
+  },
+  "document": {
+    "fileName": {
+      "required": "File name is required",
+      "string": "File name must be a string",
+      "max": "File name must not exceed 250 characters"
+    },
+    "description": {
+      "string": "Description must be a string",
+      "max": "Description must not exceed 250 characters"
+    },
+    "fileExtension": {
+      "string": "File extension must be a string",
+      "max": "File extension must not exceed 10 characters"
+    },
+    "filePath": {
+      "string": "File path must be a string",
+      "max": "File path must not exceed 500 characters"
+    },
+    "fileUrl": {
+      "string": "File URL must be a string",
+      "max": "File URL must not exceed 500 characters"
+    },
+    "versionDate": {
+      "date": "Version date format is invalid"
+    },
+    "versionNumber": {
+      "string": "Version number must be a string",
+      "max": "Version number must not exceed 10 characters"
+    },
+    "versionNote": {
+      "string": "Version note must be a string",
+      "max": "Version note must not exceed 250 characters"
+    },
+    "status": {
+      "integer": "Status must be an integer"
+    },
+    "isLocked": {
+      "integer": "Lock status must be an integer"
+    },
+    "fileSize": {
+      "numeric": "File size must be a number"
+    }
+  },
+  "recruitmentPosting": {
+    "code": {
+      "required": "Recruitment posting code is required",
+      "string": "Recruitment posting code must be a string",
+      "unique": "Recruitment posting code already exists",
+      "max": "Recruitment posting code must not exceed 100 characters"
+    },
+    "categoryId": {
+      "required": "Category is required",
+      "integer": "Category must be an integer",
+      "exists": "Category does not exist"
+    },
+    "levelId": {
+      "required": "Level is required",
+      "integer": "Level must be an integer",
+      "exists": "Level does not exist"
+    },
+    "positionId": {
+      "required": "Position is required",
+      "integer": "Position must be an integer",
+      "exists": "Position does not exist"
+    },
+    "title": {
+      "required": "Title is required",
+      "string": "Title must be a string",
+      "max": "Title must not exceed 255 characters"
+    },
+    "requirement": {
+      "string": "Requirement must be a string"
+    },
+    "benefits": {
+      "string": "Benefits must be a string"
+    },
+    "description": {
+      "string": "Description must be a string"
+    },
+    "salaryMin": {
+      "numeric": "Minimum salary must be a number",
+      "min": "Minimum salary must be greater than or equal to 0"
+    },
+    "salaryMax": {
+      "numeric": "Maximum salary must be a number",
+      "min": "Maximum salary must be greater than or equal to 0"
+    },
+    "dataBonus": {
+      "numeric": "Data bonus must be a number",
+      "min": "Data bonus must be greater than or equal to 0"
+    },
+    "onboardingBonus": {
+      "numeric": "Onboarding bonus must be a number",
+      "min": "Onboarding bonus must be greater than or equal to 0"
+    },
+    "probationPeriod": {
+      "integer": "Probation period must be an integer",
+      "min": "Probation period must be greater than or equal to 0"
+    },
+    "warrantyPeriod": {
+      "integer": "Warranty period must be an integer",
+      "min": "Warranty period must be greater than or equal to 0"
+    },
+    "isHot": {
+      "boolean": "Hot posting must be a boolean value"
+    },
+    "isUrgent": {
+      "boolean": "Urgent posting must be a boolean value"
+    },
+    "workingTime": {
+      "string": "Working time must be a string",
+      "max": "Working time must not exceed 255 characters"
+    },
+    "publishedDate": {
+      "date": "Published date format is invalid"
+    },
+    "expiryAt": {
+      "date": "Expiry date format is invalid"
+    },
+    "status": {
+      "string": "Status must be a string",
+      "in": "Status is invalid"
+    },
+    "postingAddresses": {
+      "array": "Posting addresses must be an array",
+      "address": {
+        "required": "Address is required",
+        "string": "Address must be a string"
+      }
+    },
+    "notFound": "Recruitment posting not found",
+    "createSuccess": "Recruitment posting created successfully",
+    "updateSuccess": "Recruitment posting updated successfully",
+    "deleteSuccess": "Recruitment posting deleted successfully",
+    "alreadyClosed": "This recruitment posting is already closed.",
+    "cannotDeletePublished": "Cannot delete a published recruitment posting.",
+    "cannotDeleteExpired": "Cannot delete an expired recruitment posting.",
+    "cannotDeleteClosed": "Cannot delete a closed recruitment posting.",
+    "hasApplications": "Cannot delete a recruitment posting that has candidate applications.",
+    "closeSuccess": "Recruitment posting closed successfully",
+    "expiryMustBeGreaterOrEqualNow": "Expiry date must be greater than or equal to current date",
+    "expiryMustBeGreaterThanPublishedDate": "Expiry date must be greater than published date",
+    "publishedDateMustBeFuture": "Published date must be in the future"
+  },
+  "candidate": {
+    "userId": {
+      "integer": "User must be an integer",
+      "exists": "User does not exist"
+    },
+    "fullName": {
+      "required": "Full name is required",
+      "string": "Full name must be a string",
+      "max": "Full name must not exceed 255 characters"
+    },
+    "phoneNumber": {
+      "required": "Phone number is required",
+      "string": "Phone number must be a string",
+      "max": "Phone number must not exceed 20 characters"
+    },
+    "levelId": {
+      "integer": "Level must be an integer",
+      "exists": "Level does not exist"
+    },
+    "email": {
+      "email": "Email must be a valid email address",
+      "max": "Email must not exceed 255 characters"
+    },
+    "dob": {
+      "date": "Date of birth format is invalid"
+    },
+    "experienceYears": {
+      "integer": "Experience years must be an integer",
+      "min": "Experience years must be greater than or equal to 0"
+    },
+    "experienceDescription": {
+      "string": "Experience description must be a string"
+    },
+    "addressType": {
+      "string": "Address type must be a string",
+      "in": "Address type is invalid"
+    },
+    "addressLine": {
+      "string": "Address line must be a string",
+      "max": "Address line must not exceed 255 characters"
+    },
+    "source": {
+      "string": "Source must be a string",
+      "max": "Source must not exceed 255 characters"
+    },
+    "communeId": {
+      "required": "Commune is required",
+      "integer": "Commune must be an integer",
+      "exists": "Commune does not exist"
+    },
+    "heightCm": {
+      "numeric": "Height must be a number",
+      "min": "Height must be greater than or equal to 0"
+    },
+    "weightKg": {
+      "numeric": "Weight must be a number",
+      "min": "Weight must be greater than or equal to 0"
+    },
+    "notFound": "Candidate not found",
+    "createSuccess": "Candidate created successfully",
+    "updateSuccess": "Candidate updated successfully",
+    "deleteSuccess": "Candidate deleted successfully"
+  },
+  "collaborator": {
+    "userId": {
+      "required": "User is required",
+      "integer": "User must be an integer",
+      "exists": "User does not exist",
+      "unique": "User already exists"
+    },
+    "levelId": {
+      "integer": "Level must be an integer",
+      "exists": "Level does not exist"
+    },
+    "lastLevelUpdatedAt": {
+      "date": "Last level updated date format is invalid"
+    },
+    "approvedBy": {
+      "string": "Approved by must be a string",
+      "max": "Approved by must not exceed 36 characters"
+    },
+    "approvedDate": {
+      "date": "Approved date format is invalid"
+    },
+    "notPending": "Approve/reject only when request is pending",
+    "userInactive": "Only perform action when user account is active",
+    "notRejected": "Rollback only when request is rejected",
+    "note": {
+      "string": "Note must be a string",
+      "max": "Note must not exceed 128 characters"
+    },
+    "totalCommissionAmount": {
+      "numeric": "Total commission amount must be a number",
+      "min": "Total commission amount must be greater than or equal to 0"
+    },
+    "totalCommissionPaid": {
+      "numeric": "Total commission paid must be a number",
+      "min": "Total commission paid must be greater than or equal to 0"
+    },
+    "identityNumber": {
+      "string": "ID card number must be a string",
+      "max": "ID card number must not exceed 20 characters"
+    },
+    "identityIssuedDate": {
+      "date": "Identity issued date format is invalid",
+      "beforeExpiredDate": "Issue date must be before expiry date"
+    },
+    "identityIssuedPlace": {
+      "string": "Identity issued place must be a string",
+      "max": "Identity issued place must not exceed 255 characters"
+    },
+    "licenseNumber": {
+      "string": "Business license number must be a string",
+      "max": "Business license number must not exceed 100 characters"
+    },
+    "businessRegisteredDate": {
+      "date": "Business registered date format is invalid"
+    },
+    "taxCode": {
+      "string": "Tax code must be a string",
+      "max": "Tax code must not exceed 50 characters"
+    },
+    "notFound": "Collaborator not found",
+    "createSuccess": "Collaborator created successfully",
+    "updateSuccess": "Collaborator updated successfully",
+    "deleteSuccess": "Collaborator deleted successfully",
+    "notApproved": "Only perform action when request is approved",
+    "userTypeNotAllowed": "User type is not allowed",
+    "userNotActive": "User account is not active",
+    "userAlreadyVerified": "User has already been verified",
+    "identityNumberExists": "Identity number already exists",
+    "passportExists": "Passport number already exists",
+    "userAlreadyExists": "User already has a collaborator record",
+    "notRejectedOrUnauthenticated": "Rollback only when request is rejected or unauthenticated"
+  },
+  "country": {
+    "code": {
+      "required": "Country code is required",
+      "string": "Country code must be a string",
+      "unique": "Country code already exists",
+      "max": "Country code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "Country name is required",
+      "string": "Country name must be a string",
+      "unique": "Country name already exists",
+      "max": "Country name must not exceed 255 characters"
+    },
+    "hasProvinces": "Country is used",
+    "notFound": "Country not found",
+    "createSuccess": "Country created successfully",
+    "updateSuccess": "Country updated successfully",
+    "deleteSuccess": "Country deleted successfully"
+  },
+  "province": {
+    "code": {
+      "required": "Province code is required",
+      "string": "Province code must be a string",
+      "unique": "Province code already exists",
+      "max": "Province code must not exceed 255 characters"
+    },
+    "countryId": {
+      "required": "Country is required",
+      "integer": "Country must be an integer",
+      "exists": "Country does not exist"
+    },
+    "name": {
+      "required": "Province name is required",
+      "string": "Province name must be a string",
+      "unique": "Province name already exists",
+      "max": "Province name must not exceed 255 characters"
+    },
+    "hasDistricts": "Province is used",
+    "notFound": "Province not found",
+    "createSuccess": "Province created successfully",
+    "updateSuccess": "Province updated successfully",
+    "deleteSuccess": "Province deleted successfully"
+  },
+  "district": {
+    "provinceId": {
+      "required": "Province is required",
+      "integer": "Province must be an integer",
+      "exists": "Province does not exist"
+    },
+    "code": {
+      "required": "District code is required",
+      "string": "District code must be a string",
+      "unique": "District code already exists",
+      "max": "District code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "District name is required",
+      "string": "District name must be a string",
+      "unique": "District name already exists",
+      "max": "District name must not exceed 255 characters"
+    },
+    "hasCommunes": "District is used",
+    "notFound": "District not found",
+    "createSuccess": "District created successfully",
+    "updateSuccess": "District updated successfully",
+    "deleteSuccess": "District deleted successfully"
+  },
+  "commune": {
+    "districtId": {
+      "required": "District is required",
+      "integer": "District must be an integer",
+      "exists": "District does not exist"
+    },
+    "code": {
+      "required": "Commune code is required",
+      "string": "Commune code must be a string",
+      "unique": "Commune code already exists",
+      "max": "Commune code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "Commune name is required",
+      "string": "Commune name must be a string",
+      "unique": "Commune name already exists",
+      "max": "Commune name must not exceed 255 characters"
+    },
+    "notFound": "Commune not found",
+    "createSuccess": "Commune created successfully",
+    "updateSuccess": "Commune updated successfully",
+    "deleteSuccess": "Commune deleted successfully"
+  },
+  "appVersion": {
+    "version": {
+      "required": "Version is required",
+      "string": "Version must be a string",
+      "max": "Version must not exceed 50 characters"
+    },
+    "platform": {
+      "string": "Platform must be a string",
+      "in": "Platform is invalid"
+    },
+    "notFound": "App version not found",
+    "createSuccess": "App version created successfully",
+    "updateSuccess": "App version updated successfully",
+    "deleteSuccess": "App version deleted successfully"
+  },
+  "candidateApplication": {
+    "isSyncPrm": "Candidate is synced from PRM",
+    "candidateId": {
+      "required": "Candidate is required",
+      "integer": "Candidate must be an integer",
+      "exists": "Candidate does not exist"
+    },
+    "recruitmentPostingId": {
+      "required": "Recruitment posting is required",
+      "integer": "Recruitment posting must be an integer",
+      "exists": "Recruitment posting does not exist"
+    },
+    "appliedAt": {
+      "date": "Applied date format is invalid"
+    },
+    "status": {
+      "string": "Status must be a string",
+      "in": "Status is invalid"
+    },
+    "interviewRound1Date": {
+      "date": "Interview round 1 date format is invalid"
+    },
+    "interviewRound1Result": {
+      "string": "Interview round 1 result must be a string",
+      "in": "Interview round 1 result is invalid"
+    },
+    "interviewRound2Date": {
+      "date": "Interview round 2 date format is invalid"
+    },
+    "interviewRound2Result": {
+      "string": "Interview round 2 result must be a string",
+      "in": "Interview round 2 result is invalid"
+    },
+    "onboardDate": {
+      "date": "Onboard date format is invalid"
+    },
+    "warrantyEndDate": {
+      "date": "Warranty end date format is invalid"
+    },
+    "scan": {
+      "recruitmentProcessStatusId": {
+        "required": "Process status is required",
+        "exists": "The selected process status is invalid"
+      },
+      "note": {
+        "max": "The note may not be greater than {{max}} characters"
+      },
+      "isNotification": {
+        "boolean": "The send notification field must be true or false"
+      },
+      "failed": "Scan application failed",
+      "onlyWhenSubmit": "Scan is only allowed when current process is Submit application",
+      "statusMustBelongToScan": "Process status must belong to Scan application process",
+      "duplicatePhoneInProcess": "Phone number duplicates another application in the process",
+      "duplicateIdentityInProcess": "Identity number duplicates another application in the process"
+    },
+    "rollback": {
+      "onlyWhenScan": "Rollback is only allowed when current process is Scan application",
+      "note": {
+        "max": "The note may not be greater than {{max}} characters"
+      }
+    },
+    "bulkScan": {
+      "ids": {
+        "required": "Application list is required",
+        "array": "Application list is invalid",
+        "min": "Select at least one application",
+        "exists": "One or more applications do not exist"
+      }
+    },
+    "notFound": "Candidate application not found",
+    "createSuccess": "Candidate application created successfully",
+    "updateSuccess": "Candidate application updated successfully",
+    "deleteSuccess": "Candidate application deleted successfully"
+  },
+  "kpiTarget": {
+    "period": {
+      "string": "Period must be a string",
+      "max": "Period must not exceed 150 characters"
+    },
+    "targetCandidatesImported": {
+      "integer": "Target candidates imported must be an integer",
+      "min": "Target candidates imported must be greater than or equal to 0"
+    },
+    "targetCandidatesPassedRound1": {
+      "integer": "Target candidates passed round 1 must be an integer",
+      "min": "Target candidates passed round 1 must be greater than or equal to 0"
+    },
+    "targetCandidatesPassedRound2": {
+      "integer": "Target candidates passed round 2 must be an integer",
+      "min": "Target candidates passed round 2 must be greater than or equal to 0"
+    },
+    "targetCandidatesOnboarded": {
+      "integer": "Target candidates onboarded must be an integer",
+      "min": "Target candidates onboarded must be greater than or equal to 0"
+    },
+    "collaboratorLevelId": {
+      "integer": "Collaborator level must be an integer",
+      "exists": "Collaborator level does not exist"
+    },
+    "notFound": "KPI target not found",
+    "createSuccess": "KPI target created successfully",
+    "updateSuccess": "KPI target updated successfully",
+    "deleteSuccess": "KPI target deleted successfully"
+  },
+  "collaboratorViolation": {
+    "collaboratorId": {
+      "required": "Collaborator is required",
+      "integer": "Collaborator must be an integer",
+      "exists": "Collaborator does not exist"
+    },
+    "violationType": {
+      "required": "Violation type is required",
+      "string": "Violation type must be a string",
+      "max": "Violation type must not exceed 50 characters"
+    },
+    "description": {
+      "string": "Description must be a string"
+    },
+    "handledBy": {
+      "string": "Handled by must be a string",
+      "max": "Handled by must not exceed 36 characters"
+    },
+    "handledAt": {
+      "date": "Handled date format is invalid"
+    },
+    "notFound": "Collaborator violation not found",
+    "createSuccess": "Collaborator violation created successfully",
+    "updateSuccess": "Collaborator violation updated successfully",
+    "deleteSuccess": "Collaborator violation deleted successfully"
+  },
+  "collaboratorReward": {
+    "collaboratorId": {
+      "required": "Collaborator is required",
+      "integer": "Collaborator must be an integer",
+      "exists": "Collaborator does not exist"
+    },
+    "collaboratorLevelId": {
+      "integer": "Collaborator level must be an integer",
+      "exists": "Collaborator level does not exist"
+    },
+    "candidateApplicationId": {
+      "integer": "Candidate application must be an integer",
+      "exists": "Candidate application does not exist"
+    },
+    "rewardType": {
+      "string": "Reward type must be a string",
+      "in": "Reward type is invalid"
+    },
+    "amount": {
+      "numeric": "Amount must be a number",
+      "min": "Amount must be greater than or equal to 0"
+    },
+    "rewardDate": {
+      "date": "Reward date format is invalid"
+    },
+    "scheduledPaymentDate": {
+      "date": "Scheduled payment date format is invalid"
+    },
+    "status": {
+      "string": "Status must be a string",
+      "max": "Status must not exceed 50 characters"
+    },
+    "notFound": "Collaborator reward not found",
+    "createSuccess": "Collaborator reward created successfully",
+    "updateSuccess": "Collaborator reward updated successfully",
+    "deleteSuccess": "Collaborator reward deleted successfully"
+  },
+  "collaboratorLevel": {
+    "hasRewards": "Collaborator level is used",
+    "code": {
+      "required": "Level code is required",
+      "string": "Level code must be a string",
+      "unique": "Level code already exists",
+      "max": "Level code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "Level name is required",
+      "string": "Level name must be a string",
+      "max": "Level name must not exceed 255 characters"
+    },
+    "levelName": {
+      "string": "Level name must be a string",
+      "max": "Level name must not exceed 150 characters"
+    },
+    "minKpiThreshold": {
+      "numeric": "Minimum KPI threshold must be a number",
+      "min": "Minimum KPI threshold must be greater than or equal to 0"
+    },
+    "commissionRate": {
+      "numeric": "Commission rate must be a number",
+      "min": "Commission rate must be greater than or equal to 0",
+      "max": "Commission rate must not exceed 1"
+    },
+    "sortOrder": {
+      "required": "Sort order is required",
+      "integer": "Sort order must be an integer",
+      "min": "Sort order must be greater than or equal to 0"
+    },
+    "minOnboardCount": {
+      "required": "Min onboard count is required",
+      "integer": "Min onboard count must be an integer",
+      "min": "Min onboard count must be greater than or equal to 0"
+    },
+    "accumulationCycleMonths": {
+      "required": "Accumulation cycle months is required",
+      "integer": "Accumulation cycle months must be an integer",
+      "min": "Accumulation cycle months must be greater than or equal to 0"
+    },
+    "upgradeReward": {
+      "required": "Upgrade reward is required",
+      "numeric": "Upgrade reward must be a number",
+      "min": "Upgrade reward must be greater than or equal to 0"
+    },
+    "effectiveFrom": {
+      "required": "Effective from date is required",
+      "date": "Effective from date is not in correct format",
+      "mustBeFirstDayOfMonth": "Effective from date must be the first day of the month"
+    },
+    "effectiveTo": {
+      "required": "Effective to date is required",
+      "date": "Effective to date is not in correct format",
+      "after_or_equal": "Effective to date must be greater than or equal to effective from date",
+      "mustBeLastDayOfMonth": "Effective to date must be the last day of the month"
+    },
+    "status": {
+      "required": "Status is required",
+      "boolean": "Status must be a boolean value"
+    },
+    "note": {
+      "string": "Note must be a string"
+    },
+    "description": {
+      "string": "Description must be a string",
+      "max": "Description must not exceed 255 characters"
+    },
+    "benefits": {
+      "array": "Benefits list must be an array",
+      "required": "Benefits list is required"
+    },
+    "benefit": {
+      "required": "Benefits list is required",
+      "name": {
+        "required": "Benefit name is required",
+        "string": "Benefit name must be a string",
+        "max": "Benefit name must not exceed 255 characters"
+      },
+      "description": {
+        "string": "Benefit description must be a string"
+      },
+      "sortOrder": {
+        "required": "Benefit sort order is required",
+        "integer": "Benefit sort order must be an integer",
+        "min": "Benefit sort order must be greater than or equal to 1"
+      }
+    },
+    "alreadyActive": "The sort order {{sortOrder}} is already in use for an active level.",
+    "notFound": "Collaborator level not found",
+    "createSuccess": "Collaborator level created successfully",
+    "updateSuccess": "Collaborator level updated successfully",
+    "deleteSuccess": "Collaborator level deleted successfully"
+  },
+  "collaboratorKpiTarget": {
+    "collaboratorId": {
+      "required": "Collaborator is required",
+      "integer": "Collaborator must be an integer",
+      "exists": "Collaborator does not exist"
+    },
+    "kpiTargetId": {
+      "required": "KPI target is required",
+      "integer": "KPI target must be an integer",
+      "exists": "KPI target does not exist"
+    },
+    "notFound": "Collaborator KPI target not found"
+  },
+  "collaboratorBank": {
+    "collaboratorId": {
+      "required": "Collaborator is required",
+      "integer": "Collaborator must be an integer",
+      "exists": "Collaborator does not exist"
+    },
+    "bankId": {
+      "required": "Bank is required",
+      "integer": "Bank must be an integer",
+      "exists": "Bank does not exist"
+    },
+    "bankName": {
+      "string": "Bank name must be a string",
+      "max": "Bank name must not exceed 255 characters"
+    },
+    "bankAccountNumber": {
+      "string": "Bank account number must be a string",
+      "max": "Bank account number must not exceed 255 characters"
+    },
+    "notFound": "Collaborator bank not found",
+    "accountExists": "Bank and account number already exist",
+    "createSuccess": "Collaborator bank created successfully",
+    "updateSuccess": "Collaborator bank updated successfully",
+    "deleteSuccess": "Collaborator bank deleted successfully"
+  },
+  "violationType": {
+    "code": {
+      "required": "Violation type code is required",
+      "string": "Violation type code must be a string",
+      "unique": "Violation type code already exists",
+      "max": "Violation type code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "Violation type name is required",
+      "string": "Violation type name must be a string",
+      "max": "Violation type name must not exceed 255 characters",
+      "unique": "Violation type name already exists"
+    },
+    "status": {
+      "required": "Status is required",
+      "boolean": "Status must be a boolean value"
+    },
+    "hasCollaboratorViolations": "Violation type is used"
+  },
+  "electronicContractTemplate": {
+    "code": {
+      "required": "Template code is required",
+      "string": "Template code must be a string",
+      "unique": "Template code already exists",
+      "max": "Template code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "Template name is required",
+      "string": "Template name must be a string",
+      "max": "Template name must not exceed 255 characters"
+    },
+    "customerType": {
+      "required": "Customer type is required",
+      "string": "Customer type must be a string",
+      "in": "Customer type is invalid"
+    },
+    "content": {
+      "string": "Content must be a string"
+    },
+    "note": {
+      "string": "Note must be a string",
+      "max": "Note must not exceed 500 characters"
+    },
+    "status": {
+      "required": "Status is required",
+      "boolean": "Status must be a boolean value"
+    },
+    "hasContracts": "Template is used",
+    "alreadyActive": "There is already an active template for this customer type {{customerType}}.",
+    "notFound": "Electronic contract template not found",
+    "createSuccess": "Electronic contract template created successfully",
+    "updateSuccess": "Electronic contract template updated successfully",
+    "deleteSuccess": "Electronic contract template deleted successfully"
+  },
+  "user": {
+    "username": {
+      "required": "Username is required",
+      "string": "Username must be a string",
+      "unique": "Username already exists",
+      "max": "Username must not exceed 50 characters"
+    },
+    "fullName": {
+      "required": "Full name is required",
+      "string": "Full name must be a string",
+      "max": "Full name must not exceed 255 characters"
+    },
+    "email": {
+      "required": "Email is required",
+      "email": "Email must be a valid email address",
+      "unique": "Email already exists",
+      "max": "Email must not exceed 255 characters"
+    },
+    "phoneNumber": {
+      "string": "Phone number must be a string",
+      "unique": "Phone number already exists",
+      "max": "Phone number must not exceed 20 characters"
+    },
+    "address": {
+      "string": "Address must be a string",
+      "max": "Address must not exceed 500 characters"
+    },
+    "password": {
+      "required": "Password is required",
+      "string": "Password must be a string",
+      "min": "Password must have at least 6 characters",
+      "max": "Password must not exceed 50 characters"
+    },
+    "birthday": {
+      "dateFormat": "Date of birth format is invalid"
+    },
+    "gender": {
+      "string": "Gender must be a string",
+      "max": "Gender must not exceed 1 character"
+    },
+    "type": {
+      "required": "User type is required",
+      "string": "User type must be a string",
+      "in": "User type is invalid"
+    },
+    "status": {
+      "integer": "Status must be an integer",
+      "in": "Status is invalid"
+    },
+    "roleId": {
+      "integer": "Role must be an integer",
+      "exists": "Role does not exist"
+    },
+    "departmentId": {
+      "integer": "Department must be an integer",
+      "exists": "Department does not exist"
+    },
+    "note": {
+      "string": "Note must be a string",
+      "max": "Note must not exceed 255 characters"
+    },
+    "isSuper": {
+      "boolean": "Super admin must be a boolean value"
+    },
+    "resetPasswordToken": {
+      "string": "Reset password token must be a string",
+      "max": "Reset password token must not exceed 255 characters"
+    },
+    "resetPasswordSentAt": {
+      "dateFormat": "Reset password sent date format is invalid"
+    },
+    "otpSecretKey": {
+      "string": "OTP secret key must be a string",
+      "max": "OTP secret key must not exceed 255 characters"
+    },
+    "otpCodeSentAt": {
+      "dateFormat": "OTP code sent date format is invalid"
+    },
+    "notFound": "User not found",
+    "createSuccess": "User created successfully",
+    "updateSuccess": "User updated successfully",
+    "deleteSuccess": "User deleted successfully"
+  },
+  "jobtikAccount": {
+    "notFound": "Jobtik account not found",
+    "onlyExternal": "Only applicable for partner accounts",
+    "onlyInternal": "Only applicable for internal accounts",
+    "mustBeActive": "Account must be active",
+    "alreadyRestricted": "Account is already restricted",
+    "emailExists": "Email already exists",
+    "alreadyDeleted": "Account is already deleted"
+  },
+  "errors": {
+    "system": "System error"
+  },
+  "application": {
+    "notFound": "Application not found",
+    "createSuccess": "Application created successfully",
+    "updateSuccess": "Application updated successfully",
+    "deleteSuccess": "Application deleted successfully",
+    "clientIdExists": "Client ID already exists"
+  },
+  "policy": {
+    "name": {
+      "required": "Policy name is required",
+      "string": "Policy name must be a string",
+      "max": "Policy name must not exceed 255 characters"
+    },
+    "code": {
+      "required": "Policy code is required",
+      "string": "Policy code must be a string",
+      "unique": "Policy code already exists",
+      "max": "Policy code must not exceed 255 characters"
+    },
+    "description": {
+      "string": "Description must be a string"
+    },
+    "content": {
+      "string": "Content must be a string"
+    },
+    "contentType": {
+      "required": "Content type is required",
+      "string": "Content type must be a string",
+      "in": "Content type is invalid"
+    },
+    "document": {
+      "required": "Document is required",
+      "file": "Document must be a file"
+    },
+    "status": {
+      "required": "Status is required",
+      "boolean": "Status must be a boolean value"
+    },
+    "alreadyActive": "There is already an active policy for this type {{type}} in the Active state."
+  },
+  "password": {
+    "incorrect": "Current password is incorrect!",
+    "notMatch": "Confirm password does not match",
+    "sameAsCurrent": "New password must not be the same as current password"
+  },
+  "changePassword": {
+    "currentPassword": {
+      "required": "Current password is required",
+      "string": "Current password must be a string",
+      "min": "Current password must be at least 6 characters",
+      "max": "Current password must not exceed 50 characters"
+    }
+  },
+  "newPassword": {
+    "required": "New password is required",
+    "string": "New password must be a string",
+    "min": "New password must be at least 6 characters",
+    "max": "New password must not exceed 50 characters",
+    "mustDifferentCurrentPassword": "New password and confirm new password must not match"
+  },
+  "confirmPassword": {
+    "required": "Confirm new password is required",
+    "string": "Confirm new password must be a string",
+    "min": "Confirm new password must be at least 6 characters",
+    "max": "Confirm new password must not exceed 50 characters",
+    "same": "New password and confirm new password must match",
+    "different": "New password and confirm new password must not match"
+  },
+  "partner": {
+    "notFound": "Partner not found",
+    "hasRecruitmentPostings": "Partner has recruitment postings. Cannot delete.",
+    "createSuccess": "Partner created successfully",
+    "updateSuccess": "Partner updated successfully",
+    "deleteSuccess": "Partner deleted successfully",
+    "codeExists": "Partner code already exists",
+    "nameExists": "Partner name already exists",
+    "code": {
+      "required": "Company code is required",
+      "string": "Company code must be a string",
+      "unique": "Company code already exists",
+      "max": "Company code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "Company name is required",
+      "string": "Company name must be a string",
+      "unique": "Company name already exists",
+      "max": "Company name must not exceed 255 characters"
+    },
+    "taxCode": {
+      "string": "Tax code must be a string",
+      "max": "Tax code must not exceed 255 characters"
+    },
+    "address": {
+      "string": "Address must be a string",
+      "max": "Address must not exceed 255 characters"
+    },
+    "hotline": {
+      "string": "Hotline must be a string",
+      "max": "Hotline must not exceed 255 characters"
+    },
+    "email": {
+      "email": "Email must be a valid email address",
+      "max": "Email must not exceed 255 characters"
+    },
+    "status": {
+      "required": "Status is required",
+      "integer": "Status must be an integer",
+      "in": "Status is invalid"
+    },
+    "note": {
+      "string": "Note must be a string",
+      "max": "Note must not exceed 255 characters"
+    },
+    "hasContracts": "Partner is used"
+  },
+  "workingType": {
+    "notFound": "Working type not found",
+    "code": {
+      "required": "Working type code is required",
+      "string": "Working type code must be a string",
+      "unique": "Working type code already exists",
+      "max": "Working type code must not exceed 255 characters"
+    },
+    "name": {
+      "required": "Working type name is required",
+      "string": "Working type name must be a string",
+      "unique": "Working type name already exists",
+      "max": "Working type name must not exceed 255 characters"
+    },
+    "status": {
+      "required": "Status is required",
+      "integer": "Status must be an integer",
+      "in": "Status is invalid"
+    },
+    "note": {
+      "string": "Note must be a string",
+      "max": "Note must not exceed 255 characters"
+    },
+    "hasRecruitmentPostings": "Working type is used"
+  },
+  "recruitmentProcess": {
+    "notFound": "Recruitment process not found",
+    "offboard": {
+      "atLeastOneReason": "At least one offboard reason is required",
+      "noteMax255": "Note must not exceed 255 characters"
+    },
+    "attachStatuses": {
+      "required": "Attach statuses are required",
+      "array": "Attach statuses must be an array",
+      "statusId.nullable": "Status ID is required",
+      "checked.nullable": "Checked is required",
+      "note.required": "Note is required",
+      "note.string": "Note must be a string",
+      "note.max": "Note must not exceed 255 characters"
+    },
+    "stage": {
+      "required": "Stage is required",
+      "string": "Stage must be a string",
+      "in": "Stage is invalid"
+    },
+    "status": {
+      "required": "Status is required",
+      "integer": "Status must be an integer",
+      "in": "Status is invalid"
+    }
+  },
+  "permission": {
+    "notFound": "Permission not found",
+    "invalidIds": "Invalid permission IDs",
+    "updateSuccess": "Permissions updated successfully"
+  },
+  "groupPermission": {
+    "notFound": "Group permission not found"
+  },
+  "menu": {
+    "notFound": "Menu not found",
+    "updateSuccess": "Menu updated successfully"
+  },
+  "representative": {
+    "notFound": "Representative not found"
+  },
+  "collaboratorKpiHistory": {
+    "notFound": "Collaborator KPI history not found"
+  }
+}

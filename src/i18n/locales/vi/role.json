@@ -1,0 +1,78 @@
+{
+  "management": {
+    "title": "Quản lý Role"
+  },
+  "field": {
+    "name": "Tên role",
+    "code": "Mã role",
+    "description": "Mô tả"
+  },
+  "form": {
+    "field": {
+      "name": "Tên role",
+      "code": "Mã role",
+      "description": "Mô tả"
+    },
+    "action": {
+      "view": "Xem thông tin role",
+      "update": "Cập nhật thông tin role",
+      "create": "Thêm mới role"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới role thành công!",
+    "updateSuccess": "Cập nhật role thành công!",
+    "deleteSuccess": "Xóa role thành công",
+    "grantPermissionSuccess": "Phân quyền cho role thành công",
+    "grantMenuSuccess": "Gán menu cho role thành công"
+  },
+  "action": {
+    "grantPermission": "Phân quyền"
+  },
+  "modal": {
+    "grantPermission": {
+      "title": "Phân quyền cho Role"
+    }
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa role",
+      "description": "Bạn có chắc chắn muốn xóa role này không?"
+    }
+  },
+  "search": {
+    "name": "Tên role"
+  },
+  "table": {
+    "name": "Tên role",
+    "code": "Mã role",
+    "description": "Mô tả"
+  },
+  "grantPermission": {
+    "title": "Phân quyền cho Role",
+    "pageTitle": "Phân quyền cho role: {{name}}",
+    "group": "Nhóm",
+    "field": {
+      "groupPermissionName": "Tên nhóm quyền",
+      "code": "Mã quyền",
+      "name": "Tên quyền"
+    }
+  },
+  "grantMenu": {
+    "title": "Gán menu cho role",
+    "field": {
+      "code": "Mã menu",
+      "name": "Tên menu",
+      "url": "Đường dẫn",
+      "icon": "Icon"
+    }
+  },
+  "userTable": {
+    "title": "Danh sách người dùng",
+    "column": {
+      "user": "Người dùng",
+      "fullName": "Họ và tên",
+      "role": "Role"
+    }
+  }
+}

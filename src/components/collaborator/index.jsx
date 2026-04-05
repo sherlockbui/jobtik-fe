@@ -1,0 +1,6 @@
+export { default as AccountInfoSection } from './AccountInfoSection'
+export { default as AddressInfoSection } from './AddressInfoSection'
+export { default as BankSection } from './BankSection'
+export { default as BusinessInfoSection } from './BusinessInfoSection'
+export { default as CommissionInfo } from './CommissionInfo'
+export { default as PersonalInfoSection } from './PersonalInfoSection'

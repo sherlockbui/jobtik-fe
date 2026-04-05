@@ -1,0 +1,56 @@
+{
+  "management": {
+    "title": "Quản lý trình độ"
+  },
+  "field": {
+    "code": "Mã trình độ",
+    "name": "Tên trình độ",
+    "description": "Mô tả",
+    "status": "Trạng thái"
+  },
+  "form": {
+    "field": {
+      "code": "Mã trình độ",
+      "name": "Tên trình độ",
+      "description": "Mô tả",
+      "status": "Trạng thái"
+    },
+    "action": {
+      "create": "Thêm mới trình độ",
+      "update": "Cập nhật trình độ",
+      "view": "Xem trình độ"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới trình độ thành công",
+    "updateSuccess": "Cập nhật trình độ thành công",
+    "deleteSuccess": "Xóa trình độ thành công",
+    "saveError": "Lỗi khi lưu trình độ",
+    "deleteError": "Lỗi khi xóa trình độ"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa trình độ",
+      "description": "Bạn có chắc chắn muốn xóa trình độ này không?"
+    }
+  },
+  "search": {
+    "code": "Mã trình độ",
+    "name": "Tên trình độ"
+  },
+  "export": {
+    "fileName": "Danh sách trình độ.xlsx"
+  },
+  "table": {
+    "code": "Mã trình độ",
+    "name": "Tên trình độ",
+    "description": "Mô tả",
+    "status": "Trạng thái"
+  },
+  "level": {
+    "junior": "Junior",
+    "middle": "Middle",
+    "senior": "Senior",
+    "manager": "Quản lý"
+  }
+}

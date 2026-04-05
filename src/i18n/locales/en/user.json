@@ -1,0 +1,137 @@
+{
+  "management": {
+    "title": "User Management"
+  },
+  "field": {
+    "username": "Username",
+    "fullName": "Full name",
+    "email": "Email",
+    "phoneNumber": "Phone number",
+    "address": "Address",
+    "password": "Password",
+    "newPassword": "New password",
+    "birthday": "Date of birth",
+    "gender": "Gender",
+    "identityNumber": "ID card number",
+    "businessCode": "Business registration code",
+    "type": "User type",
+    "employeeId": "Employee ID",
+    "role": "Role",
+    "status": "Status",
+    "department": "Department",
+    "note": "Note",
+    "isSuper": "Super Admin"
+  },
+  "rule": {
+    "phonePattern": "Phone number must be 10 or 11 digits"
+  },
+  "table": {
+    "username": "Username",
+    "fullName": "Full name",
+    "email": "Email",
+    "phoneNumber": "Phone number",
+    "department": "Department",
+    "role": "Role",
+    "super": "Super Admin",
+    "status": "Status",
+    "note": "Note",
+    "type": "Type",
+    "customerType": "Customer type"
+  },
+  "search": {
+    "username": "Username",
+    "fullName": "Full name",
+    "phoneNumber": "Phone number",
+    "email": "Email",
+    "role": "Role",
+    "status": "Status",
+    "type": "Type",
+    "customerType": "Customer type"
+  },
+  "typeOption": {
+    "ADMIN": "Admin",
+    "INTERNAL": "Internal",
+    "EXTERNAL": "External"
+  },
+  "customerTypeOption": {
+    "PERSONAL": "Personal",
+    "BUSINESS": "Business"
+  },
+  "form": {
+    "basicInfo": "Basic Information",
+    "roleInfo": "Role Information",
+    "field": {
+      "username": "Username",
+      "fullName": "Full name",
+      "phoneNumber": "Phone number",
+      "email": "Email",
+      "address": "Address",
+      "birthday": "Date of birth",
+      "gender": "Gender",
+      "identityNumber": "ID card number",
+      "businessCode": "Business registration code",
+      "type": "User type",
+      "employeeId": "Employee ID",
+      "password": "Password",
+      "newPassword": "New password",
+      "confirmPassword": "Confirm password",
+      "role": "Role",
+      "status": "Status",
+      "referredByUserId": "Referred by user",
+      "registeredIp": "Registered IP",
+      "department": "Department",
+      "note": "Note",
+      "isSuper": "Super Admin",
+      "customerType": "Customer type"
+    }
+  },
+  "message": {
+    "createSuccess": "User created successfully",
+    "updateSuccess": "User updated successfully",
+    "deleteSuccess": "User deleted successfully",
+    "changePasswordSuccess": "Password changed successfully",
+    "lockSuccess": "User locked successfully!",
+    "unlockSuccess": "User unlocked successfully",
+    "grantPermissionSuccess": "Permission granted to user successfully",
+    "exportSuccess": "Excel file exported successfully",
+    "exportError": "Excel file export failed"
+  },
+  "confirm": {
+    "lock": {
+      "title": "Confirm lock user",
+      "description": "Are you sure you want to lock this user?"
+    },
+    "unlock": {
+      "title": "Confirm unlock user",
+      "description": "Are you sure you want to unlock this user?"
+    }
+  },
+  "profile": {
+    "title": "Personal information",
+    "message": {
+      "updateSuccess": "User information updated successfully",
+      "changePasswordSuccess": "Password changed successfully"
+    },
+    "action": {
+      "changePassword": "Change password"
+    },
+    "form": {
+      "currentPassword": "Current password",
+      "newPassword": "New password",
+      "confirmNewPassword": "Confirm new password"
+    }
+  },
+  "export": {
+    "fileName": "Users.xlsx"
+  },
+  "grantPermission": {
+    "title": "Grant permission to User",
+    "pageTitle": "Grant permission for user: {{name}}",
+    "group": "Group",
+    "field": {
+      "groupPermissionName": "Permission group name",
+      "code": "Permission code",
+      "name": "Permission name"
+    }
+  }
+}

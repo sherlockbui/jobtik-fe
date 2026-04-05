@@ -1,0 +1,49 @@
+{
+  "management": {
+    "title": "Báo cáo OTP"
+  },
+  "field": {
+    "sender": "Người gửi",
+    "receiver": "Người nhận",
+    "type": "Loại thông báo",
+    "title": "Tiêu đề",
+    "brief": "Mô tả ngắn",
+    "content": "Nội dung",
+    "status": "Trạng thái",
+    "triedTime": "Số lần gửi lại",
+    "requestTime": "Thời gian gửi",
+    "responseMessage": "Thông báo phản hồi",
+    "createdBy": "Người tạo"
+  },
+  "table": {
+    "sender": "Người gửi",
+    "receiver": "Người nhận",
+    "type": "Loại thông báo",
+    "title": "Tiêu đề",
+    "brief": "Mô tả ngắn",
+    "content": "Nội dung",
+    "status": "Trạng thái",
+    "triedTime": "Số lần gửi lại",
+    "requestTime": "Thời gian gửi",
+    "responseMessage": "Thông báo phản hồi",
+    "createdBy": "Người tạo"
+  },
+  "search": {
+    "type": "Loại thông báo",
+    "status": "Trạng thái",
+    "createdFromAt": "Từ ngày",
+    "createdToAt": "Đến ngày"
+  },
+  "type": {
+    "EMAIL": "Email",
+    "SMS": "SMS",
+    "NOTIFICATION": "Thông báo",
+    "ZALO": "Zalo"
+  },
+  "status": {
+    "PENDING": "Chờ xử lý",
+    "IN_PROGRESS": "Đang xử lý",
+    "SUCCESS": "Thành công",
+    "FAIL": "Thất bại"
+  }
+}

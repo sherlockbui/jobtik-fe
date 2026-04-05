@@ -1,0 +1,97 @@
+{
+  "management": {
+    "title": "Quản lý Menu"
+  },
+  "field": {
+    "code": "Mã menu",
+    "name": "Tên menu",
+    "position": "Vị trí",
+    "url": "URL",
+    "icon": "Icon",
+    "parent": "Menu cha",
+    "location": "Địa điểm"
+  },
+  "form": {
+    "field": {
+      "code": "Mã menu",
+      "name": "Tên menu",
+      "position": "Vị trí",
+      "url": "URL",
+      "icon": "Icon",
+      "parent": "Menu cha"
+    },
+    "action": {
+      "view": "Xem thông tin menu",
+      "update": "Cập nhật thông tin menu",
+      "create": "Thêm mới menu"
+    }
+  },
+  "table": {
+    "code": "Mã menu",
+    "name": "Tên menu",
+    "position": "Vị trí",
+    "url": "URL",
+    "icon": "Icon",
+    "parent": "Menu cha"
+  },
+  "message": {
+    "updateSuccess": "Cập nhật menu thành công"
+  },
+  "search": {
+    "name": "Tên menu",
+    "parent": "Menu cha"
+  },
+  "dashboard": "Dashboard",
+  "menu.management": "Quản lý menu",
+  "user.management": "Quản lý người dùng",
+  "role.management": "Quản lý role",
+  "permission.management": "Quản lý Permission",
+  "basicData": "Danh mục",
+  "location": "Địa giới hành chính",
+  "system": "Hệ thống",
+  "collaborator": "Danh mục cộng tác viên",
+  "recruitment": "Danh mục tuyển dụng",
+  "category.management": "Lĩnh vực/ngành nghiệp",
+  "position.management": "Vị trí tuyển dụng",
+  "bank.management": "Ngân hàng",
+  "level.management": "Trình độ",
+  "country.management": "Quốc gia",
+  "province.management": "Tỉnh/thành phố",
+  "district.management": "Quận/huyện",
+  "commune.management": "Phường/xã",
+  "appVersion.management": "Phiên bản ứng dụng",
+  "collaborator.management": "Cộng tác viên",
+  "registrationCollaborator.management": "Yêu cầu đăng ký cộng tác viên",
+  "collaboratorReward.management": "Thưởng cộng tác viên",
+  "collaboratorViolation.management": "Vi phạm cộng tác viên",
+  "violationType.management": "Loại vi phạm",
+  "kpiTarget.management": "Mục tiêu KPI",
+  "collaboratorLevel.management": "Level",
+  "collaboratorBank.management": "Ngân hàng cộng tác viên",
+  "collaboratorKpiHistory.management": "Lịch sử KPI cộng tác viên",
+  "collaboratorKpiTarget.management": "KPI cộng tác viên",
+  "candidate.management": "Ứng viên",
+  "candidateApplication.management": "Hồ sơ ứng tuyển",
+  "recruitmentPosting.management": "Tin tuyển dụng",
+  "electronicContractTemplate.management": "Mẫu hợp đồng điện tử",
+  "policy.management": "Điều khoản, chính sách",
+  "department.management": "Bộ phận, phòng ban",
+  "jobtikAccount": "Quản lý tài khoản Jobtik",
+  "collaboratorManagement": "Quản lý cộng tác viên",
+  "recruitmentManagement": "Quản lý tuyển dụng",
+  "userManagement": "Quản lý người dùng",
+  "candidateManagement": "Quản lý ứng viên",
+  "employeeManagement": "Quản lý nhân viên",
+  "notificationManagement": "Quản lý thông báo",
+  "partner.management": "Danh sách đối tác",
+  "workingType.management": "Hình thức làm việc",
+  "recruitmentProcess.management": "Quy trình tuyển dụng",
+  "jobtikAccount.management": "Danh sách tài khoản",
+  "restrictAccount.management": "Tài khoản hạn chế",
+  "application.management": "Quản lý ứng dụng",
+  "applicationLog.management": "Lịch sử truy cập API",
+  "message.management": "Báo cáo OTP",
+  "auditLog.management": "Lịch sử hệ thống",
+  "auditLog": "Lịch sử hệ thống",
+  "zns.management": "Zalo Notification Service"
+}

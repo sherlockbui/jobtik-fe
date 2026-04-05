@@ -1,0 +1,78 @@
+{
+  "management": {
+    "title": "Role management"
+  },
+  "field": {
+    "name": "Role name",
+    "code": "Role code",
+    "description": "Description"
+  },
+  "form": {
+    "field": {
+      "name": "Role name",
+      "code": "Role code",
+      "description": "Description"
+    },
+    "action": {
+      "view": "View role information",
+      "update": "Update role information",
+      "create": "Create new role"
+    }
+  },
+  "message": {
+    "createSuccess": "Role created successfully!",
+    "updateSuccess": "Role updated successfully!",
+    "deleteSuccess": "Role deleted successfully",
+    "grantPermissionSuccess": "Permission granted to role successfully",
+    "grantMenuSuccess": "Menu assigned to role successfully"
+  },
+  "action": {
+    "grantPermission": "Grant Permission"
+  },
+  "modal": {
+    "grantPermission": {
+      "title": "Grant Permission to Role"
+    }
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete role",
+      "description": "Are you sure you want to delete this role?"
+    }
+  },
+  "search": {
+    "name": "Role name"
+  },
+  "table": {
+    "name": "Role name",
+    "code": "Role code",
+    "description": "Description"
+  },
+  "grantPermission": {
+    "title": "Grant permission to Role",
+    "pageTitle": "Grant permission for role: {{name}}",
+    "group": "Group",
+    "field": {
+      "groupPermissionName": "Permission group name",
+      "code": "Permission code",
+      "name": "Permission name"
+    }
+  },
+  "grantMenu": {
+    "title": "Assign menu to role",
+    "field": {
+      "code": "Menu code",
+      "name": "Menu name",
+      "url": "URL",
+      "icon": "Icon"
+    }
+  },
+  "userTable": {
+    "title": "User list",
+    "column": {
+      "user": "User",
+      "fullName": "Full name",
+      "role": "Role"
+    }
+  }
+}

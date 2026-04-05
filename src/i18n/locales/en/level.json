@@ -1,0 +1,56 @@
+{
+  "management": {
+    "title": "Level management"
+  },
+  "field": {
+    "code": "Level code",
+    "name": "Level name",
+    "description": "Description",
+    "status": "Status"
+  },
+  "form": {
+    "field": {
+      "code": "Level code",
+      "name": "Level name",
+      "description": "Description",
+      "status": "Status"
+    },
+    "action": {
+      "create": "Create new level",
+      "update": "Update level",
+      "view": "View level"
+    }
+  },
+  "message": {
+    "createSuccess": "Level created successfully",
+    "updateSuccess": "Level updated successfully",
+    "deleteSuccess": "Level deleted successfully",
+    "saveError": "Error saving level",
+    "deleteError": "Error deleting level"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete level",
+      "description": "Are you sure you want to delete this level?"
+    }
+  },
+  "search": {
+    "code": "Level code",
+    "name": "Level name"
+  },
+  "export": {
+    "fileName": "Levels.xlsx"
+  },
+  "table": {
+    "code": "Level code",
+    "name": "Level name",
+    "description": "Description",
+    "status": "Status"
+  },
+  "level": {
+    "junior": "Junior",
+    "middle": "Middle",
+    "senior": "Senior",
+    "manager": "Manager"
+  }
+}

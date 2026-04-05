@@ -1,0 +1,50 @@
+{
+  "title": "Thông tin cá nhân",
+  "personalInfo": "Thông tin cá nhân",
+  "field": {
+    "username": "Tên đăng nhập",
+    "fullName": "Họ và tên",
+    "phoneNumber": "Số điện thoại",
+    "email": "Email",
+    "address": "Địa chỉ",
+    "birthday": "Ngày sinh",
+    "gender": "Giới tính",
+    "department": "Phòng ban",
+    "note": "Ghi chú",
+    "description": "Mô tả",
+    "identityNumber": "Số CMND/CCCD",
+    "businessCode": "Mã số kinh doanh",
+    "language": "Ngôn ngữ",
+    "timezone": "Múi giờ"
+  },
+  "form": {
+    "languagePlaceholder": "Chọn ngôn ngữ (mặc định theo trình duyệt)",
+    "timezonePlaceholder": "Chọn múi giờ (mặc định: Asia/Ho_Chi_Minh)",
+    "phoneNumberInvalid": "Số điện thoại phải là 10 hoặc 11 ký tự số",
+    "currentPassword": "Mật khẩu hiện tại",
+    "newPassword": "Mật khẩu mới",
+    "confirmNewPassword": "Xác nhận mật khẩu mới"
+  },
+  "action": {
+    "changePassword": "Đổi mật khẩu",
+    "logout": "Đăng xuất",
+    "save": "Lưu",
+    "close": "Đóng"
+  },
+  "message": {
+    "updateSuccess": "Cập nhật thông tin người dùng thành công",
+    "changePasswordSuccess": "Đổi mật khẩu thành công",
+    "logoutSuccess": "Đăng xuất thành công"
+  },
+  "confirm": {
+    "logout": {
+      "title": "Xác nhận đăng xuất",
+      "description": "Bạn có chắc chắn muốn đăng xuất không?"
+    }
+  },
+  "languageOptions": {
+    "vn": "Tiếng Việt",
+    "en": "English"
+  },
+  "anonymous": "Người dùng"
+}

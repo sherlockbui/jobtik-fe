@@ -1,0 +1,41 @@
+{
+  "management": {
+    "title": "KPI Target Management"
+  },
+  "table": {
+    "period": "Period",
+    "collaboratorLevel": "Collaborator Level",
+    "targetCandidatesImported": "Target candidates imported",
+    "targetCandidatesPassedRound1": "Target candidates passed round 1",
+    "targetCandidatesPassedRound2": "Target candidates passed round 2",
+    "targetCandidatesOnboarded": "Target candidates onboarded"
+  },
+  "search": {
+    "period": "Period",
+    "collaboratorLevel": "Collaborator Level"
+  },
+  "form": {
+    "action": {
+      "view": "View KPI Target",
+      "update": "Update KPI Target",
+      "create": "Create KPI Target"
+    },
+    "period": "Period",
+    "targetCandidatesImported": "Target candidates imported",
+    "targetCandidatesPassedRound1": "Target candidates passed round 1",
+    "targetCandidatesPassedRound2": "Target candidates passed round 2",
+    "targetCandidatesOnboarded": "Target candidates onboarded",
+    "collaboratorLevelId": "Collaborator Level"
+  },
+  "message": {
+    "createSuccess": "KPI target created successfully",
+    "updateSuccess": "KPI target updated successfully",
+    "deleteSuccess": "KPI target deleted successfully"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete KPI target",
+      "description": "Are you sure you want to delete this KPI target?"
+    }
+  }
+}

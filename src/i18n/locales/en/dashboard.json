@@ -1,0 +1,80 @@
+{
+  "statistics": {
+    "collaborators": "Collaborators",
+    "candidates": "Candidates",
+    "recruitmentPostings": "Recruitment postings",
+    "applications": "Applications",
+    "kpiTargets": "KPI targets",
+    "rewards": "Rewards",
+    "violations": "Violations"
+  },
+  "chart": {
+    "collaborator": {
+      "title": "Number of collaborators by level",
+      "xField": "Level",
+      "yField": "Quantity",
+      "xTitle": "Collaborator level",
+      "yTitle": "Quantity"
+    },
+    "candidateStatus": {
+      "title": "Candidate distribution by status",
+      "angleField": "Quantity",
+      "colorField": "Status",
+      "APPLIED": "Applied",
+      "INTERVIEW_ROUND_1": "Interview round 1",
+      "INTERVIEW_ROUND_2": "Interview round 2",
+      "ONBOARD": "Onboard",
+      "LEVEL_UP": "Level up",
+      "REJECTED": "Rejected",
+      "PROCESSING": "Processing",
+      "PASSED": "Passed",
+      "OFFERED": "Offered"
+    },
+    "recruitmentPosting": {
+      "title": "Number of recruitment postings by month",
+      "xField": "Month",
+      "yField": "Quantity",
+      "xTitle": "Month",
+      "yTitle": "Number of postings"
+    },
+    "kpiPerformance": {
+      "title": "KPI Performance - Target vs Actual",
+      "xField": "Period",
+      "targetField": "Target",
+      "actualField": "Actual",
+      "xTitle": "Period"
+    },
+    "applicationStatus": {
+      "title": "Number of applications by status",
+      "xField": "Status",
+      "yField": "Quantity",
+      "colorField": "Status",
+      "xTitle": "Quantity",
+      "yTitle": "Status",
+      "APPLIED": "Applied",
+      "INTERVIEW_ROUND_1": "Interview round 1",
+      "INTERVIEW_ROUND_2": "Interview round 2",
+      "ONBOARD": "Onboard",
+      "LEVEL_UP": "Level up",
+      "REJECTED": "Rejected",
+      "PROCESSING": "Processing",
+      "PASSED": "Passed",
+      "OFFERED": "Offered"
+    },
+    "rewardType": {
+      "title": "Reward distribution by type",
+      "xField": "Reward type",
+      "yField": "Quantity",
+      "APPLIED": "Applied",
+      "INTERVIEW_ROUND_1": "Interview round 1",
+      "INTERVIEW_ROUND_2": "Interview round 2",
+      "ONBOARD": "Onboard",
+      "KPI_ACHIEVED": "KPI Achieved",
+      "LEVEL_UP": "Level up",
+      "REJECTED": "Rejected",
+      "PROCESSING": "Processing",
+      "PASSED": "Passed",
+      "OFFERED": "Offered"
+    }
+  }
+}

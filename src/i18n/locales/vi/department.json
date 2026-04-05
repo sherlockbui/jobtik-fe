@@ -1,0 +1,51 @@
+{
+  "management": {
+    "title": "Quản lý phòng ban"
+  },
+  "field": {
+    "code": "Mã phòng ban",
+    "name": "Tên phòng ban",
+    "description": "Mô tả",
+    "note": "Ghi chú"
+  },
+  "form": {
+    "field": {
+      "code": "Mã phòng ban",
+      "name": "Tên phòng ban",
+      "description": "Mô tả",
+      "note": "Ghi chú"
+    },
+    "action": {
+      "view": "Xem thông tin phòng ban",
+      "update": "Cập nhật thông tin phòng ban",
+      "create": "Thêm mới phòng ban"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới phòng ban thành công",
+    "updateSuccess": "Cập nhật phòng ban thành công",
+    "deleteSuccess": "Xóa phòng ban thành công",
+    "saveError": "Lỗi khi lưu phòng ban",
+    "deleteError": "Lỗi khi xóa phòng ban",
+    "notFound": "Không tìm thấy phòng ban",
+    "codeExists": "Mã phòng ban đã tồn tại"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa phòng ban",
+      "description": "Bạn có chắc chắn muốn xóa phòng ban này không?"
+    }
+  },
+  "search": {
+    "code": "Mã phòng ban",
+    "name": "Tên phòng ban"
+  },
+  "table": {
+    "code": "Mã phòng ban",
+    "name": "Tên phòng ban",
+    "description": "Mô tả"
+  },
+  "export": {
+    "fileName": "Phòng ban.xlsx"
+  }
+}

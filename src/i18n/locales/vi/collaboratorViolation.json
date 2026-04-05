@@ -1,0 +1,46 @@
+{
+  "management": {
+    "title": "Quản lý vi phạm cộng tác viên"
+  },
+  "message": {
+    "createSuccess": "Thêm mới vi phạm cộng tác viên thành công",
+    "updateSuccess": "Cập nhật vi phạm cộng tác viên thành công",
+    "deleteSuccess": "Xóa vi phạm cộng tác viên thành công"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa vi phạm cộng tác viên",
+      "description": "Bạn có chắc chắn muốn xóa vi phạm cộng tác viên này không?"
+    }
+  },
+  "table": {
+    "collaborator": "Cộng tác viên",
+    "violationType": "Loại vi phạm",
+    "note": "Ghi chú",
+    "handledBy": "Người xử lý",
+    "handledAt": "Ngày xử lý"
+  },
+  "search": {
+    "collaborator": "Cộng tác viên",
+    "violationType": "Loại vi phạm"
+  },
+  "form": {
+    "action": {
+      "view": "Xem vi phạm cộng tác viên",
+      "update": "Cập nhật vi phạm cộng tác viên",
+      "create": "Thêm mới vi phạm cộng tác viên"
+    },
+    "field": {
+      "collaboratorId": "Cộng tác viên",
+      "violationType": "Loại vi phạm",
+      "description": "Mô tả",
+      "handledBy": "Người xử lý",
+      "handledAt": "Ngày xử lý"
+    }
+  },
+  "violationType": {
+    "FRAUD": "Gian lận",
+    "LATE_PAYMENT": "Trả chậm",
+    "MISCONDUCT": "Hành vi sai trái"
+  }
+}

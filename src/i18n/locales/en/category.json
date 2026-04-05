@@ -1,0 +1,40 @@
+{
+  "management": {
+    "title": "Career Management"
+  },
+  "form": {
+    "field": {
+      "code": "Career code",
+      "name": "Career name",
+      "description": "Description",
+      "status": "Active status"
+    },
+    "action": {
+      "view": "View career",
+      "update": "Update career",
+      "create": "Create new career"
+    }
+  },
+  "message": {
+    "createSuccess": "Career created successfully",
+    "updateSuccess": "Career updated successfully",
+    "deleteSuccess": "Career deleted successfully"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete career",
+      "description": "Are you sure you want to delete this career?"
+    }
+  },
+  "search": {
+    "code": "Career code",
+    "name": "Career name"
+  },
+  "export": {
+    "fileName": "Categories.xlsx"
+  },
+  "table": {
+    "code": "Career code",
+    "name": "Career name"
+  }
+}

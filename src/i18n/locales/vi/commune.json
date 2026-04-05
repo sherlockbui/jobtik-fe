@@ -1,0 +1,58 @@
+{
+  "management": {
+    "title": "Quản lý phường/Xã"
+  },
+  "field": {
+    "code": "Mã phường/xã",
+    "name": "Tên phường/xã",
+    "district": "Quận/huyện",
+    "province": "Tỉnh/thành phố",
+    "status": "Trạng thái",
+    "country": "Quốc gia"
+  },
+  "form": {
+    "field": {
+      "code": "Mã phường/xã",
+      "name": "Tên phường/xã",
+      "district": "Quận/huyện",
+      "province": "Tỉnh/thành phố",
+      "status": "Trạng thái",
+      "country": "Quốc gia"
+    },
+    "action": {
+      "create": "Thêm mới phường/xã",
+      "update": "Cập nhật phường/xã",
+      "view": "Xem phường/xã"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới phường/xã thành công",
+    "updateSuccess": "Cập nhật phường/xã thành công",
+    "deleteSuccess": "Xóa phường/xã thành công",
+    "saveError": "Lỗi khi lưu phường/xã",
+    "deleteError": "Lỗi khi xóa phường/xã"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa phường/xã",
+      "description": "Bạn có chắc chắn muốn xóa phường/xã này không?"
+    }
+  },
+  "search": {
+    "code": "Mã phường/xã",
+    "name": "Tên phường/xã",
+    "country": "Quốc gia",
+    "province": "Tỉnh/thành phố",
+    "district": "Quận/huyện"
+  },
+  "table": {
+    "code": "Mã phường/xã",
+    "name": "Tên phường/xã",
+    "district": "Quận/huyện",
+    "province": "Tỉnh/thành phố",
+    "country": "Quốc gia"
+  },
+  "export": {
+    "fileName": "Phường/xã.xlsx"
+  }
+}

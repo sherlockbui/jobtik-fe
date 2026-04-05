@@ -1,0 +1,285 @@
+{
+  "action": {
+    "label": "Hành động",
+    "lock": "Khóa",
+    "unlock": "Mở khóa",
+    "changePassword": "Đổi mật khẩu",
+    "view": "Xem",
+    "edit": "Chỉnh sửa",
+    "copy": "Sao chép",
+    "create": "Thêm mới",
+    "update": "Cập nhật",
+    "delete": "Xóa",
+    "reset": "Làm mới",
+    "unCheck": "Bỏ chọn",
+    "logout": "Đăng xuất",
+    "search": "Tìm kiếm",
+    "confirm": "Xác nhận",
+    "cancel": "Hủy",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "apply": "Áp dụng",
+    "save": "Lưu",
+    "close": "Đóng",
+    "grantPermission": "Phân quyền",
+    "export": "Export",
+    "download": "Tải xuống",
+    "uploadFile": "Tải lên file",
+    "clickOrDrag": "Nhấn hoặc kéo thả file vào đây để tải lên",
+    "insert": "Chèn",
+    "choose": "Chọn",
+    "preview": "Xem trước",
+    "approve": "Phê duyệt",
+    "reject": "Từ chối",
+    "rollback": "Rollback",
+    "addToList": "Thêm vào danh sách"
+  },
+  "loading": "Đang tải...",
+  "field": {
+    "id": "ID",
+    "code": "Mã",
+    "name": "Tên",
+    "description": "Mô tả",
+    "status": "Trạng thái",
+    "createdAt": "Ngày tạo",
+    "updatedAt": "Ngày cập nhật",
+    "createdBy": "Người tạo",
+    "updatedBy": "Người cập nhật",
+    "actionType": "Loại hành động",
+    "email": "Email",
+    "fullName": "Họ và tên",
+    "phoneNumber": "Số điện thoại",
+    "note": "Ghi chú"
+  },
+  "day": "ngày",
+  "label": {
+    "action": "Hành động"
+  },
+  "status": {
+    "active": "Đang hoạt động",
+    "inactive": "Không hoạt động",
+    "yes": "Có",
+    "no": "Không"
+  },
+  "customerType": {
+    "PERSONAL": "Cá nhân",
+    "BUSINESS": "Doanh nghiệp",
+    "INTERNAL": "Internal",
+    "EXTERNAL": "External"
+  },
+  "rewardType": {
+    "REFERRAL": "Giới thiệu ứng viên",
+    "LEVEL_UP": "Thưởng nâng hạng",
+    "KPI_ACHIEVED": "Thưởng hiệu suất",
+    "ONBOARD": "Giới thiệu mở app"
+  },
+  "collaboratorRewardStatus": {
+    "PENDING": "Chờ xử lý",
+    "PAID": "Đã thanh toán",
+    "CANCELLED": "Đã hủy"
+  },
+  "table": {
+    "showTotal": "Tổng số {{total}} kết quả",
+    "goToPage": "Đi đến trang",
+    "action": "Hành động",
+    "code": "Mã",
+    "name": "Tên",
+    "description": "Mô tả",
+    "status": "Trạng thái",
+    "note": "Ghi chú",
+    "createdAt": "Ngày tạo",
+    "updatedAt": "Ngày cập nhật",
+    "updatedBy": "Người cập nhật",
+    "createdBy": "Người tạo",
+    "content": "Nội dung"
+  },
+  "search": {
+    "code": "Mã",
+    "name": "Tên",
+    "status": "Trạng thái",
+    "username": "Tên đăng nhập",
+    "role": "Role",
+    "isSuper": "Super Admin",
+    "department": "Phòng ban",
+    "system": "Hệ thống",
+    "parent": "Cha",
+    "bankCode": "Mã ngân hàng",
+    "bankName": "Tên ngân hàng",
+    "fullName": "Họ và tên"
+  },
+  "message": {
+    "createSuccess": "Thêm mới thành công",
+    "updateSuccess": "Cập nhật thành công",
+    "deleteSuccess": "Xóa thành công",
+    "deleteError": "Xóa thất bại",
+    "saveError": "Lưu thất bại",
+    "downloadSuccess": "Tải file thành công",
+    "downloadError": "Tải file thất bại"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa",
+      "description": "Bạn có chắc chắn muốn xóa bản ghi này không?"
+    }
+  },
+  "error": {
+    "apiError": "Lỗi kết nối API",
+    "system": "Lỗi hệ thống",
+    "unknown": "Đã xảy ra lỗi không xác định"
+  },
+  "breadcrumb": {
+    "restrictAccountManagement": "Quản lý tài khoản hạn chế",
+    "grantPermission": "Phân quyền",
+    "dashboard": "Trang chủ",
+    "categoryManagement": "Lĩnh vực/ngành nghiệp",
+    "positionManagement": "Vị trí tuyển dụng",
+    "bankManagement": "Quản lý ngân hàng",
+    "levelManagement": "Quản lý trình độ",
+    "countryManagement": "Quản lý quốc gia",
+    "provinceManagement": "Quản lý tỉnh/thành phố",
+    "districtManagement": "Quản lý quận/huyện",
+    "communeManagement": "Quản lý phường/xã",
+    "appVersionManagement": "Quản lý phiên bản ứng dụng",
+    "collaboratorManagement": "Quản lý cộng tác viên",
+    "registrationCollaboratorManagement": "Yêu cầu đăng ký cộng tác viên",
+    "recruitmentPostingManagement": "Tin tuyển dụng",
+    "collaboratorRewardManagement": "Quản lý thưởng cộng tác viên",
+    "kpiTargetManagement": "Quản lý mục tiêu KPI",
+    "collaboratorViolationManagement": "Quản lý vi phạm cộng tác viên",
+    "candidateManagement": "Quản lý ứng viên",
+    "candidateApplicationManagement": "Quản lý hồ sơ ứng tuyển",
+    "collaboratorLevelManagement": "Level",
+    "collaboratorBankManagement": "Quản lý ngân hàng cộng tác viên",
+    "collaboratorKpiHistoryManagement": "Quản lý lịch sử KPI cộng tác viên",
+    "collaboratorKpiTargetManagement": "Quản lý mục tiêu KPI cộng tác viên",
+    "menuManagement": "Quản lý menu",
+    "userManagement": "Quản lý người dùng",
+    "create": "Thêm mới",
+    "edit": "Cập nhật",
+    "view": "Xem chi tiết",
+    "roleManagement": "Quản lý Role",
+    "permissionManagement": "Quản lý quyền",
+    "profile": "Thông tin cá nhân",
+    "serverError": "Lỗi máy chủ",
+    "notFound": "Không tìm thấy",
+    "unauthorized": "Không có quyền truy cập",
+    "departmentManagement": "Quản lý phòng ban",
+    "partnerManagement": "Quản lý đối tác",
+    "workingTypeManagement": "Quản lý hình thức làm việc",
+    "recruitmentProcessManagement": "Quản lý quy trình tuyển dụng",
+    "recruitmentProcessEdit": "Cập nhật quy trình tuyển dụng",
+    "recruitmentProcessView": "Xem quy trình tuyển dụng",
+    "applicationManagement": "Quản lý ứng dụng",
+    "applicationLogManagement": "Lịch sử truy cập API",
+    "messageManagement": "Báo cáo OTP",
+    "auditManagement": "Lịch sử hệ thống",
+    "violationTypeManagement": "Quản lý loại vi phạm",
+    "electronicContractTemplateManagement": "Quản lý mẫu hợp đồng điện tử",
+    "znsManagement": "Zalo Notification Service",
+    "electronicContractTemplateCreate": "Thêm mới mẫu hợp đồng điện tử",
+    "electronicContractTemplateEdit": "Cập nhật mẫu hợp đồng điện tử",
+    "electronicContractTemplateView": "Xem mẫu hợp đồng điện tử",
+    "policyManagement": "Quản lý chính sách",
+    "policyCreate": "Thêm mới chính sách",
+    "policyEdit": "Cập nhật chính sách",
+    "policyView": "Xem chính sách",
+    "jobtikAccount.management": "Danh sách tài khoản",
+    "restrictAccount.management": "Tài khoản hạn chế"
+  },
+  "title": {
+    "changePassword": "Đổi mật khẩu tài khoản {{username}}"
+  },
+  "placeholders": {
+    "enterFullName": "Nhập họ tên đầy đủ",
+    "enterPhoneNumber": "Nhập số điện thoại",
+    "enterEmail": "Nhập địa chỉ email",
+    "selectDate": "dd/mm/yyyy",
+    "selectExperience": "Chọn kinh nghiệm làm việc",
+    "selectProvince": "Chọn Tỉnh/Thành phố",
+    "selectDistrict": "Chọn Quận/Huyện",
+    "selectCommune": "Chọn Phường/Xã",
+    "enterStreet": "Nhập số nhà, đường",
+    "enterHeight": "VD: 170",
+    "enterWeight": "VD: 65",
+    "uploadImage": "Nhấp để tải ảnh lên hoặc kéo thả file vào đây",
+    "uploadFile": "Nhấp để tải file lên hoặc kéo thả file vào đây"
+  },
+  "formats": {
+    "phone": "Định dạng: 10 số, bắt đầu bằng 03, 05, 07, 08, 09",
+    "imageUpload": "JPG, PNG (tối đa 5MB)",
+    "fileUpload": "doc, docx, pdf (tối đa 5MB)"
+  },
+  "gender": {
+    "male": "Nam",
+    "female": "Nữ",
+    "other": "Khác"
+  },
+  "filter": {
+    "all": "Tất cả"
+  },
+  "rule": {
+    "confirmPassword": {
+      "match": "Mật khẩu xác nhận không khớp"
+    }
+  },
+  "documentType": {
+    "IDENTITY": "Căn cước công dân",
+    "PASSPORT": "Hộ chiếu"
+  },
+  "registrationStatus": {
+    "PENDING": "Chờ duyệt",
+    "REJECTED": "Từ chối",
+    "APPROVED": "Đã phê duyệt",
+    "CANCELLED": "Hủy duyệt",
+    "UNAUTHENTICATED": "Hủy duyệt"
+  },
+  "accountType": {
+    "PERSONAL": "Cá nhân",
+    "BUSINESS": "Doanh nghiệp",
+    "EXTERNAL": "External",
+    "INTERNAL": "Internal"
+  },
+  "addressMergeType": {
+    "BEFORE": "Địa chỉ trước sáp nhập",
+    "AFTER": "Địa chỉ sau sáp nhập"
+  },
+  "recruitmentPostingStatus": {
+    "DRAFT": "Nháp",
+    "PUBLISHED": "Đã đăng",
+    "EXPIRED": "Hết hạn",
+    "CLOSED": "Đã đóng",
+    "SCHEDULED": "Đặt lịch"
+  },
+  "processStatusCode": {
+    "PASS": "Đạt",
+    "FAIL": "Không đạt",
+    "BACKUP": "Backup",
+    "CANCEL": "Hủy",
+    "ERROR": "Lỗi",
+    "MISSED_CALL": "Gọi thiếu",
+    "WAITING": "Chờ thông tin",
+    "OFFBOARD": "Offboard",
+    "ONBOARD": "Onboard"
+  },
+  "workType": {
+    "OFFICE": "Văn phòng",
+    "PRODUCT": "Sản phẩm",
+    "SITE": "Công trình"
+  },
+  "candidateType": {
+    "REFERRED": "Ứng viên được giới thiệu",
+    "SELF": "Ứng viên tự đăng ký"
+  },
+  "candidateAccountStatus": {
+    "ALL": "Tất cả",
+    "NO_ACCOUNT": "Chưa có tài khoản",
+    "ACTIVE": "Đang hoạt động",
+    "INACTIVE": "Không hoạt động"
+  },
+  "communeMergeType": {
+    "BEFORE": "Địa chỉ trước sáp nhập",
+    "AFTER": "Địa chỉ sau sáp nhập"
+  },
+  "noImage": "Không có ảnh",
+  "noFile": "Không có file"
+}

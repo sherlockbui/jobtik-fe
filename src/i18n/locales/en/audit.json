@@ -1,0 +1,31 @@
+{
+  "management": {
+    "title": "System History"
+  },
+  "table": {
+    "url": "URL",
+    "createdAt": "Created At",
+    "auditableType": "Auditable Type",
+    "event": "Event",
+    "oldValues": "Old Values",
+    "newValues": "New Values",
+    "value": "Value",
+    "ipAddress": "IP Address",
+    "userAgent": "User Agent",
+    "ipUserAgent": "IP / User Agent"
+  },
+  "event": {
+    "created": "Created",
+    "updated": "Updated",
+    "deleted": "Deleted"
+  },
+  "action": {
+    "viewDetail": "View Detail",
+    "viewDiff": "View Diff",
+    "viewInfo": "View Info"
+  },
+  "detailModal": {
+    "title": "Audit Detail",
+    "diffTitle": "Change Information"
+  }
+}

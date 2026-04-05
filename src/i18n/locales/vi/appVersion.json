@@ -1,0 +1,37 @@
+{
+  "management": {
+    "title": "Quản lý phiên bản ứng dụng"
+  },
+  "form": {
+    "field": {
+      "version": "Phiên bản",
+      "platform": "Nền tảng"
+    },
+    "action": {
+      "create": "Thêm mới phiên bản",
+      "update": "Cập nhật phiên bản",
+      "view": "Xem phiên bản"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới phiên bản thành công",
+    "updateSuccess": "Cập nhật phiên bản thành công",
+    "deleteSuccess": "Xóa phiên bản thành công",
+    "saveError": "Lỗi khi lưu phiên bản",
+    "deleteError": "Lỗi khi xóa phiên bản"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa phiên bản",
+      "description": "Bạn có chắc chắn muốn xóa phiên bản này không?"
+    }
+  },
+  "search": {
+    "version": "Phiên bản",
+    "platform": "Nền tảng"
+  },
+  "table": {
+    "version": "Phiên bản",
+    "platform": "Nền tảng"
+  }
+}

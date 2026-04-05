@@ -1,0 +1,50 @@
+{
+  "management": {
+    "title": "Quản lý hình thức làm việc"
+  },
+  "field": {
+    "workingTypeCode": "Mã hình thức làm việc",
+    "workingTypeName": "Tên hình thức làm việc",
+    "status": "Trạng thái",
+    "note": "Ghi chú"
+  },
+  "form": {
+    "field": {
+      "workingTypeCode": "Mã hình thức làm việc",
+      "workingTypeName": "Tên hình thức làm việc",
+      "status": "Trạng thái",
+      "note": "Ghi chú"
+    },
+    "action": {
+      "create": "Thêm mới hình thức làm việc",
+      "update": "Cập nhật hình thức làm việc",
+      "view": "Xem hình thức làm việc"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới hình thức làm việc thành công",
+    "updateSuccess": "Cập nhật hình thức làm việc thành công",
+    "deleteSuccess": "Xóa hình thức làm việc thành công",
+    "saveError": "Lỗi khi lưu hình thức làm việc",
+    "deleteError": "Lỗi khi xóa hình thức làm việc"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa hình thức làm việc",
+      "description": "Bạn có chắc chắn muốn xóa hình thức làm việc này không?"
+    }
+  },
+  "search": {
+    "workingTypeCode": "Mã hình thức làm việc",
+    "workingTypeName": "Tên hình thức làm việc"
+  },
+  "export": {
+    "fileName": "Danh sách hình thức làm việc.xlsx"
+  },
+  "table": {
+    "workingTypeCode": "Mã hình thức làm việc",
+    "workingTypeName": "Tên hình thức làm việc",
+    "status": "Trạng thái",
+    "note": "Ghi chú"
+  }
+}

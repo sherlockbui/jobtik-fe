@@ -1,0 +1,43 @@
+{
+  "management": {
+    "title": "Collaborator Bank Management"
+  },
+  "message": {
+    "createSuccess": "Collaborator bank created successfully",
+    "updateSuccess": "Collaborator bank updated successfully",
+    "deleteSuccess": "Collaborator bank deleted successfully"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete collaborator bank",
+      "description": "Are you sure you want to delete this collaborator bank?"
+    }
+  },
+  "table": {
+    "collaborator": "Collaborator",
+    "bankName": "Bank",
+    "accountName": "Account holder",
+    "accountNumber": "Account number"
+  },
+  "search": {
+    "collaborator": "Collaborator",
+    "accountNumber": "Account number"
+  },
+  "validation": {
+    "accountNameMustMatchBusinessName": "Bank account holder name does not match Business name.",
+    "accountNameMustMatchFullName": "Bank account holder name does not match Full name."
+  },
+  "form": {
+    "action": {
+      "view": "View collaborator bank",
+      "update": "Update collaborator bank",
+      "create": "Create collaborator bank"
+    },
+    "field": {
+      "collaboratorId": "Collaborator",
+      "bankId": "Bank",
+      "accountName": "Account holder",
+      "accountNumber": "Account number"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "management": {
+    "title": "Quản lý người dùng"
+  },
+  "field": {
+    "username": "Tên đăng nhập",
+    "fullName": "Họ và tên",
+    "email": "Email",
+    "phoneNumber": "Số điện thoại",
+    "address": "Địa chỉ",
+    "password": "Mật khẩu",
+    "newPassword": "Mật khẩu mới",
+    "birthday": "Ngày sinh",
+    "gender": "Giới tính",
+    "identityNumber": "Số CMND/CCCD",
+    "businessCode": "Mã số kinh doanh",
+    "type": "Loại người dùng",
+    "employeeId": "Mã nhân viên",
+    "role": "Role",
+    "status": "Trạng thái",
+    "department": "Phòng ban",
+    "note": "Ghi chú",
+    "isSuper": "Super Admin"
+  },
+  "table": {
+    "username": "Tên đăng nhập",
+    "fullName": "Họ và tên",
+    "email": "Email",
+    "phoneNumber": "Số điện thoại",
+    "department": "Phòng ban",
+    "role": "Role",
+    "super": "Super Admin",
+    "status": "Trạng thái",
+    "note": "Ghi chú",
+    "type": "Loại",
+    "customerType": "Loại khách hàng"
+  },
+  "search": {
+    "username": "Tên đăng nhập",
+    "fullName": "Họ và tên",
+    "phoneNumber": "Số điện thoại",
+    "email": "Email",
+    "role": "Role",
+    "status": "Trạng thái",
+    "type": "Loại",
+    "customerType": "Loại khách hàng"
+  },
+  "typeOption": {
+    "ADMIN": "Admin",
+    "INTERNAL": "Nội bộ",
+    "EXTERNAL": "Bên ngoài"
+  },
+  "customerTypeOption": {
+    "PERSONAL": "Cá nhân",
+    "BUSINESS": "Doanh nghiệp"
+  },
+  "form": {
+    "basicInfo": "Thông tin cơ bản",
+    "roleInfo": "Thông tin phân quyền",
+    "field": {
+      "username": "Tên đăng nhập",
+      "fullName": "Họ và tên",
+      "phoneNumber": "Số điện thoại",
+      "email": "Email",
+      "address": "Địa chỉ",
+      "birthday": "Ngày sinh",
+      "gender": "Giới tính",
+      "identityNumber": "Số CMND/CCCD",
+      "businessCode": "Mã số kinh doanh",
+      "type": "Loại người dùng",
+      "employeeId": "Mã nhân viên",
+      "password": "Mật khẩu",
+      "newPassword": "Mật khẩu mới",
+      "confirmPassword": "Xác nhận mật khẩu",
+      "role": "Role",
+      "status": "Trạng thái",
+      "referredByUserId": "Người giới thiệu",
+      "registeredIp": "IP đăng ký",
+      "department": "Phòng ban/Bộ phận",
+      "note": "Ghi chú",
+      "isSuper": "Super Admin",
+      "customerType": "Loại khách hàng"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới người dùng thành công",
+    "updateSuccess": "Cập nhật người dùng thành công",
+    "deleteSuccess": "Xóa người dùng thành công",
+    "changePasswordSuccess": "Thay đổi mật khẩu thành công",
+    "lockSuccess": "Khóa người dùng thành công!",
+    "unlockSuccess": "Mở khóa người dùng thành công",
+    "grantPermissionSuccess": "Gán Permission cho Người dùng thành công",
+    "exportSuccess": "Xuất file Excel thành công",
+    "exportError": "Xuất file Excel thất bại"
+  },
+  "confirm": {
+    "lock": {
+      "title": "Xác nhận khóa người dùng",
+      "description": "Bạn có chắc chắn muốn khóa user này không?"
+    },
+    "unlock": {
+      "title": "Xác nhận mở khóa người dùng",
+      "description": "Bạn có chắc chắn muốn mở khóa user này không?"
+    }
+  },
+  "profile": {
+    "title": "Thông tin cá nhân",
+    "message": {
+      "updateSuccess": "Cập nhật thông tin người dùng thành công",
+      "changePasswordSuccess": "Đổi mật khẩu thành công"
+    },
+    "action": {
+      "changePassword": "Đổi mật khẩu"
+    },
+    "form": {
+      "currentPassword": "Mật khẩu hiện tại",
+      "newPassword": "Mật khẩu mới",
+      "confirmNewPassword": "Xác nhận mật khẩu mới"
+    }
+  },
+  "export": {
+    "fileName": "Người dùng.xlsx"
+  },
+  "grantPermission": {
+    "title": "Phân quyền cho Người dùng",
+    "pageTitle": "Phân quyền cho user: {{name}}",
+    "group": "Nhóm",
+    "field": {
+      "groupPermissionName": "Tên nhóm quyền",
+      "code": "Mã quyền",
+      "name": "Tên quyền"
+    }
+  },
+  "rule": {
+    "phonePattern": "Số điện thoại phải là 10 hoặc 11 ký tự số"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "management": {
+    "title": "Quản lý mẫu hợp đồng điện tử"
+  },
+  "title": {
+    "management": "Quản lý mẫu hợp đồng điện tử",
+    "create": "Tạo mẫu hợp đồng điện tử",
+    "edit": "Cập nhật mẫu hợp đồng điện tử",
+    "view": "Xem mẫu hợp đồng điện tử"
+  },
+  "table": {
+    "code": "Mã mẫu",
+    "name": "Tên mẫu",
+    "customerType": "Loại khách hàng",
+    "status": "Trạng thái",
+    "numberOfContracts": "SL HĐ đã lập"
+  },
+  "search": {
+    "code": "Mã mẫu",
+    "name": "Tên mẫu",
+    "status": "Trạng thái",
+    "customerType": "Loại khách hàng"
+  },
+  "form": {
+    "generalInfo": "Thông tin chung",
+    "contentInfo": "Nội dung hợp đồng",
+    "action": {
+      "view": "Xem mẫu hợp đồng điện tử",
+      "create": "Tạo mẫu hợp đồng điện tử",
+      "update": "Cập nhật mẫu hợp đồng điện tử",
+      "insertField": "Trường động khách hàng doanh nghiệp",
+      "preview": "Xem trước hợp đồng"
+    },
+    "field": {
+      "code": "Mã mẫu",
+      "name": "Tên mẫu",
+      "customerType": "Loại khách hàng",
+      "content": "Nội dung",
+      "note": "Ghi chú",
+      "status": "Trạng thái",
+      "fieldCode": "Mã trường",
+      "fieldLabel": "Tên trường",
+      "fieldName": "Tên trường",
+      "fieldType": "Loại trường",
+      "sourceTable": "Bảng nguồn",
+      "sourceColumn": "Cột nguồn"
+    },
+    "fieldType": {
+      "PERSONAL": "Cá nhân",
+      "BUSINESS": "Doanh nghiệp"
+    },
+    "customerType": {
+      "PERSONAL": "Cá nhân",
+      "BUSINESS": "Doanh nghiệp"
+    }
+  },
+  "message": {
+    "createSuccess": "Tạo mẫu hợp đồng điện tử thành công",
+    "updateSuccess": "Cập nhật mẫu hợp đồng điện tử thành công",
+    "deleteSuccess": "Xóa mẫu hợp đồng điện tử thành công",
+    "alreadyActive": "Đã có mẫu hợp đồng đang hoạt động cho loại khách hàng này. Vui lòng vô hiệu hóa mẫu hiện tại trước khi kích hoạt mẫu mới."
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa",
+      "description": "Bạn có chắc chắn muốn xóa mẫu hợp đồng điện tử này không?"
+    }
+  }
+}

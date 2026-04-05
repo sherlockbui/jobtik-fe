@@ -1,0 +1,50 @@
+{
+  "management": {
+    "title": "Province Management"
+  },
+  "field": {
+    "code": "Province/City code",
+    "name": "Province/City name",
+    "countryId": "Country",
+    "status": "Status"
+  },
+  "form": {
+    "field": {
+      "code": "Province/City code",
+      "name": "Province/City name",
+      "countryId": "Country",
+      "status": "Status"
+    },
+    "action": {
+      "create": "Create new province/city",
+      "update": "Update province/city",
+      "view": "View province/city"
+    }
+  },
+  "message": {
+    "createSuccess": "Province/City created successfully",
+    "updateSuccess": "Province/City updated successfully",
+    "deleteSuccess": "Province/City deleted successfully",
+    "saveError": "Error saving province/city",
+    "deleteError": "Error deleting province/city"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete province/city",
+      "description": "Are you sure you want to delete this province/city?"
+    }
+  },
+  "search": {
+    "code": "Province/City code",
+    "name": "Province/City name",
+    "country": "Country"
+  },
+  "table": {
+    "code": "Province/City code",
+    "name": "Province/City name",
+    "country": "Country"
+  },
+  "export": {
+    "fileName": "Provinces.xlsx"
+  }
+}

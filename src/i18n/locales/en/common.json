@@ -1,0 +1,289 @@
+{
+  "action": {
+    "label": "Action",
+    "lock": "Lock",
+    "unlock": "Unlock",
+    "view": "View",
+    "edit": "Edit",
+    "create": "Create",
+    "update": "Update",
+    "copy": "Copy",
+    "delete": "Delete",
+    "reset": "Reset",
+    "unCheck": "UnCheck",
+    "search": "Search",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "logout": "Logout",
+    "back": "Back",
+    "next": "Next",
+    "apply": "Apply",
+    "save": "Save",
+    "close": "Close",
+    "grantPermission": "Grant permission",
+    "export": "Export file",
+    "download": "Download",
+    "uploadFile": "Upload file",
+    "clickOrDrag": "Click or drag file to this area to upload",
+    "insert": "Insert",
+    "choose": "Choose",
+    "preview": "Preview",
+    "approve": "Approve",
+    "reject": "Reject",
+    "rollback": "Rollback",
+    "addToList": "Add to list"
+  },
+  "loading": "Loading...",
+  "field": {
+    "id": "ID",
+    "code": "Code",
+    "name": "Name",
+    "description": "Description",
+    "status": "Status",
+    "createdAt": "Created at",
+    "updatedAt": "Updated at",
+    "createdBy": "Created by",
+    "updatedBy": "Updated by",
+    "actionType": "Action type",
+    "email": "Email",
+    "fullName": "Full name",
+    "phoneNumber": "Phone number",
+    "note": "Note"
+  },
+  "day": "day",
+  "label": {
+    "action": "Action"
+  },
+  "status": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "customerType": {
+    "PERSONAL": "Personal",
+    "BUSINESS": "Business",
+    "INTERNAL": "Internal",
+    "EXTERNAL": "External"
+  },
+  "rewardType": {
+    "REFERRAL": "Refer candidate",
+    "LEVEL_UP": "Level up reward",
+    "KPI_ACHIEVED": "Performance reward",
+    "ONBOARD": "Refer open app"
+  },
+  "collaboratorRewardStatus": {
+    "PENDING": "Pending",
+    "PAID": "Paid",
+    "CANCELLED": "Cancelled"
+  },
+  "table": {
+    "showTotal": "Total {{total}} results",
+    "goToPage": "Go to page",
+    "action": "Action",
+    "code": "Code",
+    "name": "Name",
+    "description": "Description",
+    "note": "Note",
+    "status": "Status",
+    "createdAt": "Created at",
+    "updatedAt": "Updated at",
+    "createdBy": "Created by",
+    "updatedBy": "Updated by"
+  },
+  "search": {
+    "code": "Code",
+    "name": "Name",
+    "status": "Status",
+    "username": "Username",
+    "role": "Role",
+    "isSuper": "Super Admin",
+    "department": "Department",
+    "system": "System",
+    "parent": "Parent",
+    "bankCode": "Bank Code",
+    "bankName": "Bank Name",
+    "fullName": "Full Name"
+  },
+  "message": {
+    "createSuccess": "Created successfully",
+    "updateSuccess": "Updated successfully",
+    "deleteSuccess": "Deleted successfully",
+    "deleteError": "Delete failed",
+    "saveError": "Save failed",
+    "downloadSuccess": "File downloaded successfully",
+    "downloadError": "File download failed"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete",
+      "description": "Are you sure you want to delete this record?"
+    }
+  },
+  "error": {
+    "apiError": "API connection error",
+    "system": "System error",
+    "unknown": "An unknown error occurred"
+  },
+  "breadcrumb": {
+    "restrictAccountManagement": "Restrict Account Management",
+    "grantPermission": "Grant Permission",
+    "dashboard": "Dashboard",
+    "categoryManagement": "Category Management",
+    "positionManagement": "Position Management",
+    "bankManagement": "Bank Management",
+    "levelManagement": "Level Management",
+    "countryManagement": "Country Management",
+    "provinceManagement": "Province Management",
+    "districtManagement": "District Management",
+    "communeManagement": "Commune Management",
+    "appVersionManagement": "App Version Management",
+    "collaboratorManagement": "Collaborator Management",
+    "registrationCollaboratorManagement": "Collaborator registration request",
+    "recruitmentPostingManagement": "Recruitment Posting",
+    "collaboratorRewardManagement": "Collaborator Reward Management",
+    "kpiTargetManagement": "KPI Target Management",
+    "collaboratorViolationManagement": "Collaborator Violation Management",
+    "candidateManagement": "Candidate Management",
+    "candidateApplicationManagement": "Candidate Application Management",
+    "collaboratorLevelManagement": "Collaborator Level Management",
+    "collaboratorBankManagement": "Collaborator Bank Management",
+    "collaboratorKpiHistoryManagement": "Collaborator KPI History Management",
+    "collaboratorKpiTargetManagement": "Collaborator KPI Target Management",
+    "menuManagement": "Menu Management",
+    "userManagement": "User Management",
+    "create": "Create",
+    "edit": "Edit",
+    "roleManagement": "Role Management",
+    "permissionManagement": "Permission Management",
+    "profile": "Profile",
+    "serverError": "Server Error",
+    "notFound": "Not Found",
+    "unauthorized": "Unauthorized",
+    "departmentManagement": "Department Management",
+    "partnerManagement": "Partner Management",
+    "workingTypeManagement": "Working Type Management",
+    "recruitmentProcessManagement": "Recruitment Process Management",
+    "recruitmentProcessEdit": "Edit Recruitment Process",
+    "recruitmentProcessView": "View Recruitment Process",
+    "applicationManagement": "Application Management",
+    "applicationLogManagement": "API Access History",
+    "messageManagement": "OTP Report",
+    "auditManagement": "System History",
+    "violationTypeManagement": "Violation Type Management",
+    "electronicContractTemplateManagement": "Electronic Contract Template Management",
+    "znsManagement": "Zalo Notification Service",
+    "electronicContractTemplateCreate": "Create Electronic Contract Template",
+    "electronicContractTemplateEdit": "Edit Electronic Contract Template",
+    "electronicContractTemplateView": "View Electronic Contract Template",
+    "policyManagement": "Policy Management",
+    "policyCreate": "Create Policy",
+    "policyEdit": "Edit Policy",
+    "policyView": "View Policy",
+    "jobtikAccount.management": "JobTik Account Management",
+    "restrictAccount.management": "Restrict Account Management"
+  },
+  "title": {
+    "changePassword": "Change password for {{username}}"
+  },
+  "placeholders": {
+    "enterFullName": "Enter full name",
+    "enterPhoneNumber": "Enter phone number",
+    "enterEmail": "Enter email address",
+    "selectDate": "mm/dd/yyyy",
+    "selectExperience": "Select work experience",
+    "selectProvince": "Select Province/City",
+    "selectDistrict": "Select District",
+    "selectCommune": "Select Ward/Commune",
+    "enterStreet": "Enter street address",
+    "enterHeight": "E.g: 170",
+    "enterWeight": "E.g: 65",
+    "uploadImage": "Click to upload image or drag and drop file here",
+    "uploadFile": "Click to upload file or drag and drop file here"
+  },
+  "formats": {
+    "phone": "Format: 10 digits, starting with 03, 05, 07, 08, 09",
+    "imageUpload": "JPG, PNG (max 5MB)",
+    "fileUpload": "doc, docx, pdf (max 5MB)"
+  },
+  "gender": {
+    "male": "Male",
+    "female": "Female",
+    "other": "Other"
+  },
+  "experienceLevel": {
+    "chua_co": "No experience",
+    "duoi_1_nam": "Less than 1 year",
+    "1_3_nam": "1-3 years",
+    "3_5_nam": "3-5 years",
+    "tren_5_nam": "More than 5 years"
+  },
+  "filter": {
+    "all": "All"
+  },
+  "rule": {
+    "confirmPassword": {
+      "match": "Confirm password does not match"
+    }
+  },
+  "documentType": {
+    "IDENTITY": "Identity card",
+    "PASSPORT": "Passport"
+  },
+  "registrationStatus": {
+    "PENDING": "Pending",
+    "REJECTED": "Rejected",
+    "APPROVED": "Approved",
+    "CANCELLED": "Cancelled",
+    "UNAUTHENTICATED": "Unauthenticated"
+  },
+  "accountType": {
+    "PERSONAL": "Personal",
+    "BUSINESS": "Business",
+    "EXTERNAL": "External",
+    "INTERNAL": "Internal"
+  },
+  "addressMergeType": {
+    "BEFORE": "Address before merge",
+    "AFTER": "Address after merge"
+  },
+  "recruitmentPostingStatus": {
+    "DRAFT": "Draft",
+    "PUBLISHED": "Published",
+    "EXPIRED": "Expired",
+    "CLOSED": "Closed",
+    "SCHEDULED": "Scheduled"
+  },
+  "processStatusCode": {
+    "PASS": "Pass",
+    "FAIL": "Fail",
+    "BACKUP": "Backup",
+    "CANCEL": "Cancel",
+    "ERROR": "Error",
+    "MISSED_CALL": "Missed call",
+    "WAITING": "Waiting for info",
+    "OFFBOARD": "Offboard",
+    "ONBOARD": "Onboard"
+  },
+  "workType": {
+    "OFFICE": "Office",
+    "PRODUCT": "Product",
+    "SITE": "Site"
+  },
+  "communeMergeType": {
+    "BEFORE": "Address before merge",
+    "AFTER": "Address after merge"
+  },
+  "candidateType": {
+    "REFERRED": "Referred",
+    "SELF": "Self"
+  },
+  "candidateAccountStatus": {
+    "ALL": "All",
+    "NO_ACCOUNT": "No account",
+    "ACTIVE": "Active",
+    "INACTIVE": "Inactive"
+  },
+  "noImage": "No image",
+  "noFile": "No file"
+}

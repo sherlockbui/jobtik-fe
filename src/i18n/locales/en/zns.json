@@ -1,0 +1,27 @@
+{
+  "management": {
+    "title": "Zalo Notification Service"
+  },
+  "card": {
+    "initAccessToken": "Initialize Zalo Access Token (ZNS)",
+    "testSendOtp": "Test Send OTP (ZNS)"
+  },
+  "field": {
+    "accessToken": "Access token",
+    "refreshToken": "Refresh token",
+    "phoneNumber": "Phone number for test OTP"
+  },
+  "action": {
+    "setup": "Setup",
+    "send": "Send"
+  },
+  "message": {
+    "initTokenSuccess": "Zalo access token initialized successfully",
+    "testOtpSuccess": "Test OTP sent successfully",
+    "error": "An error occurred. Please try again.",
+    "copied": "Copied"
+  },
+  "placeholder": {
+    "default": "Enter content"
+  }
+}

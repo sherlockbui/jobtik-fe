@@ -1,0 +1,50 @@
+{
+  "management": {
+    "title": "Working Type Management"
+  },
+  "field": {
+    "workingTypeCode": "Working type code",
+    "workingTypeName": "Working type name",
+    "status": "Status",
+    "note": "Note"
+  },
+  "form": {
+    "field": {
+      "workingTypeCode": "Working type code",
+      "workingTypeName": "Working type name",
+      "status": "Status",
+      "note": "Note"
+    },
+    "action": {
+      "create": "Create working type",
+      "update": "Update working type",
+      "view": "View working type"
+    }
+  },
+  "message": {
+    "createSuccess": "Working type created successfully",
+    "updateSuccess": "Working type updated successfully",
+    "deleteSuccess": "Working type deleted successfully",
+    "saveError": "Error saving working type",
+    "deleteError": "Error deleting working type"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete working type",
+      "description": "Are you sure you want to delete this working type?"
+    }
+  },
+  "search": {
+    "workingTypeCode": "Working type code",
+    "workingTypeName": "Working type name"
+  },
+  "export": {
+    "fileName": "Working types.xlsx"
+  },
+  "table": {
+    "workingTypeCode": "Working type code",
+    "workingTypeName": "Working type name",
+    "status": "Status",
+    "note": "Note"
+  }
+}

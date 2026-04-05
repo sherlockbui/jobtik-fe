@@ -1,0 +1,118 @@
+{
+  "management": {
+    "title": "Quản lý cộng tác viên"
+  },
+  "table": {
+    "collaborator": "Mã cộng tác viên",
+    "userId": "ID user",
+    "username": "Tên đăng nhập",
+    "name": "Tên cộng tác viên",
+    "customerType": "Loại khách hàng",
+    "accountType": "Loại tài khoản",
+    "user": "Người dùng",
+    "level": "Level hiện tại",
+    "totalCommissionAmount": "Tổng hoa hồng (vnđ)",
+    "totalCommissionPaid": "Tổng hoa hồng đã trả (vnđ)",
+    "approvedBy": "Người duyệt CTV",
+    "approvedDate": "Ngày duyệt CTV",
+    "percentKpiAchieved": "Tỷ lệ hoàn thành KPI kỳ hiện tại",
+    "numberOfViolations": "Số vi phạm",
+    "numberOfCandidates": "Số lượng ứng viên",
+    "isElectronicContract": "Hợp đồng điện tử"
+  },
+  "search": {
+    "collaborator": "Mã cộng tác viên",
+    "username": "Tên đăng nhập",
+    "name": "Tên cộng tác viên",
+    "customerType": "Loại khách hàng",
+    "status": "Trạng thái",
+    "user": "Người dùng",
+    "level": "Level",
+    "phoneNumber": "Số điện thoại",
+    "isElectronicContract": "Đã có hợp đồng điện tử"
+  },
+  "form": {
+    "action": {
+      "view": "Chi tiết cộng tác viên",
+      "update": "Cập nhật cộng tác viên",
+      "create": "Thêm mới cộng tác viên"
+    },
+    "section": {
+      "businessInfo": "Thông tin doanh nghiệp",
+      "personalInfo": "Thông tin cá nhân",
+      "accountInfo": "Thông tin tài khoản",
+      "addressInfo": "Thông tin địa chỉ",
+      "legalAddress": "Địa chỉ trụ sở",
+      "currentAddress": "Địa chỉ liên hệ",
+      "permanentAddress": "Địa chỉ thường trú",
+      "temporaryAddress": "Địa chỉ tạm trú",
+      "bankAccount": "Tài khoản ngân hàng",
+      "accountAndStatus": "Trạng thái cộng tác viên và hoa hồng",
+      "commission": "Hoa hồng",
+      "history": "Bảng lịch sử cập nhật thay đổi"
+    },
+    "bank": {
+      "addBank": "Thêm tài khoản ngân hàng",
+      "atLeastOne": "Cần ít nhất một tài khoản ngân hàng"
+    },
+    "account": {
+      "addAccount": "Thêm tài khoản",
+      "atLeastOne": "Cần ít nhất một tài khoản"
+    },
+    "label": {
+      "numberOfCandidatesCreated": "Số lượng ứng viên đã tạo",
+      "registrationStatus": "Trạng thái đăng ký"
+    },
+    "field": {
+      "user": "Người dùng",
+      "level": "Trình độ",
+      "note": "Ghi chú",
+      "identityNumber": "Số CMND/CCCD",
+      "identityIssuedDate": "Ngày cấp",
+      "identityIssuedPlace": "Nơi cấp",
+      "licenseNumber": "Số giấy phép kinh doanh",
+      "businessRegisteredDate": "Ngày đăng ký kinh doanh",
+      "taxCode": "Mã số thuế",
+      "addressMergeType": "Loại địa chỉ",
+      "province": "Tỉnh/Thành phố",
+      "district": "Quận/Huyện",
+      "commune": "Phường/Xã",
+      "detailedAddress": "Địa chỉ chi tiết (số nhà, đường,...)"
+    }
+  },
+  "action": {
+    "approve": "Duyệt",
+    "deauthenticate": "Hủy xác thực"
+  },
+  "modal": {
+    "deauthenticateTitle": "Hủy xác thực tài khoản {{username}}",
+    "deauthenticateDescription": "Sau khi xác nhận, user sẽ không còn là cộng tác viên (Hợp đồng điện tử đã tạo sẽ bị hủy, đồng thời tài khoản JobTik được cập nhật thành Chưa xác thực).",
+    "noteLabel": "Ghi chú",
+    "notePlaceholder": "Nhập nội dung"
+  },
+  "message": {
+    "updateSuccess": "Cập nhật cộng tác viên thành công",
+    "createSuccess": "Thêm mới cộng tác viên thành công"
+  },
+  "messages": {
+    "deauthenticateSuccess": "Hủy xác thực tài khoản thành công",
+    "deauthenticateError": "Hủy xác thực tài khoản thất bại"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa cộng tác viên",
+      "description": "Bạn có chắc chắn muốn xóa cộng tác viên này không?"
+    }
+  },
+  "export": {
+    "fileName": "Danh sách cộng tác viên.xlsx"
+  },
+  "label": {
+    "identityFront": "Ảnh CCCD mặt trước",
+    "identityBack": "Ảnh CCCD mặt sau",
+    "portrait": "Ảnh khuôn mặt",
+    "passport": "Ảnh hộ chiếu",
+    "registrationStatus": "Trạng thái đăng ký",
+    "representativeAddress": "Địa chỉ chi tiết (số nhà, đường,..)"
+  }
+}

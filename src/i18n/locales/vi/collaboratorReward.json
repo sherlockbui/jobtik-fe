@@ -1,0 +1,93 @@
+{
+  "management": { "title": "Quản lý thưởng cộng tác viên" },
+  "message": {
+    "createSuccess": "Thêm mới thưởng cộng tác viên thành công",
+    "updateSuccess": "Cập nhật thưởng cộng tác viên thành công",
+    "deleteSuccess": "Xóa thưởng cộng tác viên thành công",
+    "noRecordSelected": "Không có bản ghi được tick chọn",
+    "bulkPaySuccess": "Thanh toán hàng loạt thành công"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa thưởng cộng tác viên",
+      "description": "Bạn có chắc chắn muốn xóa thưởng cộng tác viên này không?"
+    },
+    "bulkPay": {
+      "title": "Xác nhận thanh toán hàng loạt",
+      "description": "Bạn có chắc chắn muốn thanh toán các bản ghi đã chọn?"
+    }
+  },
+  "table": {
+    "collaborator": "Cộng tác viên",
+    "rewardType": "Loại thưởng",
+    "amount": "Số tiền",
+    "amountVnd": "Số tiền (vnđ)",
+    "rewardDate": "Ngày phát sinh",
+    "status": "Trạng thái",
+    "paymentStatus": "Trạng thái thanh toán",
+    "rewardCode": "Mã thưởng",
+    "userId": "User ID",
+    "accountStatus": "Trạng thái tài khoản",
+    "jobType": "Loại hình công việc",
+    "recruitmentPosting": "Tin tuyển dụng",
+    "applicationCode": "Mã hồ sơ",
+    "rewardMilestone": "Mốc tính thưởng",
+    "rewardProgram": "Chương trình thưởng",
+    "rank": "Xếp hạng",
+    "achievedLevel": "Hạng đạt được",
+    "newUserCount": "User mở mới",
+    "phone": "Số điện thoại",
+    "bank": "Ngân hàng",
+    "accountHolder": "Chủ tài khoản",
+    "accountNumber": "Số tài khoản",
+    "scheduledPaymentPeriod": "Kỳ thanh toán dự kiến",
+    "createdBy": "Người tạo",
+    "updatedBy": "Người cập nhật",
+    "updatedAt": "Ngày cập nhật",
+    "paymentBy": "Người thanh toán",
+    "paymentAt": "Ngày thanh toán",
+    "totalRewardAmount": "Tổng tiền thưởng"
+  },
+  "search": {
+    "collaborator": "Cộng tác viên",
+    "rewardType": "Loại thưởng",
+    "keyword": "Mã thưởng/Tên cộng tác viên/User ID/Số điện thoại",
+    "recruitmentPosting": "Tin tuyển dụng",
+    "rewardProgramName": "Tên chương trình thưởng",
+    "paymentStatus": "Trạng thái thanh toán",
+    "createdAtFromTo": "Ngày tạo từ - đến",
+    "scheduledPaymentFromTo": "Kỳ thanh toán dự kiến từ - đến",
+    "paidAtFromTo": "Thanh toán từ ngày - đến ngày"
+  },
+  "action": {
+    "search": "Tìm kiếm",
+    "pay": "Thanh toán",
+    "rollback": "Rollback",
+    "cancelReward": "Hủy thưởng",
+    "import": "Import",
+    "export": "Export"
+  },
+  "form": {
+    "action": {
+      "view": "Xem thưởng cộng tác viên",
+      "update": "Cập nhật thưởng cộng tác viên",
+      "create": "Thêm mới thưởng cộng tác viên"
+    },
+    "field": {
+      "collaboratorId": "Cộng tác viên",
+      "rewardType": "Loại thưởng",
+      "amount": "Số tiền",
+      "rewardDate": "Ngày thưởng",
+      "scheduledPaymentDate": "Kỳ thanh toán dự kiến",
+      "status": "Trạng thái"
+    }
+  },
+  "status": { "PENDING": "Chờ xử lý", "PAID": "Đã thanh toán", "CANCELLED": "Đã hủy" },
+  "rewardType": {
+    "REFERRAL": "Giới thiệu ứng viên",
+    "ONBOARD": "Giới thiệu mở app",
+    "KPI_ACHIEVED": "Thưởng hiệu suất",
+    "LEVEL_UP": "Thưởng nâng hạng"
+  },
+  "export": { "fileName": "Danh_sach_thuong_cong_tac_vien.xlsx" }
+}

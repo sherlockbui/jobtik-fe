@@ -1,0 +1,213 @@
+{
+  "alreadyClosed": "This recruitment posting is already closed.",
+  "management": {
+    "title": "Recruitment Posting Management"
+  },
+  "steps": {
+    "general": "General Information",
+    "description": "Description",
+    "location": "Recruitment Location",
+    "policy": "Bonus & Commission Policy"
+  },
+  "table": {
+    "code": "Post Code",
+    "title": "Title",
+    "jobCode": "Job Code",
+    "category": "Recruitment Field",
+    "position": "Recruitment Position",
+    "status": "Recruitment Status",
+    "workingType": "Job Type",
+    "isHot": "Hot Post",
+    "isUrgent": "Urgent Post",
+    "applicationCount": "Submitted Applications",
+    "onboardCount": "Onboard Quantity",
+    "warrantyPeriod": "Onboard Warranty",
+    "publishedDate": "Post Date",
+    "publishedBy": "Poster",
+    "partner": "Recruitment Partner",
+    "workType": "Work Mode",
+    "numberOfAddresses": "Recruitment Locations",
+    "numberOfRecruitments": "Headcount",
+    "expiryAt": "Application Deadline",
+    "numberOfProcesses": "Hiring Processes",
+    "numberOfBonus": "Bonus Milestones",
+    "warrantyPeriodDays": "Onboard Warranty (days)",
+    "note": "Note",
+    "processName": "Process",
+    "stage": "Stage",
+    "commission": "Commission (VND)",
+    "createdBy": "Created By",
+    "createdAt": "Created Date",
+    "updatedBy": "Updated By",
+    "updatedAt": "Updated Date"
+  },
+  "search": {
+    "code": "Post Code",
+    "jobCode": "Job Code",
+    "title": "Title",
+    "category": "Recruitment Partner",
+    "position": "Recruitment Position",
+    "partner": "Partner",
+    "workingType": "Job Type",
+    "status": "Recruitment Status",
+    "isHot": "Hot Post",
+    "isUrgent": "Urgent Post",
+    "publishedDateFrom": "Post Date From",
+    "publishedDateTo": "Post Date To",
+    "createdDateFrom": "Created Date From",
+    "createdDateTo": "Created Date To"
+  },
+  "form": {
+    "action": {
+      "view": "View Recruitment Posting",
+      "update": "Update Recruitment Posting",
+      "create": "Create Recruitment Posting"
+    },
+    "codeJob": "Job Code",
+    "code": "Recruitment Posting Code",
+    "title": "Title",
+    "partner": "Recruitment Partner",
+    "jobType": "Job Type",
+    "categoryId": "Category",
+    "category": "Recruitment Field",
+    "levelId": "Level",
+    "level": "Level",
+    "positionId": "Position",
+    "position": "Position",
+    "salaryMin": "Min Salary (VND)",
+    "salaryMax": "Max Salary (VND)",
+    "warrantyPeriod": "Warranty Period (days)",
+    "workForm": "Work Mode",
+    "workingTime": "Working Time",
+    "status": "Status",
+    "publishedDate": "Publish Date",
+    "expiryAt": "Application Deadline",
+    "note": "Note",
+    "isHot": "Hot Post",
+    "isUrgent": "Urgent Post",
+    "reqHeightWeight": "Height & Weight Required",
+    "reqPhotos": "Full-body Photo Required",
+    "content": "Content",
+    "tabs": {
+      "description": "Description",
+      "requirement": "Requirement",
+      "benefits": "Benefits",
+      "addresses": "Posting Addresses"
+    },
+    "section": {
+      "history": "Change History Log",
+      "recruitmentResult": "Recruitment Results"
+    },
+    "recruitmentResult": {
+      "totalApplications": "Total Applications",
+      "approvedApplications": "Approved Applications",
+      "passedScanApplications": "Applications passed scan",
+      "onboardedApplications": "Onboarded Applications",
+      "warrantyOnboardedApplications": "Warranty Onboarded Applications"
+    },
+    "description": "Job description",
+    "requirement": "Job requirements",
+    "benefits": "Benefits",
+    "postingAddress": "Posting address",
+    "addAddress": "Add address",
+    "addLocation": "Add Location Info",
+    "addedLocations": "Added Locations List",
+    "addressDetail": "Location Detail (Name, Address...)",
+    "quantity": "Headcount",
+    "addressType": "Address Type",
+    "district": "District",
+    "province": "Province/City",
+    "country": "Country",
+    "commune": "Commune/Ward",
+    "quantityShort": "Qty",
+    "dataBonus": "Data Bonus",
+    "commission": "Enter commission"
+  },
+  "options": {
+    "OFFICE": "Office",
+    "PRODUCT": "Product",
+    "SITE": "Site",
+    "addrOld": "Old Address (Pre-merger)",
+    "addrNew": "New Address (Post-merger)"
+  },
+  "status": {
+    "DRAFT": "Draft",
+    "PUBLISHED": "Publish Now",
+    "SCHEDULED": "Scheduled",
+    "IN_PROGRESS": "In Progress",
+    "EXPIRED": "Expired",
+    "CLOSED": "Closed"
+  },
+  "placeholder": {
+    "code": "Enter job code",
+    "title": "Enter title",
+    "select": "Select value",
+    "partner": "Select recruitment partner",
+    "jobType": "Select job type",
+    "category": "Select recruitment field",
+    "position": "Select recruitment position",
+    "level": "Select level",
+    "salaryMin": "Enter min salary",
+    "salaryMax": "Enter max salary",
+    "warrantyPeriod": "Enter warranty period",
+    "workForm": "Select work mode",
+    "workingTime": "Enter working time",
+    "status": "Select status",
+    "selectDate": "Select date",
+    "note": "Enter note",
+    "province": "Select province/city",
+    "district": "Select district",
+    "commune": "Select ward/commune",
+    "addressDetail": "Enter detailed address",
+    "quantity": "Enter quantity"
+  },
+  "message": {
+    "createSuccess": "Recruitment posting created successfully",
+    "updateSuccess": "Recruitment posting updated successfully",
+    "deleteSuccess": "Recruitment posting deleted successfully",
+    "closeSuccess": "Recruitment posting closed successfully",
+    "cloneSuccess": "Recruitment posting cloned successfully",
+    "alreadyClosed": "This recruitment posting is already closed.",
+    "cannotDeletePublished": "Cannot delete a published recruitment posting.",
+    "cannotDeleteExpired": "Cannot delete an expired recruitment posting.",
+    "cannotDeleteClosed": "Cannot delete a closed recruitment posting.",
+    "hasApplications": "Application records already exist for this recruitment posting.",
+    "atLeastOneAddress": "At least one address is required",
+    "atLeastOneDescription": "At least one description is required",
+    "addressTypeMustMatch": "Cannot add location. This recruitment posting already uses address {{addressTypeLabel}}"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete recruitment posting",
+      "description": "Are you sure you want to delete this recruitment posting?"
+    }
+  },
+  "clone": {
+    "action": "Clone",
+    "modalTitle": "Copy recruitment posting {{code}} - {{title}}",
+    "modalTitleDefault": "Copy recruitment posting",
+    "titleLabel": "Title",
+    "noteLabel": "Note",
+    "placeholder": "Enter content"
+  },
+  "close": {
+    "action": "Close recruitment",
+    "modalTitle": "Confirm close recruitment {{code}} - {{title}}",
+    "modalTitleDefault": "Confirm close recruitment",
+    "noteLabel": "Note",
+    "notePlaceholder": "Enter content",
+    "warning": "Note: After confirmation, the recruitment posting cannot be reopened and will no longer be displayed on the JobTik application.",
+    "note": {
+      "required": "Note is required",
+      "max": "Note must not exceed 1000 characters"
+    }
+  },
+  "export": {
+    "fileName": "Recruitment_Postings_List.xlsx"
+  },
+  "error": {
+    "publishDatePast": "Publish date must be greater than or equal to today's date",
+    "expiryDateMustBeAfterCurrentDate": "Application deadline must be on or after the current date",
+    "expiryDateMustBeAfterPublishDate": "Application deadline must be after the publishing date"
+  }
+}

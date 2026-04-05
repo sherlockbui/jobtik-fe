@@ -1,0 +1,118 @@
+{
+  "management": {
+    "title": "Collaborator Management"
+  },
+  "table": {
+    "collaborator": "Collaborator Code",
+    "userId": "User ID",
+    "username": "Username",
+    "name": "Collaborator Name",
+    "customerType": "Customer Type",
+    "accountType": "Account Type",
+    "user": "User",
+    "level": "Current Level",
+    "totalCommissionAmount": "Total Commission (VND)",
+    "totalCommissionPaid": "Total Commission Paid (VND)",
+    "approvedBy": "Approver (CTV)",
+    "approvedDate": "Approval Date (CTV)",
+    "percentKpiAchieved": "Current KPI Completion Rate",
+    "numberOfViolations": "Number of Violations",
+    "numberOfCandidates": "Number of Candidates",
+    "isElectronicContract": "E-contract"
+  },
+  "search": {
+    "collaborator": "Collaborator Code",
+    "username": "Username",
+    "name": "Collaborator Name",
+    "customerType": "Customer Type",
+    "status": "Status",
+    "user": "User",
+    "level": "Level",
+    "phoneNumber": "Phone Number",
+    "isElectronicContract": "Has E-contract"
+  },
+  "form": {
+    "action": {
+      "view": "View Collaborator",
+      "update": "Update Collaborator",
+      "create": "Create Collaborator"
+    },
+    "section": {
+      "businessInfo": "Business Information",
+      "personalInfo": "Personal Information",
+      "accountInfo": "Account Information",
+      "addressInfo": "Address Information",
+      "legalAddress": "Head Office Address",
+      "currentAddress": "Contact Address",
+      "permanentAddress": "Permanent Address",
+      "temporaryAddress": "Temporary Address",
+      "bankAccount": "Bank Account",
+      "accountAndStatus": "Collaborator status and commission",
+      "commission": "Commission",
+      "history": "Update Change History"
+    },
+    "bank": {
+      "addBank": "Add bank account",
+      "atLeastOne": "At least one bank account is required"
+    },
+    "account": {
+      "addAccount": "Add account",
+      "atLeastOne": "At least one account is required"
+    },
+    "label": {
+      "numberOfCandidatesCreated": "Number of candidates created",
+      "registrationStatus": "Registration Status"
+    },
+    "field": {
+      "user": "User",
+      "level": "Level",
+      "note": "Note",
+      "identityNumber": "Identity Number",
+      "identityIssuedDate": "Identity Issued Date",
+      "identityIssuedPlace": "Identity Issued Place",
+      "licenseNumber": "Business License Number",
+      "businessRegisteredDate": "Business Registered Date",
+      "taxCode": "Tax Code",
+      "addressMergeType": "Address Type",
+      "province": "Province/City",
+      "district": "District",
+      "commune": "Commune/Ward",
+      "detailedAddress": "Detailed address (house number, street,...)"
+    }
+  },
+  "action": {
+    "approve": "Approve",
+    "deauthenticate": "Deauthenticate"
+  },
+  "modal": {
+    "deauthenticateTitle": "Deauthenticate account {{username}}",
+    "deauthenticateDescription": "After confirmation, the user will no longer be a collaborator (The electronic contract created will be canceled, and the JobTik account will be updated to Unverified).",
+    "noteLabel": "Note",
+    "notePlaceholder": "Enter content"
+  },
+  "message": {
+    "updateSuccess": "Collaborator updated successfully",
+    "createSuccess": "Collaborator created successfully"
+  },
+  "messages": {
+    "deauthenticateSuccess": "Account deauthentication successful",
+    "deauthenticateError": "Account deauthentication failed"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete collaborator",
+      "description": "Are you sure you want to delete this collaborator?"
+    }
+  },
+  "export": {
+    "fileName": "Collaborators.xlsx"
+  },
+  "label": {
+    "representativeAddress": "Detailed address (house number, street,..)",
+    "identityFront": "Front ID",
+    "identityBack": "Back ID",
+    "portrait": "Portrait",
+    "passport": "Passport",
+    "registrationStatus": "Registration Status"
+  }
+}

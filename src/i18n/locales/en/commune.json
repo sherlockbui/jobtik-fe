@@ -1,0 +1,58 @@
+{
+  "management": {
+    "title": "Commune Management"
+  },
+  "field": {
+    "code": "Ward/Commune code",
+    "name": "Ward/Commune name",
+    "district": "District",
+    "province": "Province/City",
+    "status": "Status",
+    "country": "Country"
+  },
+  "form": {
+    "field": {
+      "code": "Ward/Commune code",
+      "name": "Ward/Commune name",
+      "district": "District",
+      "province": "Province/City",
+      "status": "Status",
+      "country": "Country"
+    },
+    "action": {
+      "create": "Create new ward/commune",
+      "update": "Update ward/commune",
+      "view": "View ward/commune"
+    }
+  },
+  "message": {
+    "createSuccess": "Ward/Commune created successfully",
+    "updateSuccess": "Ward/Commune updated successfully",
+    "deleteSuccess": "Ward/Commune deleted successfully",
+    "saveError": "Error saving ward/commune",
+    "deleteError": "Error deleting ward/commune"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Confirm delete ward/commune",
+      "description": "Are you sure you want to delete this ward/commune?"
+    }
+  },
+  "search": {
+    "code": "Ward/Commune code",
+    "name": "Ward/Commune name",
+    "country": "Country",
+    "province": "Province/City",
+    "district": "District"
+  },
+  "table": {
+    "code": "Ward/Commune code",
+    "name": "Ward/Commune name",
+    "district": "District",
+    "province": "Province/City",
+    "country": "Country"
+  },
+  "export": {
+    "fileName": "Communes.xlsx"
+  }
+}

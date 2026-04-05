@@ -1,0 +1,50 @@
+{
+  "management": {
+    "title": "Quản lý tỉnh/Thành phố"
+  },
+  "field": {
+    "code": "Mã tỉnh/thành phố",
+    "name": "Tên tỉnh/thành phố",
+    "countryId": "Quốc gia",
+    "status": "Trạng thái"
+  },
+  "form": {
+    "field": {
+      "code": "Mã tỉnh/thành phố",
+      "name": "Tên tỉnh/thành phố",
+      "countryId": "Quốc gia",
+      "status": "Trạng thái"
+    },
+    "action": {
+      "create": "Thêm mới tỉnh/thành phố",
+      "update": "Cập nhật tỉnh/thành phố",
+      "view": "Xem tỉnh/thành phố"
+    }
+  },
+  "message": {
+    "createSuccess": "Thêm mới tỉnh/thành phố thành công",
+    "updateSuccess": "Cập nhật tỉnh/thành phố thành công",
+    "deleteSuccess": "Xóa tỉnh/thành phố thành công",
+    "saveError": "Lỗi khi lưu tỉnh/thành phố",
+    "deleteError": "Lỗi khi xóa tỉnh/thành phố"
+  },
+  "confirm": {
+    "delete": {
+      "title": "Xác nhận xóa tỉnh/thành phố",
+      "description": "Bạn có chắc chắn muốn xóa tỉnh/thành phố này không?"
+    }
+  },
+  "search": {
+    "code": "Mã tỉnh/thành phố",
+    "name": "Tên tỉnh/thành phố",
+    "country": "Quốc gia"
+  },
+  "table": {
+    "code": "Mã tỉnh/thành phố",
+    "name": "Tên tỉnh/thành phố",
+    "country": "Quốc gia"
+  },
+  "export": {
+    "fileName": "Tỉnh/Thành phố.xlsx"
+  }
+}

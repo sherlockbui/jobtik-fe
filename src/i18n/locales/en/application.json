@@ -1,0 +1,68 @@
+{
+  "management": {
+    "title": "Application Management"
+  },
+  "field": {
+    "name": "Application Name",
+    "url": "URL",
+    "clientId": "Client ID",
+    "clientSecret": "Client Secret",
+    "signatureKey": "Signature Key",
+    "platform": "Platform",
+    "locked": "Lock Status",
+    "ips": "IP List",
+    "note": "Note"
+  },
+  "form": {
+    "field": {
+      "name": "Application Name",
+      "url": "URL",
+      "clientId": "Client ID",
+      "clientSecret": "Client Secret",
+      "signatureKey": "Signature Key",
+      "platform": "Platform",
+      "locked": "Lock Status",
+      "ips": "IP List (one IP per line)",
+      "note": "Note"
+    },
+    "action": {
+      "create": "Create new application",
+      "update": "Update application",
+      "view": "View application details"
+    }
+  },
+  "message": {
+    "createSuccess": "Application created successfully",
+    "updateSuccess": "Application updated successfully",
+    "lockSuccess": "Application locked successfully",
+    "unlockSuccess": "Application unlocked successfully",
+    "saveError": "Error saving application",
+    "deleteError": "Error deleting application"
+  },
+  "confirm": {
+    "lock": {
+      "title": "Confirm lock application",
+      "description": "Are you sure you want to lock this application?"
+    },
+    "unlock": {
+      "title": "Confirm unlock application",
+      "description": "Are you sure you want to unlock this application?"
+    }
+  },
+  "search": {
+    "name": "Application Name",
+    "platform": "Platform"
+  },
+  "table": {
+    "name": "Application Name",
+    "url": "URL",
+    "clientId": "Client ID",
+    "platform": "Platform",
+    "locked": "Status",
+    "note": "Note"
+  },
+  "status": {
+    "active": "Active",
+    "locked": "Locked"
+  }
+}
